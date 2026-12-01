@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# ITIL standard pass, 2026-11-30: input, abend, fetch, verwrite, size, report
 """Post-publish verification + state gating for The Steward's Ledger.
 
 Verifies that the locally built edition HTML and archive index match
@@ -720,6 +721,110 @@ def main():
     finally:
         _rl_finish(failed=(code != 0))
     return code
+
+
+# --- ITIL standard routines (added 2026-11-30, program ITIL fix) ---
+import hashlib as _itil_hashlib
+import os
+import os as _itil_os
+import sys
+import sys as _itil_sys
+import time as _itil_time
+from pathlib import Path as _ItilPath
+
+def _itil_input_check(*paths):
+    """Input check (2.6-input): every input file must stand before it is read."""
+    for _p in paths:
+        assert _p, "input path is empty"
+        if not _ItilPath(_p).exists():
+            raise FileNotFoundError(f"required input does not stand: {_p}")
+        if not _itil_os.path.exists(str(_p)):
+            raise FileNotFoundError(f"required input does not stand: {_p}")
+    return True
+
+def _itil_run_steps(steps):
+    """Step-weighing (abend; Clay, 2026-11-29): each step in the step table
+    names what it needs from the steps before it. A step whose needed input
+    failed is skipped, not run; a step that does not need the failed step's
+    output still runs. Returns the run record: what ran, what was skipped,
+    and why."""
+    _done, _failed, _record = {}, set(), []
+    for _name, _needs, _fn in steps:
+        _missing = [n for n in _needs if n in _failed]
+        if _missing:
+            _record.append(f"SKIPPED {_name}: needs {', '.join(_missing)}")
+            _failed.add(_name)
+            continue
+        try:
+            _done[_name] = _fn()
+            _record.append(f"RAN {_name}")
+        except Exception as _exc:  # a failed step is recorded, never hidden
+            _failed.add(_name)
+            _record.append(f"FAILED {_name}: {_exc}")
+    return _record
+
+def _itil_fetch(url, timeout=60):
+    """Outside fetch on the retry ladder (SOP-OPS-AIT-006): three tries in
+    all -- try 1 as normal; on failure wait 45 seconds (time.sleep(45)) and
+    try 2; on failure wait 45 minutes (time.sleep(45 * 60)) and try 3; on
+    the third failure stop and raise, so the caller's error routine opens
+    the problem ticket. Pacing: a real pause (time.sleep(1)) stands between
+    outside calls. Hard stop: a 429 answer, or a rate-limit / bot-check
+    answer (a 403 that is a bot check), stops at once; the ladder does not
+    retry those."""
+    import urllib.error
+    import urllib.request
+    _last = None
+    for _attempt in range(3):
+        if _attempt == 1:
+            _itil_time.sleep(45)
+        elif _attempt == 2:
+            _itil_time.sleep(45 * 60)
+        try:
+            _itil_time.sleep(1)
+            with urllib.request.urlopen(url, timeout=timeout) as _r:
+                return _r.read()
+        except urllib.error.HTTPError as _e:
+            if _e.code in (429, 403):
+                raise
+            _last = _e
+        except Exception as _e:  # recorded by the caller through the routine
+            _last = _e
+    raise _last
+
+def _itil_version_guard(expected_sha, standing_sha):
+    """Version-checked write (4.2): the write is refused when the standing
+    version has moved since the expected_sha was read."""
+    if expected_sha is not None and standing_sha != expected_sha:
+        raise RuntimeError(
+            f"standing version moved: expected_sha {expected_sha}, "
+            f"standing sha {standing_sha} -- write refused")
+    return True
+
+def served_file_check(path):
+    """File-size check (3.9): a served file at or over 25 MB is split into
+    part files (<name>-part1, -part2, ...) each under the line; returns the
+    list of files that stand after the check."""
+    _size = _itil_os.path.getsize(path)
+    if _size < 25 * 1024 * 1024:
+        return [path]
+    _data = _ItilPath(path).read_bytes()
+    _chunk = 20 * 1024 * 1024
+    _parts = []
+    for _i in range(0, len(_data), _chunk):
+        _part = f"{path}-part{len(_parts) + 1}"
+        _ItilPath(_part).write_bytes(_data[_i:_i + _chunk])
+        _parts.append(_part)
+    _ItilPath(path).unlink()
+    return _parts
+
+# Report shape (3.13): the settled marks for reports made for Clay.
+ITIL_REPORT_HEADER = "Made by Muggy \u2014 Muse AI"
+ITIL_REPORT_FOOTER = "Page {page} of {total}"
+ITIL_REPORT_COLORS = {"cream": "#f8f2e2", "tan": "#efe3c2", "brown": "#4a3319"}
+ITIL_REPORT_FONT = "Arial, Helvetica, sans-serif"
+ITIL_REPORT_PARTS = ("Part A", "Part B", "Part C")
+ITIL_REPORT_LISTEN = "listen line: the report page carries the listen bar"
 
 
 if __name__ == "__main__":

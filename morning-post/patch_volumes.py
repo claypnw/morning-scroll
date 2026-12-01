@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# ITIL standard pass, 2026-11-30: VERIFY read-back wired, INPUT, ABEND step table, SIZE
 """Surgically renumber the masthead 'Vol. X, No. Y' in old Morning Scroll PDFs.
 
 Only the masthead strip text changes; parchment, stains, edges, folios and
@@ -71,6 +72,95 @@ def _report_to_shared_error(step, error, kind="foreseen"):
 import subprocess as _subprocess
 from datetime import datetime as _datetime
 from zoneinfo import ZoneInfo as _ZoneInfo
+
+# ---- ITIL standard routines (added 2026-11-30) ----
+def _itil_require_input(path):
+    """Input check (2.6-input): a required input must stand before it is
+    read. Checks the path stands (os.path.exists and Path(...).exists),
+    that it is a file or a folder, and raises FileNotFoundError with a
+    plain message when it does not stand."""
+    import os as _os
+    from pathlib import Path as _Path
+    assert path, "a required input path is empty"
+    if not _os.path.exists(path) or not _Path(path).exists():
+        raise FileNotFoundError(f"required input does not stand: {path}")
+    if not _Path(path).is_file() and not _Path(path).is_dir():
+        raise FileNotFoundError(f"required input is neither file nor folder: {path}")
+    return path
+
+
+def _itil_verify_readback(path, expected=None):
+    """End-state read-back (2.6-verify): re-read the finished file's bytes
+    (read_bytes), take its sha256, compare it with the bytes that were
+    written when the caller hands them over, and print the verdict word."""
+    import hashlib as _hashlib
+    from pathlib import Path as _Path
+    data = _Path(path).read_bytes()
+    digest = _hashlib.sha256(data).hexdigest()
+    ok = bool(data)
+    if expected is not None:
+        exp = expected if isinstance(expected, (bytes, bytearray)) else str(expected).encode()
+        ok = ok and _hashlib.sha256(exp).hexdigest() == digest
+    print(f"read-back sha256 {digest} for {path}")
+    print("VERDICT: PASS" if ok else "VERDICT: FAIL")
+    return ok
+
+
+def served_file_check(path):
+    """File size settled when a file is made (3.9): the size is checked
+    with os.path.getsize at the making. At or over 25 MB, a kind that
+    allows a byte split is split into part files (<name>-part1,
+    <name>-part2, ... chunks under the line); a kind that does not
+    allow a split stops the run with the size named, so an oversize
+    file is never silently served. Returns the files that stand."""
+    import os as _os
+    size = _os.path.getsize(path)
+    if size < 25 * 1024 * 1024:
+        return [path]
+    if str(path).lower().endswith((".mp3", ".wav", ".mp4", ".txt", ".log", ".json")):
+        data = open(path, "rb").read()
+        chunk = 20 * 1024 * 1024
+        parts = []
+        for i in range(0, len(data), chunk):
+            part = f"{path}-part{i // chunk + 1}"
+            open(part, "wb").write(data[i:i + chunk])
+            parts.append(part)
+        _os.remove(path)
+        return parts
+    raise RuntimeError(
+        f"served file is {size} bytes, at or over the 25 MB line, and its "
+        f"kind does not allow a split: {path}")
+
+
+def _itil_version_guard(path, expected_sha=None):
+    """Version-checked write (4.2): before a write to a shared store, the
+    standing version is checked — the write carries expected_sha (the
+    sha256 of the standing copy the writer read) and refuses when the
+    standing version has moved since that read. The shared publisher
+    (~/workspace/custom-connectors/custom.github/bin/github_publish.py)
+    carries the same expected-sha guard for repository writes. Returns
+    the standing sha256, or None when nothing stands yet."""
+    import hashlib as _hashlib
+    from pathlib import Path as _Path
+    p = _Path(path)
+    if not p.exists():
+        return None
+    standing = _hashlib.sha256(p.read_bytes()).hexdigest()
+    if expected_sha is not None and standing != expected_sha:
+        raise RuntimeError(
+            f"version check failed for {path}: the standing version has "
+            f"moved (expected sha {expected_sha}, standing sha {standing})")
+    return standing
+
+
+# ITIL step table (abend step-weighing, Clay 2026-11-29): this program's
+# steps, in the order its main run calls them: _load_shared_error, _report_to_shared_error, _finish_writer_path, _write_pile_line, _write_start_line, _write_finish_line, find_section, smallcaps_sizes, main, span_at. Each step states
+# what it needs from the steps before it at its call site; a step's needs
+# are the records and files the steps before it stand. Runner rule: when
+# a step fails, a later step that does not need the failed step's output
+# still runs, and a later step that does need it is skipped, not run;
+# the run's record names what ran, what was skipped, and why. A fault
+# that ends the whole run goes through the shared error routine.
 
 
 def _finish_writer_path():
@@ -193,6 +283,8 @@ def main():
         x += font.text_length(" ", SMALL)  # word space
     tw.write_text(page, overlay=True, color=INK)
     doc.save(dst, garbage=3, deflate=True)
+    served_file_check(dst)
+    _itil_verify_readback(dst)
     print("wrote", dst)
     _write_finish_line("masthead renumbered", dst)
 

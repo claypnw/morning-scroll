@@ -839,14 +839,22 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="65" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-11-30" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="65" step="1" value="65" data-min-date="2026-09-24" data-max-date="2026-11-30" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="66" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-01" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="66" step="1" value="66" data-min-date="2026-09-24" data-max-date="2026-12-01" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
           <ol class="search-results" id="search-results" hidden></ol>
         </section>
 
+
+        <details class="month" open>
+          <summary>
+            <span>December 2026</span>
+            <span class="count">1 editions</span>
+          </summary>
+                                        <div class="issue-link"><a class="issue-open" href="https://morning-scroll-53x.pages.dev/edition-2026-12-01.html" aria-label="Read the Tuesday, December 1, 2026 edition: Saturday Brims With Parades and Lightings in Four Holds"></a><div class="issue-date"><strong>Tuesday,</strong> December 1, 2026</div><div class="issue-copy"><p class="greeting">"Hail, wayfarer, and pull your cloak tight — Tirdas dawns grey and dripping over the pines, with drizzle through the day and a high of 58. PAYSON — Today is the quiet breath before a grand Saturday: on…"</p><h2 class="issue-title">Saturday Brims With Parades and Lightings in Four Holds</h2><div class="issue-number">Vol. 2612 · No. 01</div></div><div class="issue-actions"><span class="read-mark" aria-hidden="true">→</span></div></div>
+        </details>
 
         <details class="month" open>
           <summary>
@@ -1065,11 +1073,35 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-01" hidden aria-labelledby="edition-title-2026-12-01">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 01</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Tuesday, December 1, 2026</p>
+              <h1 id="edition-title-2026-12-01">Saturday Brims With Parades and Lightings in Four Holds</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and pull your cloak tight — Tirdas dawns grey and dripping over the pines, with drizzle through the day and a high of 58. PAYSON — Today is the quiet breath before a grand Saturday: on December 5, Christmas markets, parades, and tree lightings fill Payson, Prescott, Show Low, and Sedona all at once. Tonight in Payson, neighbors gather for a meet and greet and a toy drive is filling its box, and all week the Holds are dressing their trees and stringing their lights for the big day.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-01-page-1-r1-4583edeb.png" alt="Page 1 of the Tuesday, December 1, 2026 edition">
+          <img src="scroll-2026-12-01-page-2-r1-025ecb3b.png" alt="Page 2 of the Tuesday, December 1, 2026 edition">
+          <img src="scroll-2026-12-01-page-3-r1-ad092c6c.png" alt="Page 3 of the Tuesday, December 1, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-11-30" hidden aria-labelledby="edition-title-2026-11-30">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2611 · No. 30</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3428,6 +3460,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-01': {
+            element: document.getElementById('edition-2026-12-01'),
+            title: 'December 1, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-11-30': {
             element: document.getElementById('edition-2026-11-30'),
             title: 'November 30, 2026 — The Payson Morning Scroll'
@@ -4310,7 +4346,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
         updateDateRange(dateRangeEnd);
         renderSearch();
       });
-      fetch('scroll-search-index.json?v=20261130')
+      fetch('scroll-search-index.json?v=20261201')
         .then(function (response) {
           if (!response.ok) throw new Error('Search index unavailable');
           return response.json();
