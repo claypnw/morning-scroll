@@ -839,8 +839,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="66" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-01" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="66" step="1" value="66" data-min-date="2026-09-24" data-max-date="2026-12-01" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="67" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-02" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="67" step="1" value="67" data-min-date="2026-09-24" data-max-date="2026-12-02" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -851,8 +851,9 @@ body { font-family: Georgia, "Times New Roman", serif; }
         <details class="month" open>
           <summary>
             <span>December 2026</span>
-            <span class="count">1 editions</span>
+            <span class="count">2 editions</span>
           </summary>
+                                        <div class="issue-link"><a class="issue-open" href="https://morning-scroll-53x.pages.dev/edition-2026-12-02.html" aria-label="Read the Wednesday, December 2, 2026 edition: Snow Over the Rim, and the Holds Sing Into December"></a><div class="issue-date"><strong>Wednesday,</strong> December 2, 2026</div><div class="issue-copy"><p class="greeting">"Hail, wayfarer, and pull your cloak tight — Middas dawned white over the Rim, with snow falling, a strong wind, and the pines bowing under the weather. It is a fine day to stay near a warm hall, and a…"</p><h2 class="issue-title">Snow Over the Rim, and the Holds Sing Into December</h2><div class="issue-number">Vol. 2612 · No. 02</div></div><div class="issue-actions"><span class="read-mark" aria-hidden="true">→</span></div></div>
                                         <div class="issue-link"><a class="issue-open" href="https://morning-scroll-53x.pages.dev/edition-2026-12-01.html" aria-label="Read the Tuesday, December 1, 2026 edition: Saturday Brims With Parades and Lightings in Four Holds"></a><div class="issue-date"><strong>Tuesday,</strong> December 1, 2026</div><div class="issue-copy"><p class="greeting">"Hail, wayfarer, and pull your cloak tight — Tirdas dawns grey and dripping over the pines, with drizzle through the day and a high of 58. PAYSON — Today is the quiet breath before a grand Saturday: on…"</p><h2 class="issue-title">Saturday Brims With Parades and Lightings in Four Holds</h2><div class="issue-number">Vol. 2612 · No. 01</div></div><div class="issue-actions"><span class="read-mark" aria-hidden="true">→</span></div></div>
         </details>
 
@@ -1073,11 +1074,36 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-02" hidden aria-labelledby="edition-title-2026-12-02">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 02</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Wednesday, December 2, 2026</p>
+              <h1 id="edition-title-2026-12-02">Snow Over the Rim, and the Holds Sing Into December</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and pull your cloak tight — Middas dawned white over the Rim, with snow falling, a strong wind, and the pines bowing under the weather. It is a fine day to stay near a warm hall, and a fine week ahead: choirs, markets, tree lightings, and parades fill Payson, Sedona, Prescott, and Show Low from today through Saturday, December 5. Valley Dwellers who climb the road this weekend will trade lowland sun for Rim Country snow-light and holiday song.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-02-page-1-r1-6f6a519c.png" alt="Page 1 of the Wednesday, December 2, 2026 edition">
+          <img src="scroll-2026-12-02-page-2-r1-38f9a2cf.png" alt="Page 2 of the Wednesday, December 2, 2026 edition">
+          <img src="scroll-2026-12-02-page-3-r1-2a25ea91.png" alt="Page 3 of the Wednesday, December 2, 2026 edition">
+          <img src="scroll-2026-12-02-page-4-r1-92bbcd21.png" alt="Page 4 of the Wednesday, December 2, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-01" hidden aria-labelledby="edition-title-2026-12-01">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 01</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3460,6 +3486,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-02': {
+            element: document.getElementById('edition-2026-12-02'),
+            title: 'December 2, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-01': {
             element: document.getElementById('edition-2026-12-01'),
             title: 'December 1, 2026 — The Payson Morning Scroll'
@@ -4346,7 +4376,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
         updateDateRange(dateRangeEnd);
         renderSearch();
       });
-      fetch('scroll-search-index.json?v=20261201')
+      fetch('scroll-search-index.json?v=20261202')
         .then(function (response) {
           if (!response.ok) throw new Error('Search index unavailable');
           return response.json();
