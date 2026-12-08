@@ -375,11 +375,19 @@ img { max-width: 100%; }
 }
 </style>
 
+
 <style>
-/* The past-scrolls link (2026-12-08): one centered line under the
-   dateline, in the paper's own colors. */
-.archivelink { text-align: center; margin: 7px 0 3px; }
-.archivelink a { color: #3a2a12; font-weight: bold; font-size: 11pt; }
+/* The past-scrolls corner (2026-12-08): the standing archive
+   button in the masthead's left flank, the maps corner's twin. */
+.pastscrolls { float: left; width: 1.55in; margin: 1px 10px 2px 0;
+  border: 1.5px solid #7a5c2e; border-radius: 6px; background: #e7d3a3;
+  padding: 4px 6px 5px; text-align: center; }
+.pastscrolls a { display: block; color: #3a2a12; text-decoration: none;
+  font-size: 10pt; font-weight: bold; line-height: 1.25; }
+@media (max-width: 700px) {
+  .pastscrolls { width: 1.3in; }
+  .pastscrolls a { font-size: 9pt; }
+}
 </style>
 </head>
 <body>
@@ -396,13 +404,13 @@ img { max-width: 100%; }
 <div class="masthead">
   <p class="nameplate">Payson's Morning Scroll</p>
   
+  <div class="pastscrolls"><a href="https://morning-scroll-53x.pages.dev/">Past Morning Scrolls</a></div>
   <div class="mapscorner"><a href="https://claypnw.github.io/mogollon-s-hearth-build-page/maps/">World of Nirn &mdash; the maps</a></div>
   <p class="dedication">Made Exclusively for the Mogollon&rsquo;s Hearth Guests</p>
   <p class="motto">&ldquo;All the news worth knowing before the mead hall opens.&rdquo;</p>
   <p class="publisher">The Greybeards of High Hrothgar &mdash; Publisher &amp; Proprietor</p>
 </div>
 <div class="dateline"><span class="sec">Payson, Arizona</span> &middot; <span class="sec">Tirdas, the 8th of Evening Star (Tuesday, December 8, 2026)</span> &middot; <span class="sec">Morning Edition &mdash; Vol. 2612, No. 08</span> &middot; <span class="sec">Price: One Septim</span></div>
-  <p class="archivelink"><a href="https://morning-scroll-53x.pages.dev/">Past Morning Scrolls</a></p>
   <div class="listen whole-player" id="scroll-player">
     <div class="wp-bar">
     <button class="wp-btn" id="btn-begin" type="button"><span class="sym"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="11" width="5" height="26" fill="#fff"/><polygon points="25,11 10,24 25,37" fill="#fff"/><polygon points="41,11 26,24 41,37" fill="#fff"/></svg></span><span class="word">Start of story or story before</span></button>
