@@ -10,14 +10,19 @@ Pulls Open-Meteo hourly + daily for the Hearth's exact coordinates
     The admin's exact labels: Morning, Noon, Late Afternoon, Evening;
   - the weather-box fields (high, low, conditions, rain chance, sunrise,
     sunset, tomorrow line) in the paper JSON's existing shape.
-Each block also carries an ART KEY naming one of the six fixed engraved sky
-pictures in ~/workspace/morning-post/images/sky/ (sunny, partly, cloudy,
-drizzle, lightrain, hardrain) — picked here, by condition code, never daily.
+Each block also carries an ART KEY naming one of the six engraved sky
+words (sunny, partly, cloudy, drizzle, lightrain, hardrain) — picked here,
+by condition code, never daily. Each word owns a SET of pictures in
+~/workspace/morning-post/images/sky/ (sky-<word>-1.jpg, -2, -3, ...), and
+build_paper.py rotates through the set build by build (Clay's order,
+2026-12-07), so a word never wears the same picture in back-to-back
+builds, and blocks sharing a word in one edition step through the set.
 Each block ALSO carries the hour's wind (wind_speed_10m in mph and
 wind_direction_10m in degrees, Open-Meteo hourly) and a WINDSOCK key naming
-one of the three fixed engraved windsock pictures in
-~/workspace/morning-post/images/windsock/ (limp, half, straight) — picked
-here, by wind speed, never daily. The bands (the admin, 2026-10-23):
+one of the three engraved windsock words in
+~/workspace/morning-post/images/windsock/ (limp, half, straight), each with
+its own picture set there (<word>-1.jpg, -2, ...) under the same rotation
+— picked here, by wind speed, never daily. The bands (the admin, 2026-10-23):
 under 5 mph limp, 5-12 mph half, 13 mph and up straight. The paper prints
 the windsock picture in the hour block with the mph number under it.
 The weather box ALSO carries four more fields (2026-10-26, for the
@@ -282,7 +287,8 @@ def sock_key(speed_mph):
     """Wind speed (mph, already rounded) -> windsock art key. The bands
     (the admin, 2026-10-23): under 5 mph the sock hangs limp, 5-12 mph
     it stands half-raised, 13 mph and up it flies straight out. The key
-    is always one of the three fixed pictures in images/windsock/."""
+    is always one of the three windsock words; each owns a picture set
+    in images/windsock/ and build_paper.py rotates through it."""
     if speed_mph < 5:
         return "limp"
     if speed_mph < 13:
