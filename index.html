@@ -4693,5 +4693,27 @@ body { font-family: Georgia, "Times New Roman", serif; }
   });
 })();
 </script>
+
+<script>
+/* The archive title fit (2026-12-08): the nameplate stands in
+   one line; if the line is wider than the sheet, the size steps
+   down until it fits, so the title never runs off the page. */
+(function () {
+  var h = document.getElementById('archive-title');
+  if (!h) return;
+  function fit() {
+    h.style.fontSize = '';
+    var max = h.parentElement ? h.parentElement.clientWidth : 0;
+    if (!max) return;
+    var size = parseFloat(window.getComputedStyle(h).fontSize);
+    var guard = 0;
+    while (h.scrollWidth > max && size > 10 && guard < 200) {
+      size -= 1; h.style.fontSize = size + 'px'; guard++;
+    }
+  }
+  window.addEventListener('resize', fit);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fit); else fit();
+})();
+</script>
 </body>
 </html>

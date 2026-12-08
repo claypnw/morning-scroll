@@ -800,5 +800,20 @@ img { max-width: 100%; }
 </script>
 
 <script src="guest-tablet-check.js"></script>
+
+<script>
+/* The past-scrolls carry (2026-12-08): the menu name in this
+   page's address (?from=...) rides along on the Past Morning
+   Scrolls button, so the archive's Menu button can send the
+   reader back to the menu they came from. No name in the
+   address: the button keeps the plain archive address and the
+   archive's Menu button keeps its standing default. */
+(function () {
+  var from = new URLSearchParams(window.location.search).get('from');
+  if (!from || ['admin', 'locals', 'hearth'].indexOf(from) < 0) return;
+  var box = document.querySelector('.pastscrolls a');
+  if (box) box.href = box.href + '?from=' + encodeURIComponent(from);
+})();
+</script>
 </body>
 </html>
