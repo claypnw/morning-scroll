@@ -33,8 +33,20 @@
   .gap { font-size:.88rem; color:var(--muted); font-style:italic; }
   footer { margin-top:28px; border-top:3px double var(--rule); padding-top:12px; color:var(--muted); font-size:.82rem; text-align:center; }
 </style>
+
+<style>
+/* The Menu button (Clay, 2026-12-08): top left, the same dress
+   as the Trails and archive buttons; print drops it. */
+.menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
+  display: inline-block; padding: 8px 14px; color: #e8b64c;
+  background: rgba(24,15,9,.88); border: 2px solid #8f8068;
+  border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700; font-size: 11pt; text-decoration: none; }
+@media print { .menu-back { display: none; } }
+</style>
 </head>
 <body>
+  <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Menu</a>
 <div class="page">
 
   <div class="pubdate">Published: December 8, 2026</div>
@@ -311,5 +323,27 @@
   </footer>
 
 </div>
+
+<script>
+/* The return road (Clay, 2026-12-08): the Menu button takes the
+   reader back to the menu they came from — the menu that opened
+   this page named itself in the address (?from=...). No name, or
+   a name not in the table: the button keeps the Hearth (guest)
+   menu address printed in this page. */
+(function () {
+  var MENUS = {
+    "admin": "https://claypnw.github.io/menu/admin-menu.html",
+    "locals": "https://claypnw.github.io/menu/locals-menu.html",
+    "locals-admin": "https://claypnw.github.io/menu/locals-menu.html?from=admin",
+    "hearth": "https://claypnw.github.io/menu/hearth-menu.html",
+    "hearth-admin": "https://claypnw.github.io/menu/hearth-menu.html?from=admin",
+    "front": "https://claypnw.github.io/menu/"
+  };
+  var from = new URLSearchParams(window.location.search).get("from");
+  if (!from || !MENUS[from]) return;
+  var back = document.querySelectorAll("a.menu-back");
+  for (var i = 0; i < back.length; i++) back[i].href = MENUS[from];
+})();
+</script>
 </body>
 </html>
