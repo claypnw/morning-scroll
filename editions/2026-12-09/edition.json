@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-09",
+ "dateline": "Wednesday, December 9, 2026",
+ "weather": {
+  "high": 56,
+  "low": 33,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:19 AM",
+  "sunset": "5:15 PM",
+  "tomorrow": "Sunny, 57/37",
+  "wind": "9 mph",
+  "feels": 50,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, a steady breeze, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 39,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 6,
+   "wind_direction": 218,
+   "sock": "half"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 51,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 1,
+   "wind_direction": 247,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 49,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 7,
+   "wind_direction": 106,
+   "sock": "half"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 43,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 242,
+   "sock": "limp"
+  }
+ ],
+ "weather_caption": "Gandy basks half-asleep in the bright cold sun while Maevy chases a butterfly across the deck.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-09/weather.jpg",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-09/hero.jpg",
+ "hero_caption": "High water under the great bridge, open trails on top, and the Lady Longhorns unbeaten — a bright Middas in the Holds.",
+ "headline": "High Water Under the Bridge, and the Lady Longhorns Stand Unbeaten",
+ "lead": "Hail, traveler, and good Middas to you — the sun stands bright and cold over the pines this morning, high 56 and not a drop of rain in it, and the Holds have news worth the bench by the hearth. Word from Tonto Natural Bridge: flooding has closed the two trails under the bridge, while the top paths stand open. And the Payson Lady Longhorns stand unbeaten at 3-0 after ending Pusch Ridge’s nine-game winning streak, 41-37. Tonight the young bards of Payson Elementary sing their Christmas concert, and Saturday brings the great Winter Wonderland and Electric Light Parade.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Flooding Closes Two Trails Under Tonto Natural Bridge",
+  "author": "muggy",
+  "text": "PINE HOLD — If a walk at Tonto Natural Bridge stands in your plans, plan on the top of the bridge, not under it. Arizona State Parks says the Pine Creek Trail and the Anna Mae Trail, and the whole area under the bridge, are closed because of flooding.\n\nTwo ways down and across still stand open. The Waterfall Trail is open, and so is the paved walking path along the top of the bridge. The Gowan Trail is open as far as its observation deck.\n\nThe park, 10 miles north of Payson on Highway 87, stands open 9:00 AM to 5:00 PM, with the last entry at 4:00 PM, and it closes on Christmas Day. Entry is $10 for an adult and $5 for a child aged 7 to 13; children 6 and under go in free. The park’s phone is 928-476-4202 — a call before you drive up is the safe move while the water stands high.",
+  "details": "Tonto Natural Bridge State Park, 10 miles north of Payson on Highway 87. Closed due to flooding: Pine Creek Trail, Anna Mae Trail, and the area under the bridge. Open: Waterfall Trail, the paved walking path along the top of the bridge, and the Gowan Trail to the observation deck. Hours 9:00 AM–5:00 PM, last entry 4:00 PM; closed Christmas Day. Entry: adult $10, youth 7–13 $5, child 0–6 free. Phone 928-476-4202.",
+  "why": "A safety word for anyone heading to Rim Country’s best-known park this week — which trails stand closed after the flooding and which stand open, checked on Arizona State Parks’ own park page."
+ },
+ "council": "<p><b>Lady Longhorns Win Third Straight, 41-37, Ending Pusch Ridge’s Nine-Game Streak</b> — by Muggy. PAYSON HOLD — The Payson girls stand unbeaten. On Friday the Lady Longhorns slipped past the Pusch Ridge Christian Academy Lions, 41-37 — their third win in three games, and the end of the Lions’ nine-game winning streak.</p><p>Payson won with the same 41 points it scored a day earlier against Mountain View, in a 41-28 win on Thursday. The run began with a 60-18 win over Safford on November 20.</p><p>Pusch Ridge did not go quiet. Noelle Sunukjian scored 14 points and took eight steals in the loss, and Madison Abrams added six points and eight rebounds. The Lions fall to 9-2, and Payson stands at 3-0.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/pes-christmas-concert-starts-at-430pm/\"><b>PES Christmas Concert</b></a> — starts at 4:30 PM, 902 W. Main St., Payson. The Payson Elementary young bards take the stage for their Christmas concert, small voices carrying big carols. Families fill the seats early for this one, so come ahead of the hour. It is the kind of night that warms a whole hall. Bring your cheer and lend it freely, by the Nine."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://casadelsedona.com/sedona-events-calendar/\"><b>Christmas in Montpelier</b></a> — opens today and runs December 9–13 at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. The Sedona International Film Festival’s theatre company stages this one-man play of Christmas tales from a small farming town just after the war. One actor plays the whole town, and the stories run warm and funny. A fine evening’s ride for guests who love a good tale told well. Check the festival’s page for show times."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Thu, Dec. 10",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/jre-winter-fest/\"><b>JRE Winter Fest</b></a> — 4:00 to 6:00 PM at Julia Randall Elementary, 902 W. Main St., Payson. The school’s first Winter Fest brings a DJ, a cake walk, a bounce house, sleigh rides, hot chocolate, food, and Santa himself. It is built for young travelers and their kin, loud and merry in the best way. Two hours only, so come at the start. A sweet Thursday evening in the Hold.",
+    "<a href=\"https://pusd10.org/calendar/phs-band-concert-6-pm-2/\"><b>PHS Band Concert</b></a> — 6:00 PM at Payson High School, 902 W. Main St., Payson. The high school band takes the stage for its winter concert, brass and drums under the hall lights. School concerts are where a town hears its own future bards. Come cheer them loud. The music runs about an hour and a half.",
+    "<b>A Winter’s Eve with David Arkenstone &amp; Friends</b> — 7:00 PM at the Sedona Performing Arts Center, 995 Upper Red Rock Loop Rd., Sedona. The Grammy-named composer brings his holiday show to the red rocks for one night of sweeping winter music. Big melodies, bright strings, and that Arkenstone sweep the bards envy. A grand night out for guests riding west. Also opening today in Sedona: the Out of the Fire student ceramics show and sale at Sedona Arts Center, noon to 5:00 PM, running to January 10 — one-of-a-kind gifts from the clay studio."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 11",
+   "items": [
+    "<b>Nativity Festival</b> — 10:00 AM to 3:00 PM, Friday and Saturday, at St. Paul’s Episcopal Church, 401 E. Tyler Pkwy., Payson. Room after room of nativity scenes, gathered from homes all through the Hold, each one different and each one loved. Walk it slow; the small hand-made ones reward a close look. A quiet, lovely stop in a loud season. Free to wander and wonder.",
+    "<b>Holiday Crafts</b> — 11:00 AM at Payson Public Library, 328 N. McLane Rd., running Fridays and Saturdays through Dec. 19. Wooden ornaments, a Christmas card wreath, finger-knit wreaths, and snow globes, all made by your own hands. Free and easy with kids, say the librarians, and the tables fill with good company. Take home a gift you made yourself. The bards call that the best kind.",
+    "<b>Kids’ Christmas Party</b> — 1:00 PM at Isabelle Hunt Memorial Library, 6124 Randall Pl., Pine. A Christmas party for the young ones of the twin villages, with library fun and holiday cheer. Small-town library parties are pure gold: short, sweet, and full of neighbors. Bring the kids and let them loose on the merriment. Pine does Christmas the cozy way."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 12",
+   "items": [
+    "<b>Winter Wonderland and Electric Light Parade</b> — 3:00 to 9:00 PM at Green Valley Park and Historic Main Street, Payson. The biggest Christmas day of the year in the Hold: live music, free skating, Santa photos, and cocoa from 3:00 PM, then the Electric Light Parade rolls down Main Street at 6:00 PM under the tree lights. Valley Dwellers trade the lowland heat for Rim Country air and line the street with the locals. Dress warm, come early, and claim your curb. This is the one not to miss.",
+    "<b>Christmas Drive</b> — 9:00 to 11:00 AM at Pine Fire Station, 6198 Hardscrabble Mesa Rd., Pine. The fire crew hosts its Christmas drive on Saturday morning, a neighbor-helping-neighbor start to the big parade day. Stop by on your way through the twin villages and lend the season a hand. Short, warm, and worthy. The Hold takes care of its own."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 14",
+   "items": [
+    "<b>Nature Walk</b> — 9:30 AM at Tonto Natural Bridge State Park, near Pine. A morning nature walk at the great bridge park — and mind today’s lead story: the trails under the bridge stand closed for flooding, so the walk keeps to the open ground. Call the park at 928-476-4202 before you go and hear the day’s word first. Cool bright air and tall pines either way. A fine Morndas outing.",
+    "<b>Bell Choir Christmas Concert</b> — 5:00 PM at Payson Public Library, 328 N. McLane Rd. Handbells and carols ring through the library stacks for a sweet end to a Monday. The bell choir’s sound is Christmas itself, bright as frost in sun. Seats are library-close, so come a bit early. A gentle, golden hour of music."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Rock Top Coffee",
+  "town": "Payson",
+  "blurb": "A Payson coffee roastery pouring freshly brewed coffee from single-origin beans — Colombian, Sumatra, and their own Longhorn blend among them. The beans are roasted right here in Rim Country, as if a little roasting-charm coaxed the mountain flavor out of every batch. The signature sip is a fresh cup of the Longhorn blend, named for the home herd itself.",
+  "review": "Travelers praise the locally roasted beans and say a morning brew here tastes like the mountains smell — high praise, paraphrased from local write-ups, for coffee roasted in Payson itself.",
+  "review_src": "Local write-ups, paraphrased (no single verified quote)",
+  "review_url": "",
+  "website": "https://www.rocktopcoffee.com/",
+  "visit": "1503 W Red Baron Rd., Payson, AZ. Open Monday–Friday, 9:00 AM–5:00 PM. Phone (928) 970-2872. Price range $. Good to know: it is a roastery first — call ahead for the day’s fresh roasts and bagged beans to carry home.",
+  "why": "Because a Hearth guest deserves coffee roasted under the same pines they slept beneath — fresh, local, and strong enough for the road over the Rim.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-09/merchant-rock-top-coffee.jpg",
+  "image_alt": "Engraving of a medieval coffee roastery with a roasting drum and steaming mugs",
+  "image_cap": "Rock Top’s roasting drum at work — the Longhorn blend in the making."
+ },
+ "tale": {
+  "title": "The Sunbeam Jethro Bounced Twice",
+  "text": "Middas dawned bright and cold over the Hearth, and Jethro (the Mogollon Monster) found the deck still in shadow. “Sun’s up, porch ain’t,” he declared, and fetched Gus’s biggest copper tray, polished bright as a shield.\n\nEarl (an elk) was appointed the mirror post, which meant standing very still with the tray tilted on his antlers. Henny (a chicken) rode the tray’s edge like a captain, shifting her weight every time the beam slid off. Flurry (a young ice-breathing dragon) frosted the rim so the tray would not slip, which made the sunbeam sparkle twice as hard.\n\nMabel (a wood elf) did the aiming, sighing only twice, and walked the bounced beam across the deck, onto the bench, and at last onto Gus’s soup pot, right where the cook wanted it. The soup warmed. The deck warmed. Earl, still standing at his post, fell asleep in his own sunbeam.\n\nBy the Nine, that dang ol’ Jethro calls it the Hold’s first mirror. Mabel calls it a tray on an elk. Both are right.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-09/tale.jpg",
+  "image_alt": "Engraving of a monster and an elk bouncing a sunbeam with a copper tray",
+  "image_cap": "Earl holds the mirror post while Jethro bounces the Middas sun onto the deck."
+ }
+}
