@@ -207,7 +207,7 @@ function showReadError() {
   countEl.textContent = '';
 }
 
-fetch('yard-sales-data.json').then(function (r) {
+fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/yard-sales-data.json?v=' + Date.now()).then(function (r) {
   if (!r.ok) throw new Error('read failed');
   return r.json();
 }).then(function (data) {
