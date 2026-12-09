@@ -73,16 +73,18 @@ Before making Step 3's edits, download the current `index.html` from
 `https://raw.githubusercontent.com/claypnw/morning-scroll/main/index.html`
 and save it over `publish-upload/index.html`. Apply Step 3's edits to this
 fresh copy. Do the same for `scroll-search-index.json` if it was ever edited
-directly on GitHub.
+directly on GitHub. The same holds for `archive-data.json`, the archive list's
+data file (added 2026-12-09).
 
-Upload set for each edition = **7 files**:
+Upload set for each edition = **8 files**:
 1. `index.html` (updated — see Step 3)
 2. `scroll-search-index.json` (updated — see Step 4)
-3. `payson-morning-scroll-YYYY-MM-DD.pdf`
-4. `scroll-YYYY-MM-DD-page-1-r1-<hash>.png`
-5. `scroll-YYYY-MM-DD-page-2-r1-<hash>.png`
-6. `scroll-YYYY-MM-DD-page-3-r1-<hash>.png`
-7. `scroll-YYYY-MM-DD-page-4-r1-<hash>.png`
+3. `archive-data.json` (updated — see Step 4)
+4. `payson-morning-scroll-YYYY-MM-DD.pdf`
+5. `scroll-YYYY-MM-DD-page-1-r1-<hash>.png`
+6. `scroll-YYYY-MM-DD-page-2-r1-<hash>.png`
+7. `scroll-YYYY-MM-DD-page-3-r1-<hash>.png`
+8. `scroll-YYYY-MM-DD-page-4-r1-<hash>.png`
 
 (Page count varies by edition — adjust the PNG list. Never JPEG: torn edges
 need PNG alpha or the fray bakes to white.)
@@ -91,8 +93,11 @@ need PNG alpha or the fray bakes to white.)
 
 Make ALL of these edits to the local copy before uploading:
 
-1. **Issue list:** Add the new issue ABOVE the previous newest, with date,
-   headline, greeting, and links to the PDF + reader.
+1. **Issue list:** The list no longer stands in index.html (the archive-list
+   change, 2026-12-09). The archive page reads `archive-data.json` when it
+   opens and lays the editions down 50 at a time. The new edition's entry
+   is prepended to that file — see Step 4. Nothing in the list is edited
+   in index.html.
 2. **Reader section:** Add a new reader block with the 4 page-image filenames
    (exact hashed names from Step 2).
 3. **Date slider:** Extend the end date through the new edition date.
@@ -112,6 +117,16 @@ Prepend the new edition entry. Schema keys (exact):
 `text` = full edition text from `search-text.txt` in the staging folder.
 `vol` = YYMM of the edition date (e.g. `2610`), `no` = zero-padded day
 (e.g. `05`).
+
+In the same run, prepend the new edition's entry to `archive-data.json`
+(archive_update.py does both files in one run). Record keys (exact):
+`date`, `href`, `weekday`, `day_label`, `month`, `teaser`, `quote`,
+`headline`, `vol`, `no` — the title link its date calls for, the
+200-character greeting teaser, and `quote` = `straight` for new editions.
+The file's records stand newest first, in the order the archive page
+shows them; the page figures each month's count from the records
+themselves.
+
 
 ## Step 5 — Publisher's Pre-Publication Checklist (industry standards, adopted 2026-10-12)
 
