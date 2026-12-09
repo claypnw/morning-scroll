@@ -8,432 +8,192 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
+
   :root { --ink:#26221c; --muted:#6b6257; --gold:#8a6a2a; --rule:#c9bda4; }
   * { box-sizing:border-box; }
-  body {
-    margin:0; font-family:"Source Sans 3","Trebuchet MS",sans-serif; color:var(--ink);
-    background: radial-gradient(120% 60% at 50% 0%, #f9f1de 0%, #f3e9cf 45%, #e9d6ab 100%);
-    min-height:100vh; padding:28px 18px 40px;
-  }
+  body { margin:0; font-family:"Source Sans 3","Trebuchet MS",sans-serif; color:var(--ink); background: radial-gradient(120% 60% at 50% 0%, #f9f1de 0%, #f3e9cf 45%, #e9d6ab 100%); min-height:100vh; padding:28px 18px 40px; }
   .page { max-width:680px; margin:0 auto; }
-  a.menu-back {
-    position:absolute; top:12px; left:12px; z-index:50;
-    display:inline-block; padding:10px 16px; color:#e8b64c;
-    background:rgba(24,15,9,.85); border:2px solid #8f8068; border-radius:10px;
-    font-weight:700; font-size:1rem; text-decoration:none;
-  }
   .masthead { text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; margin-bottom:18px; }
   .masthead h1 { font-family:"Alegreya SC",Georgia,serif; font-size:2rem; margin:0; color:#3a2c18; letter-spacing:1px; }
   .masthead .tag { color:var(--muted); font-size:.92rem; margin:4px 0 0; }
-  .edition {
-    background:rgba(255,255,255,.45); border:1px solid var(--rule); border-radius:10px;
-    padding:14px 16px; margin-bottom:14px;
-  }
-  .edition h2 { font-family:"Alegreya SC",Georgia,serif; font-size:1.15rem; margin:0 0 4px; color:#2e2414; }
-  .edition h2 a { color:#2e2414; text-decoration:none; }
-  .edition h2 a:hover { text-decoration:underline; }
-  .edition .dateline { font-size:.85rem; color:var(--gold); font-weight:600; margin-bottom:6px; }
-  .edition p { margin:6px 0; font-size:.95rem; line-height:1.55; }
+  .masthead .dateline { color:var(--gold); font-weight:600; font-size:.9rem; margin:6px 0 0; }
+  .pubdate { text-align:right; font-size:.82rem; color:var(--muted); font-weight:600; margin:-8px 0 12px; letter-spacing:.5px; }
+  .edition-note { background:#fff8e6; border:1px solid var(--gold); border-radius:8px; padding:10px 14px; font-size:.88rem; color:#5a4a28; margin-bottom:20px; }
+  h2.section { font-family:"Alegreya SC",Georgia,serif; font-size:1.25rem; color:#3a2c18; border-bottom:1px solid var(--rule); padding-bottom:4px; margin:26px 0 12px; }
+  .meeting { background:rgba(255,255,255,.45); border:1px solid var(--rule); border-radius:10px; padding:14px 16px; margin-bottom:14px; }
+  .meeting h3 { font-family:"Alegreya SC",Georgia,serif; font-size:1.08rem; margin:0 0 6px; color:#2e2414; }
+  .meeting .meta { font-size:.88rem; color:var(--muted); margin-bottom:8px; }
+  .meeting .secupdate { font-size:.8rem; color:var(--gold); font-weight:600; margin:-4px 0 8px; }
+  .meeting p { margin:6px 0; font-size:.95rem; line-height:1.55; }
+  .meeting .docs { font-size:.88rem; margin:8px 0 0; }
+  .docs .have { color:#2e7d32; font-weight:600; }
+  .docs .missing { color:#b5791f; font-weight:600; }
+  .meeting a { color:#1a5fb4; }
+  .vguide { background:#f7f2e4; border-left:3px solid var(--gold); padding:8px 12px; margin:10px 0 4px; font-size:.9rem; }
+  .vguide b { display:block; margin-bottom:4px; }
+  .gap { font-size:.88rem; color:var(--muted); font-style:italic; }
   footer { margin-top:28px; border-top:3px double var(--rule); padding-top:12px; color:var(--muted); font-size:.82rem; text-align:center; }
+
+</style>
+<style>
+
+/* The Menu button (Clay, 2026-12-08): top left, the same dress
+   as the Trails and archive buttons; print drops it. */
+.menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
+  display: inline-block; padding: 8px 14px; color: #e8b64c;
+  background: rgba(24,15,9,.88); border: 2px solid #8f8068;
+  border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700; font-size: 11pt; text-decoration: none; }
+@media print { .menu-back { display: none; } }
+
+  .day-pick { max-width:680px; margin:0 auto 16px; text-align:center; }
+  .day-pick label { font-weight:600; color:#5a4a28; margin-right:8px; }
+  .day-pick select { font:inherit; font-size:.95rem; padding:8px 10px;
+    border:1px solid #c9bda4; border-radius:8px; background:#fff8e6;
+    color:#26221c; max-width:100%; }
+  @media print { .day-pick { display:none; } }
 </style>
 </head>
 <body>
-<a class="menu-back" href="https://claypnw.github.io/menu/locals-menu.html">← Menu</a>
-<div class="page">
-  <div class="masthead">
-    <h1>The Steward's Ledger</h1>
-    <p class="tag">Public meetings of the Payson Hold, documented for its citizens.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-09.html">Edition 59 — December 9, 2026</a></h2>
-    <div class="dateline">Published December 9, 2026</div>
-    <p>Meeting day: the Payson Town Council meets today, Wednesday, December 9, at 4:00 PM in the Town Council Chambers, and no agenda for that meeting is posted yet. Follow-up check: the Planning &amp; Zoning Commission was scheduled to meet Monday, December 7, at 3:00 PM, and no agenda, recording, or minutes for that meeting is posted yet. No new materials were found in today's checks. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found, and the department's newest post is a holiday safety notice, not a community meeting; no Water Wheel minutes newer than June 25; and a search of Forest Service sources found no Payson-area meeting or comment period. The Town Council section, the Planning &amp; Zoning section, the watching list, and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-08.html">Edition 58 — December 8, 2026</a></h2>
-    <div class="dateline">Published December 8, 2026</div>
-    <p>Day-after check: the Planning &amp; Zoning Commission was scheduled to meet yesterday, Monday, December 7, at 3:00 PM, and no agenda, recording, or minutes for that meeting is posted yet. Day-before notice: the Payson Town Council meets tomorrow, Wednesday, December 9, at 4:00 PM in the Town Council Chambers, and no agenda for that meeting is posted yet. No new materials were found in today's checks. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found, and the department's newest post is a holiday safety notice, not a community meeting; no Water Wheel minutes newer than June 25; and a search of Forest Service sources found no Payson-area meeting or comment period. The Planning &amp; Zoning section, the Town Council section, the watching list, and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-07.html">Edition 57 — December 7, 2026</a></h2>
-    <div class="dateline">Published December 7, 2026</div>
-    <p>Meeting today: the Planning &amp; Zoning Commission meets today, Monday, December 7, at 3:00 PM in the Town Council Chambers, and no agenda for that meeting is posted yet. No new materials were found in today's checks, and no meeting was held yesterday, so no day-after check falls due. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found, and the department's newest post is a holiday safety notice, not a community meeting; no Water Wheel minutes newer than June 25; and a search of Forest Service sources found no Payson-area meeting or comment period. A December 3 joint study session recording found in search is Prescott Valley's session, not Payson's, and is not entered. The Planning &amp; Zoning section, the watching list, and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-06.html">Edition 56 — December 6, 2026</a></h2>
-    <div class="dateline">Published December 6, 2026</div>
-    <p>Day-before notice: the Planning &amp; Zoning Commission meets tomorrow, Monday, December 7, at 3:00 PM in the Town Council Chambers, and no agenda for that meeting is posted yet. No new materials were found in today's checks, and no meeting was held yesterday, so no day-after check falls due. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found, and the department's newest post is a holiday safety notice, not a community meeting; no Water Wheel minutes newer than June 25; and a search of Forest Service sources found no Payson-area meeting or comment period. The Planning &amp; Zoning section, the watching list, and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-05.html">Edition 55 — December 5, 2026</a></h2>
-    <div class="dateline">Published December 5, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes, and no agenda is posted yet for December 7; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found, and the department's newest post is a holiday safety notice, not a community meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page returned an access-denied answer, with a search finding no Payson-area meeting or comment period. The watching list and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-04.html">Edition 54 — December 4, 2026</a></h2>
-    <div class="dateline">Published December 4, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes, and no agenda is posted yet for December 7; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page returned an access-denied answer, with a search finding no Payson-area meeting or comment period. The watching list and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-03.html">Edition 53 — December 3, 2026</a></h2>
-    <div class="dateline">Published December 3, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system still lists December 1 as its newest past meeting, with its agenda and a minutes file posted and the recording indexed by agenda item with no written transcript text shown, shows no upcoming events, and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes, and no agenda is posted yet for December 7; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page returned an access-denied answer, with a search finding no Payson-area meeting or comment period. The watching list and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-02.html">Edition 52 — December 2, 2026</a></h2>
-    <div class="dateline">Published December 2, 2026</div>
-    <p>Day-after check: the Gila County Board of Supervisors held a regular meeting on December 1; its agenda and a minutes file are posted, and the recording stands on the meeting's page, indexed by agenda item, with no written transcript text shown in today's check. No meeting is scheduled today or tomorrow, so no day-before notice falls due. The county meeting system shows no upcoming events and still carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes, and no agenda is posted yet for December 7; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page returned an access-denied answer, with a search finding no Payson-area meeting or comment period. The new county section, the watching list, and the upcoming list update today; all other sections carry forward.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-12-01.html">Edition 51 — December 1, 2026</a></h2>
-    <div class="dateline">Published December 1, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, and the town schedule lists the next regular council meeting on December 9; the Planning &amp; Zoning listing still lists October 5 with its agenda only and no minutes, and no agenda is posted yet for December 7; the Houston Mesa agendas page still lists the November agenda as newest, with December 17 the remaining 2026 meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting and no new community meeting was found; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page returned an access-denied answer, with a search finding no Payson-area meeting or comment period. All sections carry forward with their own last-update dates.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-30.html">Edition 50 — November 30, 2026</a></h2>
-    <div class="dateline">Published November 30, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; no minutes for the October 5 Planning &amp; Zoning meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page lists its projects with no Payson-area meeting or comment period identified. All sections carry forward with their own last-update dates.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-29.html">Edition 49 — November 29, 2026</a></h2>
-    <div class="dateline">Published November 29, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; no minutes for the October 5 Planning &amp; Zoning meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page lists its projects with no Payson-area meeting or comment period identified. All sections carry forward with their own last-update dates.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-28.html">Edition 48 — November 28, 2026</a></h2>
-    <div class="dateline">Published November 28, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; no minutes for the October 5 Planning &amp; Zoning meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period. All sections carry forward with their own last-update dates.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-27.html">Edition 47 — November 27, 2026</a></h2>
-    <div class="dateline">Published November 27, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; no minutes for the October 5 Planning &amp; Zoning meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period. All sections carry forward with their own last-update dates.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-26.html">Edition 46 — November 26, 2026</a></h2>
-    <div class="dateline">Published November 26, 2026</div>
-    <p>Materials update: the Houston Mesa Fire District agendas page now lists a November 2026 agenda for the district's regular meeting held Thursday, November 19, at 5:00 PM at the Fire Station in Mesa del Caballo — the agenda carried approval of the October 15 minutes, the Chief's and Treasurer's reports, and old business on the Freedom Acres tanks, the generator installation, and merging districts with East Verde Estates. No meeting was held yesterday and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. No other new materials were found today: the county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing for the November 24 work session; the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session; no minutes for the October 5 Planning &amp; Zoning meeting; the Board of Adjustment final approved minutes are not yet posted; no follow-up for the October 22 Police Department meeting; no Water Wheel minutes newer than June 25; and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-25.html">Edition 45 — November 25, 2026</a></h2>
-    <div class="dateline">Published November 25, 2026</div>
-    <p>Day-after check: the Gila County Board of Supervisors was scheduled to hold a work session yesterday, Tuesday, November 24, at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel, per the Board's 2026 calendar — the county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and carries no listing at all for the November 24 work session, so no agenda, recording, minutes, or transcript for it is posted there. No meeting is scheduled today or tomorrow, so no day-before notice falls due. No new materials were found today: the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, the Houston Mesa agendas page is unchanged with the October agenda still newest, no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-24.html">Edition 44 — November 24, 2026</a></h2>
-    <div class="dateline">Published November 24, 2026</div>
-    <p>Meeting day: the Gila County Board of Supervisors holds a work session today, Tuesday, November 24, at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel, per the Board's 2026 calendar — the county meeting system shows no upcoming events, still lists November 17 as its newest past meeting, and no agenda for the work session is posted there yet; the day-after check is due in the November 25 edition. No meeting was held yesterday and none is scheduled tomorrow, so no day-after check and no day-before notice fall due. No new materials were found today: the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, the Houston Mesa agendas page is unchanged with the October agenda still newest, no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-23.html">Edition 43 — November 23, 2026</a></h2>
-    <div class="dateline">Published November 23, 2026</div>
-    <p>Day-before notice: the Gila County Board of Supervisors holds a work session tomorrow, Tuesday, November 24, per the Board's 2026 calendar, and no agenda for it is posted in the county meeting system yet, which still lists November 17 as its newest past meeting. No meeting was held yesterday and none is scheduled today, so no day-after check falls due. No new materials were found today: the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, the Houston Mesa agendas page is unchanged with the October agenda still newest, no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-22.html">Edition 42 — November 22, 2026</a></h2>
-    <div class="dateline">Published November 22, 2026</div>
-    <p>A quiet day: no meeting covered by the Ledger was held yesterday, Saturday, November 21, and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The next meeting is the Gila County Board of Supervisors work session on Tuesday, November 24, per the Board's 2026 calendar, with its day-before notice due in the November 23 edition; the county meeting system shows no upcoming events and still lists November 17 as its newest past meeting. No new materials were found today: the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, the Houston Mesa agendas page is unchanged with the October agenda still newest, no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-21.html">Edition 41 — November 21, 2026</a></h2>
-    <div class="dateline">Published November 21, 2026</div>
-    <p>A quiet day: no meeting covered by the Ledger was held yesterday, Friday, November 20, and none is scheduled today or tomorrow, so no day-after check and no day-before notice fall due. The next meeting is the Gila County Board of Supervisors work session on Tuesday, November 24, per the Board's 2026 calendar, with its day-before notice due in the November 23 edition; the county meeting system shows no upcoming events and still lists November 17 as its newest past meeting. No new materials were found today: the town's Granicus listing still lists November 10 as its newest meeting with no minutes yet and no listing for the November 19 special session, the Houston Mesa agendas page is unchanged with the October agenda still newest, no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and the Tonto National Forest projects page lists 32 projects with no Payson-area meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-20.html">Edition 40 — November 20, 2026</a></h2>
-    <div class="dateline">Published November 20, 2026</div>
-    <p>Day-after checks: the Payson Town Council held its special session yesterday, Thursday, November 19 at 3:00 PM in the Town Council Chambers, Town Hall, 303 N Beeline Hwy, and the Houston Mesa Fire District board met yesterday at 5:00 PM at the Fire Station in Mesa del Caballo — no agenda, recording, or minutes for the special session were found in the town's Granicus listing, which still lists November 10 as its newest meeting with no minutes yet, and the Houston Mesa agendas page is unchanged with the October agenda still newest and no November agenda posted. No meeting is scheduled tomorrow; the next meeting is the Gila County Board of Supervisors work session on Tuesday, November 24, with its day-before notice due in the November 23 edition. No new materials were found today: no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 17 as its newest past meeting with no upcoming events, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period on the forest projects page.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-19.html">Edition 39 — November 19, 2026</a></h2>
-    <div class="dateline">Published November 19, 2026</div>
-    <p>Meetings today, Thursday, November 19: the Payson Town Council special session at 3:00 PM in the Town Council Chambers, Town Hall, 303 N Beeline Hwy, and the Houston Mesa Fire District board at 5:00 PM at the Fire Station in Mesa del Caballo — no agenda for the special session was found in Granicus, which still lists November 10 as its newest meeting with no minutes yet, and the Houston Mesa agendas page is unchanged with the October agenda still newest. Day-after checks for both meetings are due in the November 20 edition. No meeting was held yesterday and no new materials were found today: no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 17 as its newest past meeting with no upcoming events and its next meeting a work session on November 24, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-18.html">Edition 38 — November 18, 2026</a></h2>
-    <div class="dateline">Published November 18, 2026</div>
-    <p>Day-after check: the Gila County Board of Supervisors held its regular meeting yesterday, Tuesday, November 17 at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel — the county's meeting system now lists that meeting as its newest past meeting, with its agenda posted, a minutes file posted, and a written transcript posted on the meeting's page, and the meeting is documented in full in the edition, with a timestamped viewing guide. Day-before notices for tomorrow, Thursday, November 19: the Payson Town Council special session at 3:00 PM and the Houston Mesa Fire District board at 5:00 PM — no agenda for the special session was found in Granicus, and the Houston Mesa agendas page is unchanged with the October agenda still newest. No other new materials were found today: the Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-17.html">Edition 37 — November 17, 2026</a></h2>
-    <div class="dateline">Published November 17, 2026</div>
-    <p>Meeting day: the Gila County Board of Supervisors holds its regular meeting today, Tuesday, November 17 at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel — no agenda for that meeting was found in the county's meeting system in today's check, which still lists November 3 as its newest past meeting and shows no upcoming events; the day-after check is due in the November 18 edition. No meeting was held yesterday and no new materials were found today: the Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the Houston Mesa agendas page is unchanged with its next meeting on Thursday, November 19, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. Day-before notices for the November 19 Town Council special session and Houston Mesa board are due in the November 18 edition.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-16.html">Edition 36 — November 16, 2026</a></h2>
-    <div class="dateline">Published November 16, 2026</div>
-    <p>Day-before notice: the Gila County Board of Supervisors holds its regular meeting tomorrow, Tuesday, November 17 at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel — no agenda for that meeting was found in the county's meeting system in today's check, which still lists November 3 as its newest past meeting and shows no upcoming events. No meeting was held yesterday and no new materials were found today: the Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-15.html">Edition 35 — November 15, 2026</a></h2>
-    <div class="dateline">Published November 15, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events and its next regular meeting on the 2026 calendar for Tuesday, November 17, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-14.html">Edition 34 — November 14, 2026</a></h2>
-    <div class="dateline">Published November 14, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-13.html">Edition 33 — November 13, 2026</a></h2>
-    <div class="dateline">Published November 13, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-12.html">Edition 32 — November 12, 2026</a></h2>
-    <div class="dateline">Published November 12, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council November 10 meeting still carries its agenda and a video of 53 minutes in Granicus, with no minutes listed yet; the October 28 and October 14 minutes stand as documented. No minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-11.html">Edition 31 — November 11, 2026</a></h2>
-    <div class="dateline">Published November 11, 2026</div>
-    <p>Day-after check: the Payson Town Council held its regular meeting yesterday, Tuesday, November 10 at 4:00 PM in the Town Council Chambers, Town Hall, 303 N Beeline Hwy — the town's Granicus listing now carries that meeting as its newest archived meeting, with its agenda posted and a video of 53 minutes, and no minutes listed yet. Materials update: the minutes of the October 28 Town Council meeting are now posted in Granicus, and the minutes of the October 14 meeting are also listed there; the October 28 minutes are documented in full, including the Town Manager's report, the postponement of Ordinance 2026-109, and the waste collection award. No meeting is scheduled tomorrow, so no new day-before notice is due. No other new materials were found today: no minutes for the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-10.html">Edition 30 — November 10, 2026</a></h2>
-    <div class="dateline">Published November 10, 2026</div>
-    <p>Meeting today: the Payson Town Council holds its regular meeting today, Tuesday, November 10 at 4:00 PM in the Town Council Chambers, Town Hall, 303 N Beeline Hwy — the public may attend in person or watch or listen by Zoom using the link and phone numbers printed in the agenda, the chambers open one hour before, and meetings are streamed live on the Town's official YouTube channel; the amended agenda was re-read today and stands documented in full in the edition. The day-before notice ran in Edition 29, no meeting is scheduled tomorrow so no new day-before notice is due, no meeting was held yesterday, and the day-after check of today's Council meeting is due in the November 11 edition. No new materials were found today: no minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-09.html">Edition 29 — November 9, 2026</a></h2>
-    <div class="dateline">Published November 9, 2026</div>
-    <p>Day-before notice: the Payson Town Council holds its regular meeting tomorrow, Tuesday, November 10 at 4:00 PM in the Town Council Chambers, Town Hall, 303 N Beeline Hwy — the public may attend in person or watch or listen by Zoom using the link and phone numbers printed in the agenda, the chambers open one hour before, and meetings are streamed live on the Town's official YouTube channel; the amended agenda stands as documented in Edition 26. No meeting was held yesterday and no new materials were found today: no minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-08.html">Edition 28 — November 8, 2026</a></h2>
-    <div class="dateline">Published November 8, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow; the day-before notice for the Tuesday, November 10 Town Council meeting is due in the November 9 edition. No minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. The amended agenda for the Tuesday, November 10 Town Council meeting stands as documented in Edition 26.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-07.html">Edition 27 — November 7, 2026</a></h2>
-    <div class="dateline">Published November 7, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. No minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. The amended agenda for the Tuesday, November 10 Town Council meeting stands as documented in Edition 26.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-06.html">Edition 26 — November 6, 2026</a></h2>
-    <div class="dateline">Published November 6, 2026</div>
-    <p>Materials update: the amended agenda for the Payson Town Council regular meeting on Tuesday, November 10 is now posted in the town's Granicus listing and is documented in full — consent items including approval of the October 28 minutes and Resolution 2026-046 (PFAS settlements), the second public hearing on Ordinance 2026-110, Resolutions 2026-045, 2026-047, and 2026-048, the 2027 meeting schedule, and board and commission appointments, with three appointment items removed in the amended agenda. No meeting was held yesterday and none is scheduled tomorrow. No other new materials were found today: no minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-05.html">Edition 25 — November 5, 2026</a></h2>
-    <div class="dateline">Published November 5, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council October 28 meeting still carries its agenda and recording with no minutes listed, and no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no recording, minutes, or follow-up post for the October 22 Police Department meeting, the county meeting system still lists November 3 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-04.html">Edition 24 — November 4, 2026</a></h2>
-    <div class="dateline">Published November 4, 2026</div>
-    <p>Day-after check: the Gila County Board of Supervisors held its regular meeting yesterday, Tuesday, November 3 at 10:00 AM in Globe, televised to Payson — its revised agenda, minutes file, and a written transcript of its recording are now posted in the county meeting system, and the full meeting with a viewing guide is documented. No other new agendas, minutes, or recordings were found today: no minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. No meeting is scheduled tomorrow.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-03.html">Edition 23 — November 3, 2026</a></h2>
-    <div class="dateline">Published November 3, 2026</div>
-    <p>Meeting today: the Gila County Board of Supervisors holds a regular meeting today, Tuesday, November 3 at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel — the county meeting system showed no upcoming events and no agenda for it in today's check. Day-after check: the Board's November 2 emergency meeting stands as documented in Edition 22, with its agenda, minutes file, audio recording, and written transcript posted, and the county system still lists it as its newest past meeting. No new agendas, minutes, or recordings were found today: no minutes for the October 28 or October 14 Town Council meetings or the October 5 Planning &amp; Zoning meeting, the Board of Adjustment final approved minutes are not yet posted, no follow-up for the October 22 Police Department meeting, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. Schedule note: the Town's schedule page lists a Special Town Council Meeting on Thursday, November 19 at 3:00 PM, in addition to the regular meeting on Tuesday, November 10. No meeting is scheduled tomorrow.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-02.html">Edition 22 — November 2, 2026</a></h2>
-    <div class="dateline">Published November 2, 2026</div>
-    <p>Day-before notice: the Gila County Board of Supervisors holds a regular meeting tomorrow, Tuesday, November 3 at 10:00 AM in Globe, televised to Payson and live-streamed on the county's YouTube channel — the county meeting system showed no upcoming events and no agenda for it in today's check. The Board's 2026 calendar, read today at the Board page on the county site, also confirms regular meetings on November 17 and a work session on November 24. No new agendas, minutes, or recordings were found today: the Town Council October 28 meeting still carries its agenda and recording with no minutes listed, and no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no recording, minutes, or follow-up post for the October 22 Police Department meeting, the county meeting system still lists October 27 as its newest past meeting, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. No meeting was held yesterday and none is held today — the Planning &amp; Zoning upcoming listing still shows December 7 only.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-11-01.html">Edition 21 — November 1, 2026</a></h2>
-    <div class="dateline">Published November 1, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow — the Planning &amp; Zoning Commission's Granicus upcoming listing still shows December 7, 2026 only, with no November 2 meeting listed. The Payson Town Council October 28 meeting still carries its agenda and recording with no minutes listed, and no new minutes were found for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no recording, minutes, or follow-up post for the October 22 Police Department meeting, the county meeting system still lists October 27 as its newest past meeting with no upcoming events — the county's 2026 calendar lists the next regular meeting on Tuesday, November 3, with no agenda posted yet — the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-31.html">Edition 20 — October 31, 2026</a></h2>
-    <div class="dateline">Published October 31, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council October 28 meeting still carries its agenda and recording with no minutes listed, and no new minutes were found for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no recording, minutes, or follow-up post for the October 22 Police Department meeting, the county meeting system still lists October 27 as its newest past meeting with no upcoming events — the county's 2026 calendar lists the next regular meeting on Tuesday, November 3, with no agenda posted yet — the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-30.html">Edition 19 — October 30, 2026</a></h2>
-    <div class="dateline">Published October 30, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. No meeting was held yesterday and none is scheduled tomorrow. The Payson Town Council October 28 meeting still carries its agenda and recording with no minutes listed, and no new minutes were found for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no recording, minutes, or follow-up post for the October 22 Police Department meeting, the county meeting system still lists October 27 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-29.html">Edition 18 — October 29, 2026</a></h2>
-    <div class="dateline">Published October 29, 2026</div>
-    <p>Day-after check: the Payson Town Council met Wednesday, October 28 — the town's Granicus listing now carries that meeting with its agenda posted and a video of 2 hours, 1 minute, and no minutes listed; the agenda (second public hearing on Ordinance 2026-109, first public hearing on Ordinance 2026-110, and four new-business items) is documented, and the Town's YouTube channel carries two recordings titled "Town Council Proclamations 10.28.26," the longer matching the Granicus video's length. Planning &amp; Zoning listing change: the Granicus upcoming listing now shows December 7, 2026 only — no November 2 meeting is listed — and the October 5 meeting still carries its agenda only. No meeting is scheduled tomorrow. No new minutes for the October 22 Police Department meeting, the October 14 Town Council meeting, or the October 6 Board of Adjustment meeting, the county meeting system still lists October 27 as its newest past meeting with no upcoming events, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-28.html">Edition 17 — October 28, 2026</a></h2>
-    <div class="dateline">Published October 28, 2026</div>
-    <p>Day-after check: the Gila County Board of Supervisors work session of Tuesday, October 27 is now listed in the county meeting system with its agenda, minutes file, and a written transcript with clock times — the five items and a viewing guide are documented. Meeting today: the Payson Town Council meets today, Wednesday, October 28 at 4:00 PM — the town's Granicus listing still shows October 14 as its newest meeting, agenda only, with no minutes yet and no agenda for today's meeting. No meeting is scheduled tomorrow. No new minutes for the October 22 Police Department meeting, the October 5 Planning &amp; Zoning meeting, or the October 6 Board of Adjustment meeting, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-27.html">Edition 16 — October 27, 2026</a></h2>
-    <div class="dateline">Published October 27, 2026</div>
-    <p>Meeting today: the Gila County Board of Supervisors holds a work session today, Tuesday, October 27 — no agenda was posted in the county meeting system in today's check, which still lists October 20 as its newest past meeting and shows no upcoming events. Day-before notice: the Payson Town Council meets tomorrow, Wednesday, October 28 at 4:00 PM — no agenda was posted in today's check. Day-after check: no meeting was held yesterday. No new materials were found in today's other checks: no recording, minutes, or follow-up post for the October 22 Police Department Community Update Meeting, no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-26.html">Edition 15 — October 26, 2026</a></h2>
-    <div class="dateline">Published October 26, 2026</div>
-    <p>Day-before notice: the Gila County Board of Supervisors holds a work session tomorrow, Tuesday, October 27 — no agenda was posted in the county meeting system in today's check, which still lists October 20 as its newest past meeting and shows no upcoming events. No new materials were found in today's other checks: no agenda yet for the October 28 Town Council meeting, no recording, minutes, or follow-up post for the October 22 Police Department Community Update Meeting, no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. No meeting was held yesterday.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-25.html">Edition 14 — October 25, 2026</a></h2>
-    <div class="dateline">Published October 25, 2026</div>
-    <p>Quiet day: no new materials were found in today's checks. The county meeting system still lists October 20 as its newest past meeting and shows no upcoming events, so no agenda yet for the October 27 Supervisors work session, and no agenda yet for the October 28 Town Council meeting. No recording, minutes, or follow-up post for the October 22 Police Department Community Update Meeting, no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, the Houston Mesa agendas page is unchanged, no Water Wheel minutes newer than June 25, and no new Payson-area Forest Service meeting or comment period. No meeting was held yesterday and none is scheduled tomorrow.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-24.html">Edition 13 — October 24, 2026</a></h2>
-    <div class="dateline">Published October 24, 2026</div>
-    <p>Materials update: the agenda and the minutes file for the Gila County Board of Supervisors meeting of Tuesday, October 20, 2026, are posted in the county's meeting system and documented. Follow-up checks found no recording, minutes, or follow-up post yet for the October 22 Payson Police Department Community Update Meeting, no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. No meeting was held yesterday and none is scheduled tomorrow. Upcoming within seven days: a Supervisors work session on October 27 and the Town Council on October 28 — no agenda for either yet.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-23.html">Edition 12 — October 23, 2026</a></h2>
-    <div class="dateline">Published October 23, 2026</div>
-    <p>Day-after check: the Payson Police Department held its quarterly Community Update Meeting on Thursday, October 22 — no recording, minutes, or follow-up post had been published in today's check. Materials update: the Water Wheel Fire &amp; Medical District minutes for June 25, 2026, are posted and documented. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, no agenda or minutes yet for the October 20 Supervisors meeting, and the Houston Mesa agendas page is unchanged. Upcoming within seven days: a Supervisors work session on October 27 and the Town Council on October 28 — no agenda for either yet.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-22.html">Edition 11 — October 22, 2026</a></h2>
-    <div class="dateline">Published October 22, 2026</div>
-    <p>Meeting today: the Payson Police Department holds its quarterly Community Update Meeting today, Thursday, October 22 at 5:00 PM at the Police Department. Day-after check: no meeting was held yesterday, and a follow-up check on the October 20 Gila County Board of Supervisors meeting found no agenda or minutes yet. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. Upcoming within seven days: a Supervisors work session on October 27 and the Town Council on October 28 — no agenda for either yet.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-21.html">Edition 10 — October 21, 2026</a></h2>
-    <div class="dateline">Published October 21, 2026</div>
-    <p>Day-after check: the recording of the Gila County Board of Supervisors meeting held Tuesday, October 20, 2026, is now posted on the county's YouTube channel — no agenda or minutes for that meeting were located. Day-before notice: the Payson Police Department Community Update Meeting is Thursday, October 22 at 5:00 PM. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-20.html">Edition 9 — October 20, 2026</a></h2>
-    <div class="dateline">Published October 20, 2026</div>
-    <p>Meeting today: the Gila County Board of Supervisors holds its regular meeting today, Tuesday, October 20, 2026, in Globe, televised to Payson — no agenda was located in today's check. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. Day-after check for today's county meeting and the day-before reminder for the October 22 Police Department meeting are due in tomorrow's edition.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-19.html">Edition 8 — October 19, 2026</a></h2>
-    <div class="dateline">Published October 19, 2026</div>
-    <p>Day-before notice: the Gila County Board of Supervisors holds a regular meeting on Tuesday, October 20, 2026, in Globe, televised to Payson — no agenda was located in today's check. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. The Police Department Community Update Meeting is Thursday, October 22 at 5:00 PM.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-18.html">Edition 7 — October 18, 2026</a></h2>
-    <div class="dateline">Published October 18, 2026</div>
-    <p>New find: the Payson Police Department's quarterly Community Update Meeting is set for Thursday, October 22, 2026, at 5:00 PM at the Police Department (announced October 5). No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. Next county regular meeting is Tuesday, October 20; no agenda located yet — day-before notice due in the October 19 edition.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-17.html">Edition 6 — October 17, 2026</a></h2>
-    <div class="dateline">Published October 17, 2026</div>
-    <p>Quiet day: no new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings, and the Houston Mesa agendas page is unchanged. Next county regular meeting is Tuesday, October 20; no agenda located yet — day-before notice due in the October 19 edition.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-16.html">Edition 5 — October 16, 2026</a></h2>
-    <div class="dateline">Published October 16, 2026</div>
-    <p>Day-after check: the October 15 Houston Mesa Fire District meeting drew no follow-up posting — the district posts agendas only. No new minutes for the October 14 Town Council, October 5 Planning &amp; Zoning, or October 6 Board of Adjustment meetings. Next county regular meeting is Tuesday, October 20; no agenda located yet.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-15.html">Edition 4 — October 15, 2026</a></h2>
-    <div class="dateline">Published October 15, 2026</div>
-    <p>Meeting today: the Houston Mesa Fire District board meets at 5:00 PM, agenda still posted. Day-after check: the October 14 Payson Town Council recording is posted on the Town's YouTube channel; minutes are not yet published. No new Planning &amp; Zoning or Board of Adjustment minutes in today's check.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-14.html">Edition 3 — October 14, 2026</a></h2>
-    <div class="dateline">Published October 14, 2026</div>
-    <p>Meeting today: the Payson Town Council meets at 4:00 PM — the full agenda is documented, including a first public hearing on Ordinance 2026-109 (case P26-002, 1504 W. Country Club Drive), Resolution 2026-044, and four new-business items. Day-before notice: the Houston Mesa Fire District board meets Thursday, October 15, agenda re-verified. No new Planning &amp; Zoning or Board of Adjustment minutes in today's check.</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-13.html">Edition 2 — October 13, 2026</a></h2>
-    <div class="dateline">Published October 13, 2026</div>
-    <p>Day-before notice: the Payson Town Council meets Wednesday, October 14 — agenda posted and summarized, with how to attend, speak, and watch. The Houston Mesa Fire District October 15 agenda is posted, and the missing October 5 Planning &amp; Zoning Commission agenda has been located (minutes still pending).</p>
-  </div>
-
-  <div class="edition">
-    <h2><a href="stewards-ledger-2026-10-12.html">Edition 1 — Backfill: October 1–12, 2026</a></h2>
-    <div class="dateline">Published October 12, 2026</div>
-    <p>The Ledger opens its record: the Payson Planning &amp; Zoning Commission (Oct 5), the Payson Board of Adjustment (Oct 6), and the Gila County Board of Supervisors (Oct 6) — with agendas, recordings, and every gap stated plainly.</p>
-  </div>
-
-  <footer>
-    The Steward's Ledger — event-driven: upcoming notices the day before, publication checks the day after, material updates as they appear.
-  </footer>
+<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
+<div class="day-pick">
+  <label for="ledger-day">Day:</label>
+  <select id="ledger-day" aria-label="Choose a day of the Ledger"></select>
 </div>
+<div class="page" id="ledger-content"></div>
 <script>
-// Return road (added 2026-10-25): the "← Menu" link takes the visitor back
-// to the menu they came from. The menu that opened this page named itself in
-// the address (?from=...). No name in the address: the link printed in this
-// page stands as the default. The same name is carried forward on links to
-// our other pages, so the road home survives the whole visit.
-(function(){
-  var MENUS={
-    "admin":"https://claypnw.github.io/menu/admin-menu.html",
-    "locals":"https://claypnw.github.io/menu/locals-menu.html",
-    "locals-admin":"https://claypnw.github.io/menu/locals-menu.html?from=admin",
-    "hearth":"https://claypnw.github.io/menu/hearth-menu.html",
-    "hearth-admin":"https://claypnw.github.io/menu/hearth-menu.html?from=admin",
-    "front":"https://claypnw.github.io/menu/"
+/* The return road (Clay, 2026-12-08): every page remembers the
+   menu its reader came from and sends them back to that menu.
+   The menu that opened the visit named itself in the address
+   (?from=...); the page stores that name for the whole visit,
+   so the name survives pages whose links do not carry it. The
+   name is also carried onward on links to our own pages. No
+   stored name and no name in the address: the Menu button keeps
+   the Hearth (guest) address printed in the page, so a guest
+   can never be sent to the Admin menu. */
+(function () {
+  var MENUS = {
+    "admin": "https://claypnw.github.io/menu/admin-menu.html",
+    "locals": "https://claypnw.github.io/menu/locals-menu.html",
+    "locals-admin": "https://claypnw.github.io/menu/locals-menu.html?from=admin",
+    "hearth": "https://claypnw.github.io/menu/hearth-menu.html",
+    "hearth-admin": "https://claypnw.github.io/menu/hearth-menu.html?from=admin",
+    "front": "https://claypnw.github.io/menu/"
   };
-  var from=new URLSearchParams(window.location.search).get("from");
-  if(!from||!MENUS[from])return;
-  var back=document.querySelectorAll("a.menu-back");
-  for(var i=0;i<back.length;i++)back[i].href=MENUS[from];
-  var links=document.querySelectorAll("a[href]");
-  for(var j=0;j<links.length;j++){
-    var a=links[j];
-    if(a.classList&&a.classList.contains("menu-back"))continue;
-    var h=a.getAttribute("href");
-    if(!h||h.charAt(0)==="#")continue;
-    if(/\.pdf($|\?)/i.test(h))continue;
-    if(/^https?:\/\//i.test(h)&&h.indexOf("claypnw.github.io")<0)continue;
-    if(!/(\.html|\/)([?#]|$)/.test(h))continue;
-    if(/[?&]from=/.test(h))continue;
-    a.setAttribute("href",h+(h.indexOf("?")<0?"?":"&")+"from="+from);
+  var HOSTS = ["claypnw.github.io", "morning-scroll-53x.pages.dev",
+    "gilded-pages.pages.dev",
+    "my-daily-review.pages.dev", "report-on-muse-ai-communities.pages.dev",
+    "class-c-motorhome-search.pages.dev"];
+  var from = new URLSearchParams(window.location.search).get("from");
+  if (from && MENUS[from]) {
+    try { sessionStorage.setItem("menuFrom", from); } catch (e) {}
+  } else {
+    try { from = sessionStorage.getItem("menuFrom"); } catch (e) {}
   }
+  if (!from || !MENUS[from]) return;
+  var back = document.querySelectorAll("a.menu-back, a.menu-back-foot");
+  for (var i = 0; i < back.length; i++) back[i].href = MENUS[from];
+  var links = document.querySelectorAll("a[href]");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    if (a.classList && (a.classList.contains("menu-back") ||
+        a.classList.contains("menu-back-foot"))) continue;
+    var h = a.getAttribute("href");
+    if (!h || h.charAt(0) === "#") continue;
+    if (/\.pdf($|\?)/i.test(h)) continue;
+    if (/[?&]from=/.test(h)) continue;
+    var host = "";
+    var m = h.match(/^https?:\/\/([^\/]+)/i);
+    if (m) host = m[1];
+    if (host && HOSTS.indexOf(host) < 0) continue;
+    if (!/(\.html|\/)([?#]|$)/.test(h)) continue;
+    a.setAttribute("href", h + (h.indexOf("?") < 0 ? "?" : "&") +
+      "from=" + encodeURIComponent(from));
+  }
+})();
+</script>
+
+<script>
+/* The Steward's Ledger (2026-12-09): the Ledger stands as this one
+   page. The days stand in ledger-data/ beside this page — one file
+   per day, its blocks in the day's own order — and the day list in
+   ledger-data/index.json, newest first. This page reads the list
+   when it opens, opens on the current day, and lays the chosen
+   day's blocks down 50 at a time — the first 50 at once, then the
+   next 50 on their own — and never sorts. A new day now means a
+   new data file and a new first entry in the list; this page does
+   not change. The reads carry a per-day version stamp, so a
+   returning reader never silently gets a stale day. A day can be
+   named in the address (?date=YYYY-MM-DD); the page opens on it. */
+(function () {
+  var pickEl = document.getElementById('ledger-day');
+  var contentEl = document.getElementById('ledger-content');
+  if (!pickEl || !contentEl) return;
+  var PAGE_SIZE = 50;
+  var blocks = [];
+  var shown = 0;
+  var chain = 0;
+  var now = new Date();
+  var stamp = '' + now.getFullYear() +
+    ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2);
+
+  function showReadError() {
+    contentEl.innerHTML = "<p>The ledger can't be reached just now — a flash flood blocks the road ahead. Try again in a little while.</p>";
+  }
+
+  function renderMore(myChain) {
+    var stop = Math.min(shown + PAGE_SIZE, blocks.length);
+    while (shown < stop) {
+      contentEl.insertAdjacentHTML('beforeend', blocks[shown]);
+      shown++;
+    }
+    if (shown < blocks.length && myChain === chain) {
+      window.setTimeout(function () { renderMore(myChain); }, 50);
+    }
+  }
+
+  function loadDay(date) {
+    chain++;
+    var my = chain;
+    blocks = [];
+    shown = 0;
+    contentEl.innerHTML = '';
+    fetch('ledger-data/ledger-' + date + '.json?v=' + stamp)
+      .then(function (r) {
+        if (!r.ok) throw new Error('read failed');
+        return r.json();
+      }).then(function (data) {
+        if (my !== chain) return;
+        if (data.title) document.title = data.title;
+        blocks = data.blocks || [];
+        if (!blocks.length) { showReadError(); return; }
+        renderMore(my);
+      }).catch(function () { if (my === chain) showReadError(); });
+  }
+
+  fetch('ledger-data/index.json?v=' + stamp).then(function (r) {
+    if (!r.ok) throw new Error('read failed');
+    return r.json();
+  }).then(function (data) {
+    var days = data.days || [];
+    if (!days.length) { showReadError(); return; }
+    for (var i = 0; i < days.length; i++) {
+      var opt = document.createElement('option');
+      opt.value = days[i].date;
+      opt.textContent = days[i].label;
+      pickEl.appendChild(opt);
+    }
+    var wanted = new URLSearchParams(window.location.search).get('date');
+    var start = days[0].date;
+    for (var j = 0; j < days.length; j++) {
+      if (days[j].date === wanted) { start = wanted; break; }
+    }
+    pickEl.value = start;
+    pickEl.addEventListener('change', function () {
+      loadDay(pickEl.value);
+    });
+    loadDay(start);
+  }).catch(showReadError);
 })();
 </script>
 </body>

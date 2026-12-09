@@ -1,0 +1,299 @@
+{
+ "days": [
+  {
+   "date": "2026-12-09",
+   "edition": 59,
+   "label": "Edition 59 — December 9, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "edition": 58,
+   "label": "Edition 58 — December 8, 2026"
+  },
+  {
+   "date": "2026-12-07",
+   "edition": 57,
+   "label": "Edition 57 — December 7, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "edition": 56,
+   "label": "Edition 56 — December 6, 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "edition": 55,
+   "label": "Edition 55 — December 5, 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "edition": 54,
+   "label": "Edition 54 — December 4, 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "edition": 53,
+   "label": "Edition 53 — December 3, 2026"
+  },
+  {
+   "date": "2026-12-02",
+   "edition": 52,
+   "label": "Edition 52 — December 2, 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "edition": 51,
+   "label": "Edition 51 — December 1, 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "edition": 50,
+   "label": "Edition 50 — November 30, 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "edition": 49,
+   "label": "Edition 49 — November 29, 2026"
+  },
+  {
+   "date": "2026-11-28",
+   "edition": 48,
+   "label": "Edition 48 — November 28, 2026"
+  },
+  {
+   "date": "2026-11-27",
+   "edition": 47,
+   "label": "Edition 47 — November 27, 2026"
+  },
+  {
+   "date": "2026-11-26",
+   "edition": 46,
+   "label": "Edition 46 — November 26, 2026"
+  },
+  {
+   "date": "2026-11-25",
+   "edition": 45,
+   "label": "Edition 45 — November 25, 2026"
+  },
+  {
+   "date": "2026-11-24",
+   "edition": 44,
+   "label": "Edition 44 — November 24, 2026"
+  },
+  {
+   "date": "2026-11-23",
+   "edition": 43,
+   "label": "Edition 43 — November 23, 2026"
+  },
+  {
+   "date": "2026-11-22",
+   "edition": 42,
+   "label": "Edition 42 — November 22, 2026"
+  },
+  {
+   "date": "2026-11-21",
+   "edition": 41,
+   "label": "Edition 41 — November 21, 2026"
+  },
+  {
+   "date": "2026-11-20",
+   "edition": 40,
+   "label": "Edition 40 — November 20, 2026"
+  },
+  {
+   "date": "2026-11-19",
+   "edition": 39,
+   "label": "Edition 39 — November 19, 2026"
+  },
+  {
+   "date": "2026-11-18",
+   "edition": 38,
+   "label": "Edition 38 — November 18, 2026"
+  },
+  {
+   "date": "2026-11-17",
+   "edition": 37,
+   "label": "Edition 37 — November 17, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "edition": 36,
+   "label": "Edition 36 — November 16, 2026"
+  },
+  {
+   "date": "2026-11-15",
+   "edition": 35,
+   "label": "Edition 35 — November 15, 2026"
+  },
+  {
+   "date": "2026-11-14",
+   "edition": 34,
+   "label": "Edition 34 — November 14, 2026"
+  },
+  {
+   "date": "2026-11-13",
+   "edition": 33,
+   "label": "Edition 33 — November 13, 2026"
+  },
+  {
+   "date": "2026-11-12",
+   "edition": 32,
+   "label": "Edition 32 — November 12, 2026"
+  },
+  {
+   "date": "2026-11-11",
+   "edition": 31,
+   "label": "Edition 31 — November 11, 2026"
+  },
+  {
+   "date": "2026-11-10",
+   "edition": 30,
+   "label": "Edition 30 — November 10, 2026"
+  },
+  {
+   "date": "2026-11-09",
+   "edition": 29,
+   "label": "Edition 29 — November 9, 2026"
+  },
+  {
+   "date": "2026-11-08",
+   "edition": 28,
+   "label": "Edition 28 — November 8, 2026"
+  },
+  {
+   "date": "2026-11-07",
+   "edition": 27,
+   "label": "Edition 27 — November 7, 2026"
+  },
+  {
+   "date": "2026-11-06",
+   "edition": 26,
+   "label": "Edition 26 — November 6, 2026"
+  },
+  {
+   "date": "2026-11-05",
+   "edition": 25,
+   "label": "Edition 25 — November 5, 2026"
+  },
+  {
+   "date": "2026-11-04",
+   "edition": 24,
+   "label": "Edition 24 — November 4, 2026"
+  },
+  {
+   "date": "2026-11-03",
+   "edition": 23,
+   "label": "Edition 23 — November 3, 2026"
+  },
+  {
+   "date": "2026-11-02",
+   "edition": 22,
+   "label": "Edition 22 — November 2, 2026"
+  },
+  {
+   "date": "2026-11-01",
+   "edition": 21,
+   "label": "Edition 21 — November 1, 2026"
+  },
+  {
+   "date": "2026-10-31",
+   "edition": 20,
+   "label": "Edition 20 — October 31, 2026"
+  },
+  {
+   "date": "2026-10-30",
+   "edition": 19,
+   "label": "Edition 19 — October 30, 2026"
+  },
+  {
+   "date": "2026-10-29",
+   "edition": 18,
+   "label": "Edition 18 — October 29, 2026"
+  },
+  {
+   "date": "2026-10-28",
+   "edition": 17,
+   "label": "Edition 17 — October 28, 2026"
+  },
+  {
+   "date": "2026-10-27",
+   "edition": 16,
+   "label": "Edition 16 — October 27, 2026"
+  },
+  {
+   "date": "2026-10-26",
+   "edition": 15,
+   "label": "Edition 15 — October 26, 2026"
+  },
+  {
+   "date": "2026-10-25",
+   "edition": 14,
+   "label": "Edition 14 — October 25, 2026"
+  },
+  {
+   "date": "2026-10-24",
+   "edition": 13,
+   "label": "Edition 13 — October 24, 2026"
+  },
+  {
+   "date": "2026-10-23",
+   "edition": 12,
+   "label": "Edition 12 — October 23, 2026"
+  },
+  {
+   "date": "2026-10-22",
+   "edition": 11,
+   "label": "Edition 11 — October 22, 2026"
+  },
+  {
+   "date": "2026-10-21",
+   "edition": 10,
+   "label": "Edition 10 — October 21, 2026"
+  },
+  {
+   "date": "2026-10-20",
+   "edition": 9,
+   "label": "Edition 9 — October 20, 2026"
+  },
+  {
+   "date": "2026-10-19",
+   "edition": 8,
+   "label": "Edition 8 — October 19, 2026"
+  },
+  {
+   "date": "2026-10-18",
+   "edition": 7,
+   "label": "Edition 7 — October 18, 2026"
+  },
+  {
+   "date": "2026-10-17",
+   "edition": 6,
+   "label": "Edition 6 — October 17, 2026"
+  },
+  {
+   "date": "2026-10-16",
+   "edition": 5,
+   "label": "Edition 5 — October 16, 2026"
+  },
+  {
+   "date": "2026-10-15",
+   "edition": 4,
+   "label": "Edition 4 — October 15, 2026"
+  },
+  {
+   "date": "2026-10-14",
+   "edition": 3,
+   "label": "Edition 3 — October 14, 2026"
+  },
+  {
+   "date": "2026-10-13",
+   "edition": 2,
+   "label": "Edition 2 — October 13, 2026"
+  },
+  {
+   "date": "2026-10-12",
+   "edition": 1,
+   "label": "Edition 1 — Backfill: October 1–12, 2026"
+  }
+ ]
+}
