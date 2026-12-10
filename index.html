@@ -4600,7 +4600,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
       esc(rec.day_label) + '</div>' +
       '<div class="issue-copy"><p class="greeting">' + q[0] + esc(rec.teaser) + q[1] + '</p>' +
       '<h2 class="issue-title">' + esc(rec.headline) + '</h2>' +
-      '<div class="issue-number">Vol. ' + esc(rec.vol) + ' \u00b7 No. ' + esc(rec.no) + '</div></div>' +
+      '<div class="issue-number">Vol. ' + esc(rec.vol) + ' \u00b7 No. ' + esc(rec.no) + (rec.form === 'print' ? ' \u00b7 Printed paper (PDF)' : '') + '</div></div>' +
       '<div class="issue-actions"><span class="read-mark" aria-hidden="true">\u2192</span></div></div>';
   }
 
