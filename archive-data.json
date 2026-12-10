@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "href": "https://morning-scroll-53x.pages.dev/edition-2026-12-10.html",
+   "weekday": "Thursday",
+   "day_label": "December 10, 2026",
+   "month": "December 2026",
+   "teaser": "Hail, wayfarer, and good Turdas to you — the sun stands bright and cool over the pines this morning, high 58 and not a drop of rain in it, and the Holds have a full day ahead. The Payson Longhorns won…",
+   "quote": "straight",
+   "headline": "Longhorns Win at Snowflake, and Blasting Is Back on SR 260 Today",
+   "vol": "2612",
+   "no": "10"
+  },
+  {
    "date": "2026-12-09",
    "href": "https://morning-scroll-53x.pages.dev/edition-2026-12-09.html",
    "weekday": "Wednesday",
@@ -530,8 +542,7 @@
   },
   {
    "date": "2026-10-25",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-25/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-25",
    "weekday": "Sunday",
    "day_label": "October 25, 2026",
    "month": "October 2026",
@@ -543,8 +554,7 @@
   },
   {
    "date": "2026-10-24",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-24/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-24",
    "weekday": "Saturday",
    "day_label": "October 24, 2026",
    "month": "October 2026",
@@ -556,8 +566,7 @@
   },
   {
    "date": "2026-10-23",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-23/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-23",
    "weekday": "Friday",
    "day_label": "October 23, 2026",
    "month": "October 2026",
@@ -569,8 +578,7 @@
   },
   {
    "date": "2026-10-22",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-22/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-22",
    "weekday": "Thursday",
    "day_label": "October 22, 2026",
    "month": "October 2026",
@@ -582,8 +590,7 @@
   },
   {
    "date": "2026-10-21",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-21/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-21",
    "weekday": "Wednesday",
    "day_label": "October 21, 2026",
    "month": "October 2026",
@@ -595,8 +602,7 @@
   },
   {
    "date": "2026-10-20",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-20/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-20",
    "weekday": "Tuesday",
    "day_label": "October 20, 2026",
    "month": "October 2026",
@@ -608,8 +614,7 @@
   },
   {
    "date": "2026-10-19",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-19/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-19",
    "weekday": "Monday",
    "day_label": "October 19, 2026",
    "month": "October 2026",
@@ -621,8 +626,7 @@
   },
   {
    "date": "2026-10-18",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-18/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-18",
    "weekday": "Sunday",
    "day_label": "October 18, 2026",
    "month": "October 2026",
@@ -634,8 +638,7 @@
   },
   {
    "date": "2026-10-17",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-17/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-17",
    "weekday": "Saturday",
    "day_label": "October 17, 2026",
    "month": "October 2026",
@@ -647,8 +650,7 @@
   },
   {
    "date": "2026-10-16",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-16/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-16",
    "weekday": "Friday",
    "day_label": "October 16, 2026",
    "month": "October 2026",
@@ -660,8 +662,7 @@
   },
   {
    "date": "2026-10-15",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-15/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-15",
    "weekday": "Thursday",
    "day_label": "October 15, 2026",
    "month": "October 2026",
@@ -673,8 +674,7 @@
   },
   {
    "date": "2026-10-14",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-14/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-14",
    "weekday": "Wednesday",
    "day_label": "October 14, 2026",
    "month": "October 2026",
@@ -686,8 +686,7 @@
   },
   {
    "date": "2026-10-13",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-13/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-13",
    "weekday": "Tuesday",
    "day_label": "October 13, 2026",
    "month": "October 2026",
@@ -699,8 +698,7 @@
   },
   {
    "date": "2026-10-12",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-12/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-12",
    "weekday": "Monday",
    "day_label": "October 12, 2026",
    "month": "October 2026",
@@ -712,8 +710,7 @@
   },
   {
    "date": "2026-10-11",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-11/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-11",
    "weekday": "Sunday",
    "day_label": "October 11, 2026",
    "month": "October 2026",
@@ -725,8 +722,7 @@
   },
   {
    "date": "2026-10-10",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-10/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-10",
    "weekday": "Saturday",
    "day_label": "October 10, 2026",
    "month": "October 2026",
@@ -738,8 +734,7 @@
   },
   {
    "date": "2026-10-09",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-09/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-09",
    "weekday": "Friday",
    "day_label": "October 9, 2026",
    "month": "October 2026",
@@ -751,8 +746,7 @@
   },
   {
    "date": "2026-10-07",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-07/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-07",
    "weekday": "Wednesday",
    "day_label": "October 7, 2026",
    "month": "October 2026",
@@ -764,8 +758,7 @@
   },
   {
    "date": "2026-10-06",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-06/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-06",
    "weekday": "Tuesday",
    "day_label": "October 6, 2026",
    "month": "October 2026",
@@ -777,8 +770,7 @@
   },
   {
    "date": "2026-10-05",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-05/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-05",
    "weekday": "Monday",
    "day_label": "October 5, 2026",
    "month": "October 2026",
@@ -790,8 +782,7 @@
   },
   {
    "date": "2026-10-04",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-04/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-04",
    "weekday": "Sunday",
    "day_label": "October 4, 2026",
    "month": "October 2026",
@@ -803,8 +794,7 @@
   },
   {
    "date": "2026-10-03",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-03/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-03",
    "weekday": "Saturday",
    "day_label": "October 3, 2026",
    "month": "October 2026",
@@ -816,8 +806,7 @@
   },
   {
    "date": "2026-10-02",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-02/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-02",
    "weekday": "Friday",
    "day_label": "October 2, 2026",
    "month": "October 2026",
@@ -829,8 +818,7 @@
   },
   {
    "date": "2026-10-01",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-10-01/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-10-01",
    "weekday": "Thursday",
    "day_label": "October 1, 2026",
    "month": "October 2026",
@@ -842,8 +830,7 @@
   },
   {
    "date": "2026-09-30",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-30/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-30",
    "weekday": "Wednesday",
    "day_label": "September 30, 2026",
    "month": "September 2026",
@@ -855,8 +842,7 @@
   },
   {
    "date": "2026-09-29",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-29/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-29",
    "weekday": "Tuesday",
    "day_label": "September 29, 2026",
    "month": "September 2026",
@@ -868,8 +854,7 @@
   },
   {
    "date": "2026-09-28",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-28/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-28",
    "weekday": "Monday",
    "day_label": "September 28, 2026",
    "month": "September 2026",
@@ -881,8 +866,7 @@
   },
   {
    "date": "2026-09-27",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-27/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-27",
    "weekday": "Sunday",
    "day_label": "September 27, 2026",
    "month": "September 2026",
@@ -894,8 +878,7 @@
   },
   {
    "date": "2026-09-26",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-26/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-26",
    "weekday": "Saturday",
    "day_label": "September 26, 2026",
    "month": "September 2026",
@@ -907,8 +890,7 @@
   },
   {
    "date": "2026-09-25",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-25/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-25",
    "weekday": "Friday",
    "day_label": "September 25, 2026",
    "month": "September 2026",
@@ -920,8 +902,7 @@
   },
   {
    "date": "2026-09-24",
-   "href": "https://morning-scroll-53x.pages.dev/editions/2026-09-24/edition.pdf",
-   "form": "print",
+   "href": "#edition-2026-09-24",
    "weekday": "Thursday",
    "day_label": "September 24, 2026",
    "month": "September 2026",
