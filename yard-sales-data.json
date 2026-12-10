@@ -1,4 +1,19 @@
 {
  "updated": "2026-12-10",
- "sales": []
+ "sales": [
+  {
+   "kind": "Moving Sale",
+   "title": "Huge Clean-Out Sale — Sat Dec 12 & Sun Dec 13, Star Valley",
+   "dates": "Sat, Dec 12 – Sun, Dec 13, 2026 · 8:00 AM – 2:00 PM",
+   "date_start": "2026-12-12",
+   "date_end": "2026-12-13",
+   "address": "220 S Houston Creek Circle, Star Valley, AZ",
+   "hours": "8:00 AM – 2:00 PM",
+   "details": "House sold — everything must go. A huge clean-out sale in Star Valley on Saturday and Sunday, December 12 and 13, from 8:00 AM to 2:00 PM. Items named in the post: dishes, silverware, and bakeware; pots, pans, a toaster, and an air fryer; sheets, blankets, and towels; ladders and a twin air bed; a portable heater and fans; a BBQ and patio furniture; wall art, lamps, and carpets; and more. The post says the house is a completely furnished vacation home, the furniture stays, everything else must go, and no reasonable offer will be refused.",
+   "notes": "Date note: December 12, 2026 is a Saturday and December 13, 2026 is a Sunday, so the days and dates match the post's 'this weekend.' Source: post in the Facebook group 'Payson, AZ Online yardsale' (group post 3513720058814761), posted December 10, 2026 at 6:03 AM Arizona time — after the 04:00 refresh ran, and caught by this 07:00 recheck. The post gives no ZIP code, so the address is carried exactly as posted.",
+   "link": "https://facebook.com/groups/188254348028032/permalink/3513720058814761/",
+   "link_label": "Full listing on Facebook",
+   "section": "upcoming"
+  }
+ ]
 }
