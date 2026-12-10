@@ -2,10 +2,12 @@
 # ITIL standard pass, 2026-11-30: input, abend, fetch, verwrite, size, report
 """Post-publish verification + state gating for The Steward's Ledger.
 
-Verifies that the locally built edition HTML and archive index match
-what is live on GitHub Pages (md5), and that the local backup mirror
-matches local as a second check. State (edition_number / last_edition)
-is only written when the verdict is PASS and --apply-state is given.
+Verifies the standing page shape (the conversion of 2026-12-09): the
+day's data file and the day list match what is live on the site
+(md5), the standing page itself matches live, and the local backup
+mirror matches local as a second check. State (edition_number /
+last_edition) is only written when the verdict is PASS and
+--apply-state is given.
 
 Stdlib only. Prints full output to stdout and writes the same output to
 ~/workspace/batch-logs/stewards-ledger-daily/YYYY-MM-DD.log
@@ -50,12 +52,16 @@ WORKSPACE = HOME / "workspace"
 JOBDIR = "stewards-ledger-daily"
 LOG_DIR = WORKSPACE / "batch-logs" / JOBDIR
 DEFAULT_STATE = WORKSPACE / "stewards-ledger" / "state.json"
-EDITION_LOCAL_TMPL = str(WORKSPACE / "stewards-ledger" / "editions" / "stewards-ledger-{date}.html")
-EDITION_MIRROR_TMPL = str(WORKSPACE / "BACKUP-github-websites-only" / "morning-scroll" / "stewards-ledger-{date}.html")
-EDITION_LIVE_TMPL = "https://morning-scroll-53x.pages.dev/stewards-ledger-{date}.html"
-INDEX_LOCAL = WORKSPACE / "yard-estate-sales" / "stewards-ledger.html"
-INDEX_MIRROR = WORKSPACE / "BACKUP-github-websites-only" / "morning-scroll" / "stewards-ledger.html"
-INDEX_LIVE = "https://morning-scroll-53x.pages.dev/stewards-ledger.html"
+DATA_DIR = WORKSPACE / "stewards-ledger" / "ledger-data"
+DAY_LOCAL_TMPL = str(DATA_DIR / "ledger-{date}.json")
+DAY_MIRROR_TMPL = str(WORKSPACE / "BACKUP-github-websites-only" / "morning-scroll" / "ledger-data" / "ledger-{date}.json")
+DAY_LIVE_TMPL = "https://raw.githubusercontent.com/claypnw/morning-scroll/data/ledger-data/ledger-{date}.json"
+INDEX_LOCAL = DATA_DIR / "index.json"
+INDEX_MIRROR = WORKSPACE / "BACKUP-github-websites-only" / "morning-scroll" / "ledger-data" / "index.json"
+INDEX_LIVE = "https://raw.githubusercontent.com/claypnw/morning-scroll/data/ledger-data/index.json"
+PAGE_LOCAL = WORKSPACE / "stewards-ledger" / "stewards-ledger.html"
+PAGE_MIRROR = WORKSPACE / "BACKUP-github-websites-only" / "morning-scroll" / "stewards-ledger.html"
+PAGE_LIVE = "https://morning-scroll-53x.pages.dev/stewards-ledger.html"
 PHOENIX = ZoneInfo("America/Phoenix")
 
 # --- Rule log (the admin's design, 2026-10-18) ---------------------------------
@@ -570,13 +576,15 @@ def _main():
 
     # Rule log: the state step exists only in --apply-state runs.
     _rl_labels = {
-        1: "edition_live_vs_local",
+        1: "day_live_vs_local",
         2: "index_live_vs_local",
-        3: "edition_mirror_vs_local",
-        4: "index_mirror_vs_local",
+        3: "page_live_vs_local",
+        4: "day_mirror_vs_local",
+        5: "index_mirror_vs_local",
+        6: "page_mirror_vs_local",
     }
     if args.apply_state:
-        _rl_labels[5] = "state_update"
+        _rl_labels[7] = "state_update"
     _rl_begin("ledger", _rl_labels)
     _rl("START", 1)
 
@@ -592,15 +600,18 @@ def _main():
     emit(f"ledger_verify job={JOBDIR} date={date_str} edition={edition} run_at={now_phx.isoformat()} America/Phoenix")
     emit(f"state_file={state_path} apply_state={args.apply_state}")
 
-    edition_local = Path(EDITION_LOCAL_TMPL.format(date=date_str))
-    edition_mirror = Path(EDITION_MIRROR_TMPL.format(date=date_str))
-    edition_live_url = EDITION_LIVE_TMPL.format(date=date_str)
-    emit(f"edition_local={edition_local}")
-    emit(f"edition_live={edition_live_url}")
-    emit(f"edition_mirror={edition_mirror}")
+    day_local = Path(DAY_LOCAL_TMPL.format(date=date_str))
+    day_mirror = Path(DAY_MIRROR_TMPL.format(date=date_str))
+    day_live_url = DAY_LIVE_TMPL.format(date=date_str)
+    emit(f"day_local={day_local}")
+    emit(f"day_live={day_live_url}")
+    emit(f"day_mirror={day_mirror}")
     emit(f"index_local={INDEX_LOCAL}")
     emit(f"index_live={INDEX_LIVE}")
     emit(f"index_mirror={INDEX_MIRROR}")
+    emit(f"page_local={PAGE_LOCAL}")
+    emit(f"page_live={PAGE_LIVE}")
+    emit(f"page_mirror={PAGE_MIRROR}")
 
     failures = []  # list of (category, reason)
 
@@ -647,39 +658,84 @@ def _main():
     def _ev():
         # Evidence for a check = the check's own result line, as emitted.
         line = _output_lines[-1] if _output_lines else ""
-        for prefix in ("edition ", "index "):
+        for prefix in ("day ", "index ", "page "):
             if line.startswith(prefix):
                 return line[len(prefix):]
         return line
 
+    # The day file's own record must name this date and edition —
+    # a wrong file staged under the right name fails here, before
+    # any live compare.
+    if day_local.exists():
+        try:
+            rec = json.loads(day_local.read_text(encoding="utf-8"))
+            if rec.get("date") != date_str or \
+                    rec.get("edition") != edition:
+                failures.append(
+                    f"day file names date={rec.get('date')} "
+                    f"edition={rec.get('edition')}, expected "
+                    f"{date_str}/{edition}")
+                emit(f"day record: names {rec.get('date')}/"
+                     f"{rec.get('edition')}, expected "
+                     f"{date_str}/{edition} FAIL")
+            else:
+                emit(f"day record: names {date_str}/{edition} OK")
+        except Exception as e:
+            failures.append(f"day file is not readable JSON: {e}")
+            emit(f"day record: unreadable ({e}) FAIL")
+    if INDEX_LOCAL.exists():
+        try:
+            idx = json.loads(INDEX_LOCAL.read_text(encoding="utf-8"))
+            first = (idx.get("days") or [{}])[0]
+            if first.get("date") != date_str:
+                failures.append(
+                    f"day list's first entry is {first.get('date')}, "
+                    f"expected {date_str}")
+                emit(f"index record: first entry {first.get('date')}, "
+                     f"expected {date_str} FAIL")
+            else:
+                emit(f"index record: first entry {date_str} OK")
+        except Exception as e:
+            failures.append(f"day list is not readable JSON: {e}")
+            emit(f"index record: unreadable ({e}) FAIL")
+
     with tempfile.TemporaryDirectory(prefix="ledger_verify_") as tmpdir:
         before = len(failures)
-        edition_local_md5 = check_live("edition", edition_local, edition_live_url, tmpdir, "edition_live.html")
+        day_local_md5 = check_live("day", day_local, day_live_url, tmpdir, "day_live.json")
         _rl("OK" if len(failures) == before else "FAIL", 1, _ev())
         _rl("START", 2)
         before = len(failures)
-        index_local_md5 = check_live("index", INDEX_LOCAL, INDEX_LIVE, tmpdir, "index_live.html")
+        index_local_md5 = check_live("index", INDEX_LOCAL, INDEX_LIVE, tmpdir, "index_live.json")
         _rl("OK" if len(failures) == before else "FAIL", 2, _ev())
-        # Mirror checks (second check; failure fails verdict with its own reason)
-        # Recompute local md5 if check_live returned None due to missing file handling
-        if edition_local_md5 is None and edition_local.exists():
-            edition_local_md5 = md5_file(edition_local)
-        if index_local_md5 is None and INDEX_LOCAL.exists():
-            index_local_md5 = md5_file(INDEX_LOCAL)
         _rl("START", 3)
         before = len(failures)
-        check_mirror("edition", edition_local, edition_mirror, edition_local_md5)
+        page_local_md5 = check_live("page", PAGE_LOCAL, PAGE_LIVE, tmpdir, "page_live.html")
         _rl("OK" if len(failures) == before else "FAIL", 3, _ev())
+        # Mirror checks (second check; failure fails verdict with its own reason)
+        if day_local_md5 is None and day_local.exists():
+            day_local_md5 = md5_file(day_local)
+        if index_local_md5 is None and INDEX_LOCAL.exists():
+            index_local_md5 = md5_file(INDEX_LOCAL)
+        if page_local_md5 is None and PAGE_LOCAL.exists():
+            page_local_md5 = md5_file(PAGE_LOCAL)
         _rl("START", 4)
         before = len(failures)
-        check_mirror("index", INDEX_LOCAL, INDEX_MIRROR, index_local_md5)
+        check_mirror("day", day_local, day_mirror, day_local_md5)
         _rl("OK" if len(failures) == before else "FAIL", 4, _ev())
+        _rl("START", 5)
+        before = len(failures)
+        check_mirror("index", INDEX_LOCAL, INDEX_MIRROR, index_local_md5)
+        _rl("OK" if len(failures) == before else "FAIL", 5, _ev())
+        _rl("START", 6)
+        before = len(failures)
+        check_mirror("page", PAGE_LOCAL, PAGE_MIRROR, page_local_md5)
+        _rl("OK" if len(failures) == before else "FAIL", 6, _ev())
 
     passed = len(failures) == 0
 
     # State gating
     if args.apply_state:
-        _rl("START", 5)
+        _rl("START", 7)
         state_failed = False
         if passed:
             try:
@@ -699,7 +755,7 @@ def _main():
             emit(f"STATE: not updated — verdict FAIL, state file left untouched: {state_path}")
         # On a FAIL run the gate holding (state untouched) is the step
         # working as specified; only a failed write itself is a 0.
-        _rl("FAIL" if state_failed else "OK", 5, _output_lines[-1] if _output_lines else "")
+        _rl("FAIL" if state_failed else "OK", 7, _output_lines[-1] if _output_lines else "")
     else:
         emit("STATE: not updated — --apply-state not given (verify-only)")
 

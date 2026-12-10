@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 # ITIL standard pass, 2026-11-30: input, abend, verwrite, report, retry, pacing
 """
-yard_verify.py — post-publish verification for the yard & estate sales sheets.
+yard_verify.py — post-publish verification for the yard & estate sales sheet.
 
-For each of the two stable-named PDFs, compares:
+Since Clay's change of 2026-12-09 the sheet is a standing page
+(yard-sales.html) that reads its data file (yard-sales-data.json)
+when it opens. For each of the sheet's two standing files, compares:
   - built  (~/workspace/yard-estate-sales/)
   - live   (https://morning-scroll-53x.pages.dev/, cache-busted download)
   - mirror (~/workspace/BACKUP-github-websites-only/morning-scroll/)
@@ -12,6 +14,16 @@ live-vs-built is the verdict driver; mirror-vs-built is a second check.
 Either comparison failing, a missing local file, or a download failure
 fails the overall verdict. Downloads go to a temporary directory only;
 local files are never overwritten.
+
+The four retired sheet PDFs (RETIRED_FILENAMES below) are checked
+too: each must be absent from the mirror and gone at its live
+address — the site's fallback form (an HTML answer, or a plain 404),
+never a PDF answer. A retired file found standing, or an absence
+that cannot be proven, fails the verdict. (Added 2026-12-09: the
+reader conversion's publish deleted only the two daily PDF names
+and its read-back checked those same names, so the two standing
+root PDFs read as gone while they stood. This check names all
+four retired names, so that cannot happen again.)
 
 Stdlib only. Prints full output to stdout and appends the same output to
 ~/workspace/batch-logs/yard-estate-sales-refresh/YYYY-MM-DD.log
@@ -44,9 +56,23 @@ HOME = Path.home()
 BUILT_DIR = HOME / "workspace" / "yard-estate-sales"
 MIRROR_DIR = HOME / "workspace" / "BACKUP-github-websites-only" / "morning-scroll"
 LIVE_BASE = "https://morning-scroll-53x.pages.dev"
+# Number-two road (2026-12-09): the sheet's data file stands on the
+# repository's data branch; the live check reads it there.
+DATA_RAW_BASE = ("https://raw.githubusercontent.com/claypnw/"
+                 "morning-scroll/data")
 LOG_DIR = HOME / "workspace" / "batch-logs" / "yard-estate-sales-refresh"
 
 FILENAMES = [
+    "yard-sales-data.json",
+    "yard-sales.html",
+]
+
+# The retired sheet PDFs (Clay's change, 2026-12-09): the two
+# standing root names and the two daily names the old builder
+# wrote. None of the four may stand in the mirror or live.
+RETIRED_FILENAMES = [
+    "payson-yard-estate-sales.pdf",
+    "payson-yard-estate-sales-2026-10-06.pdf",
     "payson-yard-estate-sales-today.pdf",
     "payson-yard-estate-sales-upcoming.pdf",
 ]
@@ -275,6 +301,12 @@ def md5_and_size(path):
 #     not chunked, nothing learned earlier) is REFUSED, whole or
 #     not: with that shape a cut cannot be told from a finish.
 #     (The live road always states a length, checked 2026-10-26.)
+#     One more shape, learned 2026-12-09 when the sheet became a
+#     page: the site answers a page address with a redirect (308)
+#     whose stated length is 0 — a length an empty file would
+#     "match". The curl road therefore follows redirects (-L), so
+#     the file it writes is the page the address leads to, judged
+#     by the final answer's headers (the last block in the dump).
 # Tries 2 and 3 together are bounded by DOWNLOAD_DEADLINE_SECONDS
 # (600) counted from the first failure. Answers no later try can
 # fix — an HTTP 4xx other than 408 (time-out) and 429 (busy) — are
@@ -505,7 +537,7 @@ def download(url, dest):
     dump_path = dest.with_name(dest.name + ".curlheaders")
     try:
         proc = subprocess.run(
-            ["/usr/bin/curl", "-fsS", "-H", "User-Agent: yard_verify/1.0",
+            ["/usr/bin/curl", "-fsSL", "-H", "User-Agent: yard_verify/1.0",
              "--max-time", str(min(180, remaining)),
              "-D", str(dump_path), "-o", str(dest), url],
             capture_output=True)
@@ -541,17 +573,48 @@ def download(url, dest):
     return
 
 
+def retired_file_live_state(url):
+    """Judge one retired file's live address. Returns (state, detail)
+    where state is "GONE", "STANDING", or "ERROR". The site's gone
+    form is its fallback page: an HTML answer (or a plain 404) at an
+    address that once carried a PDF. A real PDF answer — the PDF
+    content type or the %PDF opening bytes — is a standing file.
+    Anything that cannot be judged is ERROR, never GONE: an absence
+    this check cannot prove must not pass."""
+    try:
+        req = urllib.request.Request(url, headers=_UA)
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            status = getattr(resp, "status", 200)
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            head = resp.read(64)
+    except urllib.error.HTTPError as err:
+        if err.code == 404:
+            return "GONE", "the site answered 404"
+        return "ERROR", f"the site answered HTTP {err.code}"
+    except Exception as exc:
+        return "ERROR", f"{type(exc).__name__}: {exc}"
+    if "application/pdf" in ctype or head.startswith(b"%PDF"):
+        return ("STANDING",
+                f"the site answered {status} with a PDF "
+                f"(content type {ctype or 'unstated'})")
+    return ("GONE",
+            f"the site answered {status} with "
+            f"{ctype or 'no content type'} (the fallback form), "
+            f"not a PDF")
+
+
 def _main():
     _write_start_line()
     _rl_begin("yard", {
-        1: "today_live_vs_built",
-        2: "today_mirror_vs_built",
-        3: "upcoming_live_vs_built",
-        4: "upcoming_mirror_vs_built",
+        1: "data_live_vs_built",
+        2: "data_mirror_vs_built",
+        3: "page_live_vs_built",
+        4: "page_mirror_vs_built",
+        5: "retired_files_absent",
     })
     now_phx = datetime.now(TZ)
     stamp = int(time.time())
-    emit("yard_verify — post-publish verification for yard & estate sales sheets")
+    emit("yard_verify — post-publish verification for the yard & estate sales sheet files")
     emit(f"Date (America/Phoenix): {now_phx.strftime('%Y-%m-%d %H:%M:%S %Z')}")
     emit(f"Built dir: {BUILT_DIR}")
     emit(f"Mirror dir: {MIRROR_DIR}")
@@ -569,7 +632,9 @@ def _main():
             _rl("START", mirror_step)
             built_path = BUILT_DIR / filename
             mirror_path = MIRROR_DIR / filename
-            live_url = f"{LIVE_BASE}/{filename}?v={stamp}"
+            live_url = (f"{DATA_RAW_BASE}/{filename}?v={stamp}"
+                        if filename == "yard-sales-data.json"
+                        else f"{LIVE_BASE}/{filename}?v={stamp}")
 
             # Built
             built_md5 = built_size = None
@@ -660,6 +725,32 @@ def _main():
                 f"{filename} | built {built_str} | live {live_str} | mirror {mirror_str} "
                 f"| live-vs-built {live_cmp} | mirror-vs-built {mirror_cmp}"
             )
+
+    # Retired files: each of the four retired sheet PDFs must be
+    # absent from the mirror and gone at its live address.
+    _rl("START", 5)
+    retired_failures = []
+    for name in RETIRED_FILENAMES:
+        live_state, live_detail = retired_file_live_state(
+            f"{LIVE_BASE}/{name}?v={stamp}")
+        mirror_stands = (MIRROR_DIR / name).is_file()
+        if live_state == "STANDING":
+            retired_failures.append(
+                f"retired file {name} still stands live ({live_detail})")
+        elif live_state == "ERROR":
+            retired_failures.append(
+                f"retired file {name} live absence not proven ({live_detail})")
+        if mirror_stands:
+            retired_failures.append(
+                f"retired file {name} still stands in the mirror")
+        emit(f"retired {name} | live {live_state} ({live_detail}) | "
+             f"mirror {'STANDING' if mirror_stands else 'absent'}")
+    if retired_failures:
+        failures.extend(retired_failures)
+        _rl("FAIL", 5, "; ".join(retired_failures))
+    else:
+        _rl("OK", 5, "all four retired PDFs gone live and absent "
+                     "from the mirror")
 
     emit("")
     if failures:

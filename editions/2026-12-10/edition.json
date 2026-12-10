@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-10",
+ "dateline": "Thursday, December 10, 2026",
+ "weather": {
+  "high": 58,
+  "low": 38,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:20 AM",
+  "sunset": "5:15 PM",
+  "tomorrow": "Mostly sunny, 55/37",
+  "wind": "6 mph",
+  "feels": 52,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, light winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 42,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 50,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 54,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 111,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 52,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 143,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 44,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 78,
+   "sock": "limp"
+  }
+ ],
+ "weather_caption": "Gandy basks half-asleep in the bright sun while Maevy chases a butterfly across the deck.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-10/weather.jpg",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-10/hero.jpg",
+ "hero_caption": "Lanterns strung, the band tuned, and the parade carts ready — the Holds dress up for Saturday’s Electric Light Parade.",
+ "headline": "Longhorns Win at Snowflake, and Blasting Is Back on SR 260 Today",
+ "lead": "Hail, wayfarer, and good Turdas to you — the sun stands bright and cool over the pines this morning, high 58 and not a drop of rain in it, and the Holds have a full day ahead. The Payson Longhorns won at Snowflake, 59-50, ending the Lobos’ six-game home streak, and tonight the herd defends its own hall against Heritage Academy Gateway at 7:30 PM. Word for drivers: blasting is back on SR 260 today between 10:00 AM and noon. And tonight brings the JRE Winter Fest, the high school band concert, and a grand winter concert under Sedona’s red rocks.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Longhorns Win at Snowflake, 59-50, Ending the Lobos’ Six-Game Home Streak",
+  "author": "muggy",
+  "text": "SNOWFLAKE HOLD — The Payson Longhorns won their first road game of the season on Tuesday, beating the Snowflake Lobos 59-50. The win lifts Payson to 3-1, and it ends Snowflake’s run of six straight wins at home, a run that reaches back to last season.\n\nSnowflake had held the upper hand in this pairing for years. Payson stood 1-8 in the nine games before this one, though the Longhorns also won the last meeting, on January 22, by 60-50.\n\nSnowflake falls to 1-2. There is no long wait for the home crowd: tonight, Thursday, Payson hosts Heritage Academy Gateway at 7:30 PM.",
+  "details": "Payson Longhorns boys basketball: won 59-50 at Snowflake on Tuesday, December 8, 2026 — first road game of the season, record 3-1. Snowflake fell to 1-2; its six-game home winning streak, dating back to last season, ended. Payson was 1-8 in the previous nine meetings but also won the last one, 60-50 on January 22, 2026. Next game: host Heritage Academy Gateway, Thursday, December 10, 2026, 7:30 PM.",
+  "why": "The hometown team’s first road win, won at a place where it had lost most of its games for six seasons, with the score and records checked on the recap’s own page — and the next home game stands tonight."
+ },
+ "council": "<p><b>Blasting Is Back on SR 260 Today, Then December 17 — and None Until After Christmas</b> — by Muggy. STAR VALLEY HOLD — The blasting dates on State Route 260 east of Payson have changed, and the new first date is today. The Arizona Department of Transportation canceled the blasting set for Tuesday, December 8, and says blasting stands again today, Thursday, December 10, and on Thursday, December 17. After December 17 there will be no more blasting until after Christmas.</p><p>When blasting runs, it runs between 10:00 AM and noon. The road closes in stretches of up to one hour at a time from roughly Walters Lane to the Gila County Yard, mileposts 256 to 257, with flaggers and law enforcement officers on site. Drivers should be ready for delays of up to one hour while crews clear loose rock. The speed limit in the work area is 25 miles per hour, and no vehicle wider than 14 feet may pass.</p><p>Dates and times can change with the weather. For more word, contact Jason Stephens at 480-751-7104, or check az511.gov before you drive.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/jre-winter-fest/\"><b>JRE Winter Fest</b></a> — 4:00 to 6:00 PM at Julia Randall Elementary, 902 W. Main St., Payson. The school’s first Winter Fest brings a DJ, a cake walk, a bounce house, sleigh rides, hot chocolate, food, and Santa himself. It is built for young travelers and their kin, loud and merry in the best way. Two hours only, so come at the start. A sweet Thursday evening in the Hold.",
+    "<a href=\"https://pusd10.org/calendar/phs-band-concert-6-pm-2/\"><b>PHS Band Concert</b></a> — 6:00 PM at Payson High School, 902 W. Main St., Payson. The high school band takes the stage for its winter concert, brass and drums under the hall lights. School concerts are where a town hears its own future bards. Come cheer them loud. The music runs about an hour and a half.",
+    "<b>Longhorns Basketball at Home</b> — 7:30 PM at Payson High School, Payson. Fresh off the 59-50 win at Snowflake, the Longhorns host Heritage Academy Gateway in their own hall tonight. The home crowd gets the first look at a 3-1 herd with real momentum. Bring your loudest cheer, by the Nine. A fine way to end a Turdas."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<b>A Winter’s Eve with David Arkenstone &amp; Friends</b> — 7:00 PM at the Sedona Performing Arts Center, 995 Upper Red Rock Loop Rd., Sedona. The Grammy-named composer brings his holiday show to the red rocks for one night of sweeping winter music. Big melodies, bright strings, and that Arkenstone sweep the bards envy. A grand night out for guests riding west. One night only, so do not dawdle.",
+    "<a href=\"https://sedonamuseum.org/events/list/?tribe-bar-date=2026-11-27\"><b>Fiddler on the Rock</b></a> — 5:15 to 6:45 PM (doors 5:00 PM) at the Historic Apple Barn, Sedona Heritage Museum, 735 Jordan Rd., Sedona. Violinist Tyler Carson plays his one-man symphony with live looping, storytelling, and a horn violin, from originals to Led Zeppelin and Taylor Swift covers. Museum entry comes with the ticket. Music, tales, and a fiddle that sounds like a whole band.",
+    "<a href=\"https://casadelsedona.com/sedona-events-calendar/\"><b>Out of the Fire Student Ceramics Show and Sale</b></a> — opens today, 12:00 to 5:00 PM, and runs to January 10 at Sedona Arts Center, 15 Art Barn Rd., Sedona. The year’s finest student work from the Dennis Ott Ceramics Studio fills the gallery, every piece for sale. Pots, bowls, and glazed wonders made by local hands. A fine place to find a gift with a story in it."
+   ]
+  },
+  {
+   "town": "Show Low",
+   "items": [
+    "<a href=\"https://onenten.org/event/show-low-satellite-93/\"><b>Handmade Gift-Giving 101</b></a> — 6:00 to 7:30 PM in Show Low (text @slonenten to 81010 for the address and updates). The OneTen youth program, for ages 11 to 24, teaches sustainable ways to source and make holiday gifts. Young makers learn to give well without spending like a jarl. The Show Low group meets every Thursday at this hour. Bring a young traveler with a list to fill."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.positivelyprescott.com/blog/prescott-december-2026-events\"><b>A Prescott Christmas Carol — Radio Theatre</b></a> — 5:00 PM and 7:00 PM at Sharlot Hall Museum, Prescott. Sharlot’s Radio Theatre performs the Christmas Carol the old radio way, voices and sound effects conjuring the whole tale. Two showings in one evening, so pick your hour. A cozy, clever take on a story everyone knows. Worth the ride over the hills."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Fri, Dec. 11",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/little-women-performance-1-show-2-pm/\"><b>Little Women at Payson High</b></a> — shows at 2:00 PM and 6:00 PM at the PHS Auditorium, 301 S. McLane Rd., Payson. The school theatre stages Little Women, the March sisters’ story of family, ambition, and love. Two performances in one day, so every schedule can fit one. Come support the young players of the Hold. School theatre at its warmest.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Nativity Festival</b></a> — Friday and Saturday, 10:00 AM to 3:00 PM at St. Paul’s Episcopal Church, 401 E. Tyler Pkwy., Payson. Nativity scenes from many cultures and artists stand together in one quiet hall. Free, gentle, and unhurried — a pause in the season’s rush. Walk it slowly and take in the craft. A Rim Country tradition worth the stop.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Kids’ Christmas Party</b></a> — 1:00 PM at Isabelle Hunt Memorial Library, 6124 Randall Pl., Pine. The little library under the Rim throws its Christmas party for kids, small-town style. Expect crafts, treats, and a room full of holiday cheer. Free and built for the youngest travelers. Pine-Strawberry at its friendliest."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 12",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/town-of-payson-and-electric-parade/\"><b>Winter Wonderland &amp; Electric Light Parade</b></a> — Winter Wonderland 3:00 to 9:00 PM at Green Valley Park, parade 6:00 to 8:00 PM down Historic Main Street, Payson. Live music, free skating, Santa photos and cocoa from 3:00 PM, the tree lighting at 5:30 PM, then floats ablaze with light roll down Main Street with Santa and the Mogollon Monster at the end. This is the Hold’s biggest night of the season. Free — bring the whole hall. Valley Dwellers, trade the lowland heat for Rim Country air and come see it.",
+    "<a href=\"https://www.facebook.com/events/1497267045555958/\"><b>NFR Watch Party</b></a> — 5:00 PM at Backwoods Bar &amp; Grill, Payson. The best cowboys and cowgirls on the planet ride on the big screens, with appetizers provided and drinks and food for purchase. Merch giveaways round out the night. Payson is home of the World’s Oldest Continuous Rodeo, and this crowd watches like it. Bring the whole crew.",
+    "<a href=\"https://visitcampverde.com/events/\"><b>Christmas Magic on Main + Parade of Lights</b></a> — 9:00 AM to 4:00 PM on Main Street, Camp Verde, Parade of Lights 6:00 to 7:00 PM. A Kiwanis pancake breakfast with Santa, a gingerbread house contest, and a craft bazaar of up to 50 handcrafted-gift vendors fill the day. Then the lighted floats roll down Main Street at dusk. Photos with Santa and Mrs. Claus follow about 7:00 PM. A full day’s merriment in the Verde Hold.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Christmas Drive</b></a> — 9:00 to 11:00 AM at Pine Fire Station, 6198 Hardscrabble Mesa Rd., Pine. Pancakes, cookies, hot drinks, crafts, and story time at the fire station. Bring one unwrapped school supply per person as your entry gift. Two short hours, so come early. The twin villages do Christmas the neighborly way."
+   ]
+  },
+  {
+   "dat": "Sun, Dec. 13",
+   "items": [
+    "<a href=\"https://sedona.biz/christmas-unwrapped-expect-the-unexpected/\"><b>Christmas Unwrapped — Cottonwood Community Band</b></a> — 3:00 PM at the Phillip England Center of the Arts, 210 Camp Lincoln Rd., Camp Verde. A free holiday concert of Christmas movie scores — Home Alone, How the Grinch Stole Christmas — plus Nightmare Before Christmas music. A community singalong closes the show. Big band, beloved tunes, no ticket price. A merry Sunday in the Verde."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 14",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Bell Choir Christmas Concert</b></a> — 5:00 PM at Payson Public Library, 328 N. McLane Rd., Payson. Handbells ring out the carols in the library’s quiet hall. There is no sound quite like a bell choir at Christmas — bright, clear, and old as the hills. Free and family-friendly. Come early for a good seat.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Nature Walk at Tonto Natural Bridge</b></a> — 9:30 AM at Tonto Natural Bridge State Park, near Pine. A ranger leads a walk on the paved path over the great bridge, watching for javelina, deer, and winter birds. Note: the Pine Creek and Anna Mae trails and the area under the bridge stand closed after flooding; the Waterfall Trail and the top path stand open. Dress for a cool Rim morning."
+   ]
+  },
+  {
+   "dat": "Wed, Dec. 16",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Chamber Lunch &amp; Learn</b></a> — 11:30 AM at 902 W. Main St., Payson. The Rim Country Regional Chamber hosts a practical session for local business owners on planning for a fire or other shutdown. Not glamorous, and genuinely useful — the kind of foresight that saves a shop. Merchants of the Hold, take note. Bring your questions."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Sedona Beer Company",
+  "town": "Sedona",
+  "blurb": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers.",
+  "review": "This is an awesome brewery with great beer choices and wonderful service.",
+  "review_src": "TripAdvisor (review by Debi, Nov 2024)",
+  "review_url": "https://www.tripadvisor.in/Restaurant_Review-g31352-d15049532-Reviews-Sedona_Beer_Company-Sedona_Arizona.html",
+  "website": "http://sedonabeerco.com/",
+  "visit": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
+  "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-10/merchant-sedona-beer-company.jpg",
+  "image_alt": "Engraving of a medieval brewhouse with a copper kettle, barrels, and folk raising foaming mugs",
+  "image_cap": "The brewhouse at work — small batches, foaming mugs, and the Motherclucker on the way."
+ },
+ "tale": {
+  "title": "The Bubbles That Became Baubles",
+  "text": "Turdas dawned bright and cool over the Hearth, and Jethro (the Mogollon Monster) appeared on the deck with a clay pipe and a bowl of soap water. “Decorating,” he announced, and blew a bubble the size of a plum.\n\nFlurry (a young ice-breathing dragon) could not resist. One careful puff of ice-mist, and the bubble froze mid-air — a perfect sparkling bauble, hanging in the sun. Henny (a chicken) inspected it with one serious eye and gave it a single approving cluck.\n\nMabel (a wood elf) sighed, fetched twine, and hung the frozen baubles along a pine bough until the whole branch glittered. Guests arriving at dusk swore the Hearth had hung tiny moons. Then Henny, professional to the last, pecked the finest bauble clean through, and it fell as one small, perfect snowflake.\n\nThat dang ol’ Jethro calls it the Hold’s first bubble harvest. Mabel calls it laundry soap on a tree. Both are right.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-10/tale.jpg",
+  "image_alt": "Engraving of a shaggy monster blowing bubbles, a small dragon freezing them mid-air, a chicken watching, and a wood elf hanging them on a pine bough",
+  "image_cap": "The bubble harvest — frozen mid-air and hung on the pine before Henny’s inspection."
+ }
+}

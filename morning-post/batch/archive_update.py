@@ -3,10 +3,14 @@
 """Morning Scroll batch job: archive_update.py
 
 Mechanizes PUBLISH-RUNBOOK Steps 2b + 3 + 4 for one edition date:
-  - Get a fresh index.html + scroll-search-index.json (downloaded from
-    GitHub raw, or copied from --from-dir in test mode).
+  - Get a fresh index.html + scroll-search-index.json + archive-data.json
+    (downloaded from GitHub raw, or copied from --from-dir in test mode).
   - Prepend the new edition to scroll-search-index.json.
-  - Add the issue item, reader section, date-slider range, JS edition
+  - Prepend the new edition's entry to archive-data.json — the archive
+    page's list of editions (the archive-list change, 2026-12-09: the
+    archive page reads that file when it opens and lays the editions
+    down 50 at a time; the issue list no longer stands in index.html).
+  - Add the reader section, date-slider range, JS edition
     map entry, and cache buster to index.html.
   - Point every edition's title link at that edition's web page
     (the admin's ruling, 2026-10-26: the reading road is the web
@@ -334,7 +338,7 @@ def fail(message, kind="check_failed"):
 #     slowly, lands as it always did. A silent hang on this try
 #     remains governed by the chain's own time budget, exactly as
 #     before this change — named here, not hidden.
-#   try 2, after a 10-second wait — the file read in parts of at
+#   try 2, after a 45-second wait — the file read in parts of at
 #     most PART_BYTES, keeping the bytes that arrived and asking
 #     only for the missing tail. Each part is checked against the
 #     range the server says it sent; a part starting at the wrong
@@ -342,17 +346,24 @@ def fail(message, kind="check_failed"):
 #     two versions are never joined. A "no such range" answer
 #     (416) ends the read only when its stated total equals the
 #     bytes in hand. Per-request limit 120 seconds.
-#   try 3, after a 20-second wait — the same address fetched by
+#   try 3, after a 45-minute wait — the same address fetched by
 #     curl, the road that came down whole in the 2026-10-26
 #     diagnosis, with a total limit of 180 seconds.
-# Tries 2 and 3 together are bounded by DOWNLOAD_DEADLINE_SECONDS
-# (600) counted from the first failure, checked between requests
-# and between pulls of a body (bodies are pulled with single-pull
-# reads so a slow-drip answer cannot hold a read past it). The
-# limits on those tries bound each socket operation, not the
-# whole read; the deadline is the whole-read bound for them.
+# The waits stand in the retry ladder's shape (SOP-OPS-AIT-006:
+# three tries — try 1 as normal, wait 45 seconds, try 2, wait
+# 45 minutes, try 3, then stop), set at the pre-production gate
+# on 2026-12-09; before that day the waits were 10 and 20
+# seconds. Each of tries 2 and 3 is bounded on its own by
+# DOWNLOAD_DEADLINE_SECONDS (600) counted from that try's
+# start, checked between requests and between pulls of a body
+# (bodies are pulled with single-pull reads so a slow-drip
+# answer cannot hold a read past it). The limits on those tries
+# bound each socket operation, not the whole read; the
+# deadline is the whole-read bound for the try.
 # Answers no later try can fix — an HTTP 4xx other than 408
-# (time-out) and 429 (busy) — raise at once on any try, named.
+# (time-out) — raise at once on any try, named. A 429 (busy /
+# rate limit) answer also raises at once: at the first
+# rate-limit answer the run stops fully, per the pacing rule.
 # Each failed try is printed with its error; after the third, the
 # last error is raised, so the caller's standing failure path
 # runs unchanged.
@@ -361,7 +372,9 @@ PART_BYTES = 256 * 1024
 
 
 def _retryable_http(code):
-    return code in (408, 429) or 500 <= code <= 599
+    # 429 is not retried: a rate-limit answer stops the run at
+    # the first one, per the pacing rule.
+    return code == 408 or 500 <= code <= 599
 
 
 def _read_body(resp, deadline_end):
@@ -500,18 +513,18 @@ def _download_ladder(url, what):
         last_exc = exc
     except Exception as exc:
         last_exc = exc
-    # The 600 seconds for tries 2-3 are counted from this failure:
-    # the deadline is set before the first wait and checked again
-    # before the second wait, so the bound the notes state is the
-    # bound the program keeps (up to one body pull already in
-    # flight when the deadline passes; pulls are the short reads
-    # the parts reader makes).
-    deadline_end = time.monotonic() + DOWNLOAD_DEADLINE_SECONDS
-    print(f"{what}: try 1 failed ({last_exc}); waiting 10 seconds "
+    # The retry ladder (SOP-OPS-AIT-006): wait 45 seconds before
+    # try 2 and 45 minutes before try 3. Each try is bounded on
+    # its own by DOWNLOAD_DEADLINE_SECONDS counted from that
+    # try's start (up to one body pull already in flight when
+    # the deadline passes; pulls are the short reads the parts
+    # reader makes).
+    print(f"{what}: try 1 failed ({last_exc}); waiting 45 seconds "
           f"before try 2 (the read in parts)", flush=True)
-    time.sleep(10)
+    time.sleep(45)
     try:
-        return _read_parts_road(url, 120, deadline_end)
+        return _read_parts_road(url, 120,
+                                time.monotonic() + DOWNLOAD_DEADLINE_SECONDS)
     except urllib.error.HTTPError as exc:
         if not _retryable_http(exc.code):
             print(f"{what}: answer {exc.code} cannot be fixed by "
@@ -520,15 +533,11 @@ def _download_ladder(url, what):
         last_exc = exc
     except Exception as exc:
         last_exc = exc
-    print(f"{what}: try 2 failed ({last_exc}); waiting 20 seconds "
+    print(f"{what}: try 2 failed ({last_exc}); waiting 45 minutes "
           f"before try 3 (the curl road)", flush=True)
-    if time.monotonic() >= deadline_end:
-        raise TimeoutError(
-            f"{what}: the {DOWNLOAD_DEADLINE_SECONDS}-second limit "
-            f"for the simpler tries was reached; the last error "
-            f"was: {type(last_exc).__name__}: {last_exc}")
-    time.sleep(20)
-    return _read_curl_road(url, 180, deadline_end)
+    time.sleep(45 * 60)
+    return _read_curl_road(url, 180,
+                           time.monotonic() + DOWNLOAD_DEADLINE_SECONDS)
 
 
 def main():
@@ -591,6 +600,7 @@ def main():
         try:
             index_bytes = (from_dir / "index.html").read_bytes()
             search_bytes = (from_dir / "scroll-search-index.json").read_bytes()
+            archive_bytes = (from_dir / "archive-data.json").read_bytes()
         except OSError as exc:
             fail(f"could not read fresh files from {from_dir}: {exc}", kind="foreseen")
         source_desc = f"copied from {from_dir}"
@@ -600,10 +610,19 @@ def main():
                                            "download of the fresh archive page")
             search_bytes = _download_ladder(f"{RAW_BASE}/scroll-search-index.json",
                                             "download of the fresh search list")
+            archive_bytes = _download_ladder(f"{RAW_BASE}/archive-data.json",
+                                             "download of the fresh archive list")
         except Exception as exc:
             fail(f"download of fresh archive files failed: {exc}", kind="foreseen")
         source_desc = f"downloaded from {RAW_BASE}"
     index_text = index_bytes.decode("utf-8")
+    try:
+        archive_doc = json.loads(archive_bytes.decode("utf-8"))
+    except Exception as exc:
+        fail(f"fresh archive-data.json is not valid JSON: {exc}", kind="foreseen")
+    if not isinstance(archive_doc, dict) or not isinstance(archive_doc.get("editions"), list):
+        fail("fresh archive-data.json does not hold an editions list")
+    archive_editions = archive_doc["editions"]
 
     # ---- Read-button placement for this run ------------------------------
     # build_and_manifest.py works out where the button goes and writes
@@ -678,14 +697,23 @@ def main():
     if f'id="edition-{expected_prev}"' not in index_text:
         fail(f"BASE CHECK FAILED: downloaded index.html has no reader section for the previous "
              f"edition {expected_prev} — the base is stale; stopping before any edit")
+    archive_dates = sorted({e.get("date") for e in archive_editions
+                            if isinstance(e, dict) and e.get("date")})
+    archive_prior = [d for d in archive_dates if d < date_str]
+    if not archive_prior or archive_prior[-1] != expected_prev:
+        fail(f"BASE CHECK FAILED: downloaded archive-data.json's newest edition before "
+             f"{date_str} is {archive_prior[-1] if archive_prior else 'none'} but the previous "
+             f"edition on record is {expected_prev} — the base is stale; stopping before any edit")
     print(f"base check: previous edition {expected_prev} confirmed in the downloaded base "
-          f"(search index + reader section)")
+          f"(search index + reader section + archive list)")
 
     # ---- refuse duplicates ----------------------------------------------
     if f'id="edition-{date_str}"' in index_text:
         fail(f"REFUSED: edition {date_str} already appears in index.html (id=\"edition-{date_str}\")")
     if any(isinstance(e, dict) and e.get("date") == date_str for e in search_data):
         fail(f"REFUSED: edition {date_str} already appears in scroll-search-index.json")
+    if any(isinstance(e, dict) and e.get("date") == date_str for e in archive_editions):
+        fail(f"REFUSED: edition {date_str} already appears in archive-data.json")
 
     # ---- take the Download PDF buttons off (2026-10-26 ruling) ----------
     # The reading road is the web page now, so no Download PDF
@@ -706,9 +734,11 @@ def main():
     upload_dir.mkdir(parents=True, exist_ok=True)
     (upload_dir / "index.html").write_bytes(index_bytes)
     (upload_dir / "scroll-search-index.json").write_bytes(search_bytes)
+    (upload_dir / "archive-data.json").write_bytes(archive_bytes)
     served_file_check(upload_dir / "index.html")
     print(f"fresh index.html {source_desc} -> {upload_dir / 'index.html'} ({len(index_bytes)} bytes)")
     print(f"fresh scroll-search-index.json {source_desc} -> {upload_dir / 'scroll-search-index.json'} ({len(search_bytes)} bytes)")
+    print(f"fresh archive-data.json {source_desc} -> {upload_dir / 'archive-data.json'} ({len(archive_bytes)} bytes)")
 
     # ---- hashed page PNGs must already be in the upload dir -------------
     png_re = re.compile(rf"^scroll-{re.escape(date_str)}-page-(\d+)-r1-.+\.png$")
@@ -786,65 +816,33 @@ def main():
     teaser_raw = greeting if len(greeting) <= 200 else greeting[:200].rstrip() + "…"
     teaser_esc = html.escape(teaser_raw, quote=True)
 
-    issue_item = (
-        " " * 40
-        + f'<div class="issue-link"><a class="issue-open" href="{title_target(date_str)}" '
-          f'aria-label="Read the {long_date} edition: {headline_esc}"></a>'
-          f'<div class="issue-date"><strong>{weekday},</strong> {month_day_year}</div>'
-          f'<div class="issue-copy"><p class="greeting">"{teaser_esc}"</p>'
-          f'<h2 class="issue-title">{headline_esc}</h2>'
-          f'<div class="issue-number">Vol. {vol} · No. {no}</div></div>'
-          f'<div class="issue-actions"><span class="read-mark" aria-hidden="true">→</span></div></div>'
-    )
-
-    # a. Issue item + month count ------------------------------------------
-    details_idx = [i for i, ln in enumerate(lines) if '<details class="month"' in ln]
-    if not details_idx:
-        fail('anchor check failed: no <details class="month"> block found')
-    block_start = None
-    for start in details_idx:
-        for ln in lines[start:start + 8]:
-            if f"<span>{month_label}</span>" in ln:
-                block_start = start
-                break
-        if block_start is not None:
-            break
-    if block_start is not None:
-        count_re = re.compile(r'(<span class="count">)(\d+)( editions</span>)')
-        count_done = False
-        for i in range(block_start, min(block_start + 8, len(lines))):
-            m = count_re.search(lines[i])
-            if m:
-                old_n = int(m.group(2))
-                lines[i] = count_re.sub(rf"\g<1>{old_n + 1}\g<3>", lines[i], count=1)
-                count_done = True
-                print(f"edit: month {month_label} count {old_n} -> {old_n + 1} editions")
-                break
-        if not count_done:
-            fail(f'anchor check failed: no <span class="count"> in the {month_label} month block')
-        insert_at = None
-        block_end = next((s for s in details_idx if s > block_start), len(lines))
-        for i in range(block_start, block_end):
-            if '<div class="issue-link">' in lines[i]:
-                insert_at = i
-                break
-        if insert_at is None:
-            fail(f"anchor check failed: no issue-link div in the {month_label} month block")
-        lines.insert(insert_at, issue_item)
-        print(f"edit: issue item for {date_str} inserted at top of {month_label} block")
-    else:
-        new_block = [
-            '        <details class="month" open>',
-            '          <summary>',
-            f'            <span>{month_label}</span>',
-            '            <span class="count">1 editions</span>',
-            '          </summary>',
-            issue_item,
-            '        </details>',
-            '',
-        ]
-        lines[details_idx[0]:details_idx[0]] = new_block
-        print(f"edit: created new month block for {month_label} with the {date_str} issue item")
+    # a. Archive list entry (the archive-list change, 2026-12-09) ------------
+    # The issue list no longer stands in index.html: the archive page
+    # reads archive-data.json when it opens and lays the editions down
+    # 50 at a time, newest first, grouped by month with the counts
+    # figured from the records themselves. Tonight's work for the list
+    # is this one prepend — the record carries the same words the old
+    # issue item carried (headline, the 200-character greeting teaser,
+    # the date line, Vol/No) and the title link its date calls for.
+    # The record's field order matches the file's standing records.
+    new_record = {
+        "date": date_str,
+        "href": title_target(date_str),
+        "weekday": weekday,
+        "day_label": month_day_year,
+        "month": month_label,
+        "teaser": teaser_raw,
+        "quote": "straight",
+        "headline": headline,
+        "vol": vol,
+        "no": no,
+    }
+    new_archive_editions = [new_record] + archive_editions
+    # Matches the file's standing format: indent=1, no trailing newline.
+    archive_out = json.dumps({"editions": new_archive_editions},
+                             indent=1, ensure_ascii=False)
+    print(f"edit: archive-data.json prepended entry for {date_str} "
+          f"({len(new_archive_editions)} editions in all)")
 
     # b. Reader section ------------------------------------------------------
     reader_lines = [
@@ -1005,13 +1003,22 @@ def main():
     # edition's title link must point where its date calls for —
     # the HTML edition page for WEB_PAGE_START and later, the
     # standing reader section for earlier editions — and no other
-    # shape may stand on the page.
-    for _m in re.finditer(r'class="issue-open" href="([^"]+)"', final_text):
-        _href = _m.group(1)
-        _dm = re.search(r'(\d{4}-\d{2}-\d{2})', _href)
-        if not _dm or _href != title_target(_dm.group(1)):
-            fail(f"self-check failed: an edition title link points at "
-                 f"{_href!r}, not at the web page its date calls for")
+    # shape may stand. Since the archive-list change (2026-12-09)
+    # the links stand in archive-data.json, so the audit reads the
+    # records; and no issue block may stand in index.html itself.
+    _outside_scripts = re.sub(r"<script\b[^>]*>.*?</script>", "", final_text,
+                              flags=re.DOTALL | re.IGNORECASE)
+    if '<div class="issue-link">' in _outside_scripts:
+        fail("self-check failed: an issue block stands in index.html — "
+             "the list belongs in archive-data.json")
+    for _rec in new_archive_editions:
+        if not isinstance(_rec, dict) or _rec.get("href") != title_target(_rec.get("date", "")):
+            fail(f"self-check failed: the archive-list entry for "
+                 f"{_rec.get('date') if isinstance(_rec, dict) else _rec!r} points at "
+                 f"{_rec.get('href') if isinstance(_rec, dict) else _rec!r}, not at the "
+                 f"address its date calls for")
+    if new_archive_editions[0].get("date") != date_str:
+        fail("self-check failed: new archive-list entry is not first")
     if 'class="pdf-button"' in final_text or '>Download PDF<' in final_text:
         fail("self-check failed: a Download PDF button still stands "
              "on the archive page")
@@ -1174,8 +1181,10 @@ def main():
     served_file_check(upload_dir / "index.html")
     _itil_verify_readback(upload_dir / "index.html", expected=final_text)
     (upload_dir / "scroll-search-index.json").write_text(search_out, encoding="utf-8")
+    (upload_dir / "archive-data.json").write_text(archive_out, encoding="utf-8")
     print(f"wrote: {upload_dir / 'index.html'} ({len(final_text.encode('utf-8'))} bytes)")
     print(f"wrote: {upload_dir / 'scroll-search-index.json'} ({len(search_out.encode('utf-8'))} bytes, no trailing newline)")
+    print(f"wrote: {upload_dir / 'archive-data.json'} ({len(archive_out.encode('utf-8'))} bytes, no trailing newline)")
     print(f"archive_update done for {date_str}")
     return 0
 

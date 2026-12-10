@@ -839,8 +839,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="74" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-09" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="74" step="1" value="74" data-min-date="2026-09-24" data-max-date="2026-12-09" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="75" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-10" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="75" step="1" value="75" data-min-date="2026-09-24" data-max-date="2026-12-10" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -866,11 +866,37 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-10" hidden aria-labelledby="edition-title-2026-12-10">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 10</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Thursday, December 10, 2026</p>
+              <h1 id="edition-title-2026-12-10">Longhorns Win at Snowflake, and Blasting Is Back on SR 260 Today</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and good Turdas to you — the sun stands bright and cool over the pines this morning, high 58 and not a drop of rain in it, and the Holds have a full day ahead. The Payson Longhorns won at Snowflake, 59-50, ending the Lobos’ six-game home streak, and tonight the herd defends its own hall against Heritage Academy Gateway at 7:30 PM. Word for drivers: blasting is back on SR 260 today between 10:00 AM and noon. And tonight brings the JRE Winter Fest, the high school band concert, and a grand winter concert under Sedona’s red rocks.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-10-page-1-r1-2b14c231.png" alt="Page 1 of the Thursday, December 10, 2026 edition">
+          <img src="scroll-2026-12-10-page-2-r1-271e5c4c.png" alt="Page 2 of the Thursday, December 10, 2026 edition">
+          <img src="scroll-2026-12-10-page-3-r1-de442600.png" alt="Page 3 of the Thursday, December 10, 2026 edition">
+          <img src="scroll-2026-12-10-page-4-r1-eb256a67.png" alt="Page 4 of the Thursday, December 10, 2026 edition">
+          <img src="scroll-2026-12-10-page-5-r1-542bcef5.png" alt="Page 5 of the Thursday, December 10, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-09" hidden aria-labelledby="edition-title-2026-12-09">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 09</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3458,6 +3484,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-10': {
+            element: document.getElementById('edition-2026-12-10'),
+            title: 'December 10, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-09': {
             element: document.getElementById('edition-2026-12-09'),
             title: 'December 9, 2026 — The Payson Morning Scroll'

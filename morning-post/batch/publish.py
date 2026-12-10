@@ -116,7 +116,7 @@ def _itil_version_guard(path, expected_sha=None):
 ROOT = Path(__file__).resolve().parent.parent
 BATCH_DIR = Path(__file__).resolve().parent
 UPLOAD_DIR = ROOT / "publish-upload"
-UPDATED_FILES = ["index.html", "scroll-search-index.json"]
+UPDATED_FILES = ["index.html", "scroll-search-index.json", "archive-data.json"]
 ENTRY_RE = re.compile(r"^([0-9a-f]{32})\s+(\d+)\s+(\S+)$")
 
 
@@ -284,7 +284,7 @@ def main():
     print("=== BROWSER UPLOAD INSTRUCTIONS (runbook Step 6) ===")
     print("Upload via the browser task (the admin's saved GitHub session) to https://github.com/claypnw/morning-scroll")
     print("")
-    print("Updated files (2) — upload with 'Add file' > 'Upload files' (overwrites same-named files):")
+    print(f"Updated files ({len(UPDATED_FILES)}) — upload with 'Add file' > 'Upload files' (overwrites same-named files):")
     for name in UPDATED_FILES:
         print(f"  {UPLOAD_DIR / name}")
     print("")

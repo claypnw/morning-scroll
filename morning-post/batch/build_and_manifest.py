@@ -1189,7 +1189,7 @@ def main():
         landed_name = f"audio/morning-scroll-{landed_date}.mp3"
         if (UPLOAD_DIR / landed_name).is_file() and landed_name not in audio_names:
             audio_names.append(landed_name)
-    names = ["index.html", "scroll-search-index.json"] + audio_names + png_names + page_files
+    names = ["index.html", "scroll-search-index.json", "archive-data.json"] + audio_names + png_names + page_files
     manifest_lines = [
         "# Morning Scroll publish manifest",
         f"date: {date_str}",
