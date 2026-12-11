@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-11",
+ "dateline": "Friday, December 11, 2026",
+ "weather": {
+  "high": 54,
+  "low": 37,
+  "conditions": "Overcast",
+  "rain": "0%",
+  "sunrise": "7:21 AM",
+  "sunset": "5:15 PM",
+  "tomorrow": "Overcast, 50/35",
+  "wind": "7 mph",
+  "feels": 47,
+  "uv": "4 (Moderate)",
+  "call": "A grey, cool day — overcast skies, light winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 42,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 71,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 52,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 5,
+   "wind_direction": 132,
+   "sock": "half"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 49,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 156,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 41,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 39,
+   "sock": "limp"
+  }
+ ],
+ "weather_caption": "Gandy holds his ears back in the cool breeze under the eaves while Maevy bats at a tumbling scarf.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-11/weather.jpg",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-11/hero.jpg",
+ "hero_caption": "Lanterns going up and carts loading for tomorrow’s Electric Light Parade — and a wreath laid for Buddy, the Hold’s own elk.",
+ "headline": "Two Men Stand Charged in Buddy the Elk’s Killing",
+ "lead": "Hail, traveler, and good Fredas to you — a grey, cool morning stands over the pines, high 54 with overcast skies and not a drop of rain in it, and the Holds are dressing for a merry weekend. First, the word the whole town has waited on: two men now stand charged in the killing of Buddy the elk, with a court date set for December 30. Circle K has bought Beeline land for $2 million, and tonight brings a Nativity Festival, library crafts, and Prescott’s great Acker Night — all before tomorrow’s Electric Light Parade rolls down Main Street.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Two Men Stand Charged in Buddy the Elk’s Killing",
+  "author": "muggy",
+  "text": "PAYSON HOLD — The case over Buddy the elk now has names. The Arizona Game and Fish Department filed a criminal complaint in the Payson Justice Court on December 2, and two men stand charged in the killing of the bull elk that walked Payson’s streets for nearly ten years.\n\nCody Lopez faces five charges: taking wildlife before daylight, discharging a weapon within one quarter mile of a home, possessing big game without a tag, waste of edible game meat, and taking wildlife while trespassing. Damon Malone faces one charge: unlawful possession or transportation of wildlife. Both men are 31, and both are expected in court on December 30.\n\nThe complaint says the men were in a white 2020 Ford pickup truck when the killing took place on November 23 at 1:00 AM along McKamey Street, inside town limits. Buddy slept in front yards and was known by his size and his goatee; one townsman called him the king of Payson. The department says it can give no more detail while the case stands under review with the County Attorney.",
+  "details": "Buddy, a bull elk known in Payson for nearly a decade. Arizona Game and Fish Department filed a criminal complaint in Payson Justice Court on Wednesday, December 2, 2026. Cody Lopez: five charges — taking wildlife before daylight, discharging a weapon within one quarter mile of a home, possessing big game without a tag, waste of edible game meat, taking wildlife while trespassing. Damon Malone: one charge — unlawful possession or transportation of wildlife. Both men 31 years old; court expected Wednesday, December 30, 2026. Complaint: white 2020 Ford pickup truck, November 23, 2026, 1:00 AM, McKamey Street, inside Payson town limits. Department spokeswoman Alexandra Flickinger gave no detail, the case standing under review with the County Attorney.",
+  "why": "The December 7 edition told the town that charges were being sought; now the charges stand filed, the two men are named, and a court date stands — the word the whole town has waited on since Buddy was killed, checked on the report’s own page."
+ },
+ "council": "<p><b>Circle K Buys Beeline Land for $2 Million</b> — by Muggy. PAYSON HOLD — A new gas station and store stand planned for the Beeline. Circle K has bought 7.36 acres of vacant land at 400 North Beeline Highway for $2 million, and plans to build a gas station and convenience store on it.</p><p>The land stands at the northwest corner of State Route 87 and West Rumsey Drive, at the corner with the traffic light. Circle K paid cash for the whole purchase. The sale was handled by Marcus &amp; Millichap’s Phoenix office for the seller, a private party.</p><p>No start date for the building work had been set when the sale closed. The men who handled the sale say more eyes are turning to Payson: they hold two more Payson land listings drawing interest, and a sale to an Ohio affordable housing developer is expected to close in early 2027.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Nativity Festival</b></a> — 10:00 AM to 3:00 PM at St. Paul’s Episcopal Church, 401 E. Tyler Pkwy., Payson. Nativity scenes from many cultures and artists stand gathered in one quiet hall — a calm, drop-in display rather than a performance, free to wander. It runs today and again tomorrow, Saturday, at the same hours. Bring a guest who loves the season’s still side. A gentle start to a Fredas in the Hold.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Holiday Crafts at the Library</b></a> — 11:00 AM at the Payson Public Library, 328 N. McLane Rd., Payson. Hands go to work on wooden ornaments, a Christmas card wreath, finger-knit wreaths, and snow globes. It is free, easy, and built to do with kids at the table beside you. The series runs Fridays and Saturdays through December 19. Come make the gift instead of buying it.",
+    "<a href=\"https://local.churchofjesuschrist.org/en/units/us/az/ponderosa-ward/events/ponderosa-ward-christmas-party\"><b>Ponderosa Ward Christmas Party</b></a> — 6:00 to 8:00 PM at 913 S. Ponderosa St., Payson. A neighborhood Christmas party in the cultural hall, listed as open to everyone — neighbors, not just the ward’s own. Two merry hours of food and fellowship on a grey evening. A fine way for Valley Dwellers spending the weekend up the hill to meet the town. All are welcome, by the Nine."
+   ]
+  },
+  {
+   "town": "Pine-Strawberry",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Kids’ Christmas Party</b></a> — 1:00 PM at the Isabelle Hunt Memorial Library, 6124 Randall Pl., Pine. The twin villages’ small library throws its Christmas party for the young ones — small-town library fun, close and warm. It is the kind of gathering where every child is known by name. An ornament party follows next Friday, December 18, at 10:30 AM. Bring the small travelers early; the room fills fast."
+   ]
+  },
+  {
+   "town": "Camp Verde",
+   "items": [
+    "<a href=\"http://apm.activecommunities.com/campverdeparksandrec/Activity_Search/63\"><b>Gingerbread House Contest Drop-Off</b></a> — 3:00 to 7:00 PM at the Community Gym, 51 E. Hollamon St., Camp Verde. Bakers carry their gingerbread houses in today (or Saturday, 7:00 to 9:00 AM — none accepted after). The town votes Saturday during Christmas Magic on Main, and winners are named about 3:00 PM. Even if you baked nothing, the drop-off line is a parade of sugar architecture. Worth the ride down the Verde."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://www.signalsaz.com/events/holiday-event/winter-wonder-walk/\"><b>Winter Wonder Walk</b></a> — 5:00 to 7:30 PM at 165 Kachina Dr., Sedona. A whole campus turns into a holiday walk: Santa and his elves, a market of handmade finds, live music and caroling under the stars, hot cocoa and food, and a tree lighting. Admission is free. The red rocks at dusk behind the lantern light — few sights in any Hold beat it. Go at the start to catch the lighting.",
+    "<a href=\"https://casadelsedona.com/sedona-events-calendar/\"><b>Eternal Return — Northern Arizona Premiere</b></a> — 3:30 PM at the Alice Gill-Sheldon Theatre, 2030 W. SR 89A, Sedona. The Sedona International Film Festival opens this romance: Cass, resigned to life without love, meets Virgil, a mapmaker who charts courses to imaginary places. Tickets $12, or $9 for festival members. It runs through December 17. A mapmaker’s tale — every traveler’s heart will feel seen."
+   ]
+  },
+  {
+   "town": "Show Low",
+   "items": [
+    "<a href=\"https://itsshowlow.com/\"><b>What the Elf? Hunt</b></a> — 8:00 AM to 5:00 PM at Show Low City Park, 751 S. Clark Rd., Show Low. A holiday elf hunt along the park’s walking trail, free, running daily through December 20. Hidden elves wait among the pines for sharp young eyes. It pairs well with a hot drink and a slow stroll. Open today and every day this week, so no traveler need miss it."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\"><b>Acker Night Musical Showcase</b></a> — opening ceremony 5:00 PM, music 5:30 to 8:30 PM, in downtown shops on Gurley St., Prescott. The 38th running of Prescott’s beloved December music night: players perform inside more than 140 shops, galleries, and restaurants, all free. The night raises money for music programs for local kids. A free shuttle runs from Yavapai College on Sheldon Street. If you attend one Prescott night this season, bards say make it this one.",
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\"><b>WildLights and Animal Sights</b></a> — 6:00 to 9:00 PM at Heritage Park Zoological Sanctuary, 1403 Heritage Park Rd., Prescott. The zoo stands lit for the holidays on Friday and Saturday evenings, with music, warm drinks, and the gift shop open. Admission $12, or $10 for members. Beasts and lanterns together — the Hold’s young ones will talk of it for a week. It runs again tomorrow night."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Sat, Dec. 12",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/town-of-payson-and-electric-parade/\"><b>Winter Wonderland &amp; the Electric Light Parade</b></a> — Payson, 3:00 to 9:00 PM at Green Valley Park and Historic Main Street; the parade rolls at 6:00 PM. Live performance 3:00–4:30 PM, free public skating 4:30–6:00 PM, Santa photos and hot cocoa at the park, then the lighted floats roll down Main Street toward the Sawmill Theatre. This is the Hold’s signature holiday night — the one the whole town turns out for. Bring a chair and a warm jacket, and come early for a good place to stand.",
+    "<a href=\"https://www.signalsaz.com/events/holiday-event/christmas-magic-on-main-2/\"><b>Christmas Magic on Main &amp; the Parade of Lights</b></a> — Camp Verde, 9:00 AM to 4:00 PM on Main Street, with the Parade of Lights 6:00–7:00 PM. A Kiwanis pancake breakfast with Santa, gingerbread voting, and a craft bazaar fill the day before the floats light Main Street at dusk. Photos with Santa and Mrs. Claus follow about 7:00 PM. A full day and a bright night in one Hold — worth the ride down the Verde.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Christmas Drive at Pine Fire Station</b></a> — Pine, 9:00 to 11:00 AM at 6198 Hardscrabble Mesa Rd. Pancakes, cookies, hot drinks, crafts, and story time at the fire station on a cold morning. Bring one unwrapped school supply per person, per the listing. The twin villages feed their guests before they ask anything of them — that is the Hearth way too. A warm, small, perfect start to parade day.",
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\"><b>Christmas City Santa Run</b></a> — Prescott, 10:00 AM at Brownlow Trail, 1185 Commerce Dr. A 10K, a 5K, and a 1-mile fun run, all for The Launch Pad Teen Center — prices from $18 for the mile, youth $10. Costumes are the custom of the day, and the trail runs through tall pines. Run it, walk it, or cheer it: the cause is a good one and the air is Rim Country fine."
+   ]
+  },
+  {
+   "dat": "Sun, Dec. 13",
+   "items": [
+    "<a href=\"https://sedona.biz/christmas-unwrapped-expect-the-unexpected/\"><b>Christmas Unwrapped Concert</b></a> — Camp Verde, 3:00 PM at the Phillip England Center, 210 Camp Lincoln Rd. The Cottonwood Community Band plays favorite Christmas movie scores — Home Alone, How the Grinch Stole Christmas, The Nightmare Before Christmas — and ends with a singalong. Admission is free. Movie music played by live horns and drums beats any speaker, by the Nine. A merry Sundas afternoon for the whole hall."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 14",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Bell Choir Christmas Concert</b></a> — Payson, 5:00 PM at the Payson Public Library, 328 N. McLane Rd. Handbells and carols ring through the library stacks — a short, free, indoor evening concert. There is no sound in the season quite like a bell choir done well. Come straight from supper and let the bells close the day. A sweet way to end a Morndas."
+   ]
+  },
+  {
+   "dat": "Tue, Dec. 15",
+   "items": [
+    "<a href=\"https://gowhitemountains.com/local-events2/\"><b>That’s a Wrap Party</b></a> — Show Low, 6:00 to 8:00 PM at the Recreation Building, 760 E. McNeil. Bring your gifts; the city provides wrapping supplies, snacks, a Christmas movie, games, and prizes. Five dollars reserves a table for up to four friends. Every traveler with a pile of unwrapped gifts and no table at home — this night was made for you. Register before the tables fill."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 17",
+   "items": [
+    "<a href=\"https://gowhitemountains.com/local-events2/\"><b>Flashlight Candy Cane Hunt</b></a> — Show Low, gates 5:45 PM, hunt at 6:15 PM sharp, at Senior Field, Show Low City Park, 751 S. Clark Rd. Hundreds of candy canes stand hidden on the field after dark, prize canes among them, and young hunters sweep the ground by flashlight. Five to ten dollars, one bright hour, ages 12 and under in past years. Bring a torch and a bag — the canes will not find themselves.",
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\"><b>GENTRI Christmas with the Prescott Pops</b></a> — Prescott, 7:00 PM at the Jim &amp; Linda Lee Performing Arts Center, 1100 E. Sheldon St. The vocal trio GENTRI sings the season with the full Prescott Pops Symphony behind them. It is the week’s big concert closer in the western Holds. Three voices and an orchestra — the mead hall could hold no finer sound. Book ahead; this one fills."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Prescott True Value Hardware",
+  "town": "Prescott",
+  "blurb": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store, by the Nine.",
+  "review": "Wow, amazing store! They have everything you need and more! The prices are great and their staff is knowledgeable.",
+  "review_src": "Google review (review by nicole, quoted on the store’s own homepage)",
+  "review_url": "https://www.prescotttruevalue.com/",
+  "website": "https://www.prescotttruevalue.com/",
+  "visit": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+  "why": "Because a broken hinge, a dull knife, or a torn screen should not eat a Rim Country day — these smiths will find you the right part, tell you how to use it, and sharpen what you brought in.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-11/merchant-prescott-true-value-hardware.jpg",
+  "image_alt": "Engraving of a medieval hardware shop with a smith sharpening a knife at a grindstone and folk carrying planks and tools",
+  "image_cap": "The smiths at their counter — sharpening, mending, and sending every project home whole."
+ },
+ "tale": {
+  "title": "The Letter That Took the Scenic Route",
+  "text": "Fredas dawned grey and cool over the Hearth, and Jethro (the Mogollon Monster) had a thank-you letter to send to Gus (an orc baker) — all the way across the clearing. “Flurry Post,” he announced, and tied the rolled letter to the leg of Flurry (a young ice-breathing dragon) with twine.\n\nFlurry launched bravely, zigzagged left, zigzagged right, and — the wind arguing as it does — landed tail-first in Mabel’s (a wood elf) herb garden, letter and all. Mabel sighed the sigh of a wood elf who has fished a dragon out of her sage more than once.\n\nHenny (a chicken), unbothered professional that she is, took the letter in her beak and walked it across the clearing at a steady, dignified pace, delivering it to Gus in under two minutes.\n\nThat dang ol’ Jethro now calls Henny the Hold’s fastest courier. Flurry calls it a scouting flight. Mabel calls it Tuesday in her garden — and it was only Fredas.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-11/tale.jpg",
+  "image_alt": "Engraving of a shaggy monster tying a letter to a small dragon’s leg, a chicken watching, and a wood elf with hands on hips by her herb garden",
+  "image_cap": "The Flurry Post’s first route — Henny finished the delivery on foot."
+ },
+ "rim": {
+  "title": "The Horn Came Back Empty",
+  "text": "Word comes down the river road from a shepherd who swears he stood on the high ridge at dawn and heard the horn sound once — not blown, mind you, but answered. The grey monks had sent the hooded one off with the old war horn wrapped in cloth, and the shepherd found the bench by the stone waymarker still warm, the wrapping cloth folded neat, and the horn itself gone on west toward the river town.\n\nA ferryman down the road tells it different: he says the dawn boat carried no passenger at all, only wet boot prints ending mid-plank and a bench that stayed warm an hour. Mabel doesn’t believe a word of it. The shepherd reached the bench ten minutes after the warmth — the Hold missed him again, by ten minutes, as ever.\n\nNo one has seen him. No one ever does. But the horn is moving west, traveler, and where it sounds next, the road will hear of it ten minutes too late.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-11/rimstory.jpg",
+  "image_alt": "Engraving of amazed onlookers pointing at an empty bench with a folded wrapping cloth, boot prints vanishing at a cliff edge, and a distant tiny hooded figure on a ridge",
+  "image_cap": "The warm bench, the folded cloth, and the road west — ten minutes late, as ever."
+ }
+}
