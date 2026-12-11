@@ -841,8 +841,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="75" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-10" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="75" step="1" value="75" data-min-date="2026-09-24" data-max-date="2026-12-10" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="76" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-11" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="76" step="1" value="76" data-min-date="2026-09-24" data-max-date="2026-12-11" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -868,11 +868,38 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-11" hidden aria-labelledby="edition-title-2026-12-11">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 11</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Friday, December 11, 2026</p>
+              <h1 id="edition-title-2026-12-11">Two Men Stand Charged in Buddy the Elk’s Killing</h1>
+              <p class="edition-greeting">“Hail, traveler, and good Fredas to you — a grey, cool morning stands over the pines, high 54 with overcast skies and not a drop of rain in it, and the Holds are dressing for a merry weekend. First, the word the whole town has waited on: two men now stand charged in the killing of Buddy the elk, with a court date set for December 30. Circle K has bought Beeline land for $2 million, and tonight brings a Nativity Festival, library crafts, and Prescott’s great Acker Night — all before tomorrow’s Electric Light Parade rolls down Main Street.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-11-page-1-r1-17a47c21.png" alt="Page 1 of the Friday, December 11, 2026 edition">
+          <img src="scroll-2026-12-11-page-2-r1-adc9e79c.png" alt="Page 2 of the Friday, December 11, 2026 edition">
+          <img src="scroll-2026-12-11-page-3-r1-c88ffcd1.png" alt="Page 3 of the Friday, December 11, 2026 edition">
+          <img src="scroll-2026-12-11-page-4-r1-4b8adcb4.png" alt="Page 4 of the Friday, December 11, 2026 edition">
+          <img src="scroll-2026-12-11-page-5-r1-93c10fec.png" alt="Page 5 of the Friday, December 11, 2026 edition">
+          <img src="scroll-2026-12-11-page-6-r1-2b58a286.png" alt="Page 6 of the Friday, December 11, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-10" hidden aria-labelledby="edition-title-2026-12-10">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 10</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3486,6 +3513,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-11': {
+            element: document.getElementById('edition-2026-12-11'),
+            title: 'December 11, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-10': {
             element: document.getElementById('edition-2026-12-10'),
             title: 'December 10, 2026 — The Payson Morning Scroll'
