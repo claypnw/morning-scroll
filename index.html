@@ -841,8 +841,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="76" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-11" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="76" step="1" value="76" data-min-date="2026-09-24" data-max-date="2026-12-11" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="77" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-12" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="77" step="1" value="77" data-min-date="2026-09-24" data-max-date="2026-12-12" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -868,11 +868,36 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-12" hidden aria-labelledby="edition-title-2026-12-12">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 12</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Saturday, December 12, 2026</p>
+              <h1 id="edition-title-2026-12-12">Last Day for the Nativity Festival, and a Night of Lights on Main Street</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and pull your cloak a little closer — Loredas has dawned grey and cool over the Hold, with the clouds hanging low over the Rim and a high of only 50 by the fire. But take heart: what the sky withholds today, the town gives back tonight. The Nativity Festival at St. Paul&#x27;s holds its last day, the pines up the road are serving pancakes for a good cause, and when dusk falls, Main Street lights up wagon by wagon for the Electric Light Parade. Bundle up, traveler — it is a fine day to be in Rim Country.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-12-page-1-r1-48bcf0ed.png" alt="Page 1 of the Saturday, December 12, 2026 edition">
+          <img src="scroll-2026-12-12-page-2-r1-aa4fdbe7.png" alt="Page 2 of the Saturday, December 12, 2026 edition">
+          <img src="scroll-2026-12-12-page-3-r1-de608939.png" alt="Page 3 of the Saturday, December 12, 2026 edition">
+          <img src="scroll-2026-12-12-page-4-r1-6079b595.png" alt="Page 4 of the Saturday, December 12, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-11" hidden aria-labelledby="edition-title-2026-12-11">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 11</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3513,6 +3538,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-12': {
+            element: document.getElementById('edition-2026-12-12'),
+            title: 'December 12, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-11': {
             element: document.getElementById('edition-2026-12-11'),
             title: 'December 11, 2026 — The Payson Morning Scroll'

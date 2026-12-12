@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "href": "https://morning-scroll-53x.pages.dev/edition-2026-12-12.html",
+   "weekday": "Saturday",
+   "day_label": "December 12, 2026",
+   "month": "December 2026",
+   "teaser": "Hail, wayfarer, and pull your cloak a little closer — Loredas has dawned grey and cool over the Hold, with the clouds hanging low over the Rim and a high of only 50 by the fire. But take heart: what t…",
+   "quote": "straight",
+   "headline": "Last Day for the Nativity Festival, and a Night of Lights on Main Street",
+   "vol": "2612",
+   "no": "12"
+  },
+  {
+   "date": "2026-12-11",
+   "href": "https://morning-scroll-53x.pages.dev/edition-2026-12-11.html",
+   "weekday": "Friday",
+   "day_label": "December 11, 2026",
+   "month": "December 2026",
+   "teaser": "Hail, traveler, and good Fredas to you — a grey, cool morning stands over the pines, high 54 with overcast skies and not a drop of rain in it, and the Holds are dressing for a merry weekend. First, th…",
+   "quote": "straight",
+   "headline": "Two Men Stand Charged in Buddy the Elk’s Killing",
+   "vol": "2612",
+   "no": "11"
+  },
+  {
    "date": "2026-12-10",
    "href": "https://morning-scroll-53x.pages.dev/edition-2026-12-10.html",
    "weekday": "Thursday",
