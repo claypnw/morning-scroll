@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-12",
+ "dateline": "Saturday, December 12, 2026",
+ "weather": {
+  "high": 50,
+  "low": 33,
+  "conditions": "Overcast",
+  "rain": "1%",
+  "sunrise": "7:21 AM",
+  "sunset": "5:16 PM",
+  "tomorrow": "Sunny, 40/28",
+  "wind": "10 mph",
+  "feels": 44,
+  "uv": "3 (Moderate)",
+  "call": "A grey, cool day — overcast skies, a steady breeze, and a chance of rain."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 40,
+   "condition": "Overcast",
+   "art": "cloudy",
+   "wind_speed": 3,
+   "wind_direction": 50,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 49,
+   "condition": "Overcast",
+   "art": "cloudy",
+   "wind_speed": 4,
+   "wind_direction": 199,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 45,
+   "condition": "Overcast",
+   "art": "cloudy",
+   "wind_speed": 5,
+   "wind_direction": 277,
+   "sock": "half"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 40,
+   "condition": "Partly cloudy",
+   "art": "partly",
+   "wind_speed": 6,
+   "wind_direction": 6,
+   "sock": "half"
+  }
+ ],
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-12/weather.jpg",
+ "weather_caption": "Gandy holds his ears back under the eaves while Maevy hunts the tumbling leaf.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-12/hero.jpg",
+ "hero_caption": "Lanterns and garlands roll down Main Street tonight as the Electric Light Parade lights the Hold.",
+ "headline": "Last Day for the Nativity Festival, and a Night of Lights on Main Street",
+ "lead": "Hail, wayfarer, and pull your cloak a little closer — Loredas has dawned grey and cool over the Hold, with the clouds hanging low over the Rim and a high of only 50 by the fire. But take heart: what the sky withholds today, the town gives back tonight. The Nativity Festival at St. Paul's holds its last day, the pines up the road are serving pancakes for a good cause, and when dusk falls, Main Street lights up wagon by wagon for the Electric Light Parade. Bundle up, traveler — it is a fine day to be in Rim Country.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Last Day for the Nativity Festival Today, Bell Choir Monday",
+  "author": "muggy",
+  "text": "PAYSON HOLD — Today is the last day to see the Nativity Festival at St. Paul's Episcopal Church, 401 East Tyler Parkway in Payson. The show runs from 10:00 AM to 3:00 PM today, Saturday, and holds Nativity scenes from many cultures and artists in one place. It is free.\n\nIn Pine this morning, the Christmas Drive runs from 9:00 AM to 11:00 AM at the Pine Fire Station, 6198 Hardscrabble Mesa Road, with pancakes, cookies, hot drinks, crafts and story time. Each person is asked to bring one unwrapped school supply.\n\nThe Payson Public Library, 328 North McLane Road, holds holiday crafts today at 11:00 AM — wooden ornaments, a Christmas card wreath, finger-knit wreaths and snow globes, free and easy with kids. And on Monday, December 14, at 5:00 PM, the library holds its Bell Choir Christmas Concert, with handbells and carols.",
+  "details": "Rim Country events, December 12-14, 2026. Nativity Festival: St. Paul's Episcopal Church, 401 E. Tyler Pkwy., Payson, Friday and Saturday, December 11 and 12, 10:00 AM-3:00 PM, Nativity scenes from many cultures and artists, free. Christmas Drive: Pine Fire Station, 6198 Hardscrabble Mesa Rd., Saturday, December 12, 9:00-11:00 AM, pancakes, cookies, hot drinks, crafts and story time, one unwrapped school supply per person. Holiday Crafts: Payson Public Library, 328 N. McLane Rd., Fridays and Saturdays, December 11-19, 11:00 AM, wooden ornaments, Christmas card wreath, finger-knit wreaths and snow globes, free. Bell Choir Christmas Concert: Payson Public Library, Monday, December 14, 5:00 PM, handbells and carols.",
+  "why": "Three things a family can still do today, and one on Monday night, each with its place and time checked on the Rim Country events list's own page — the Nativity Festival ends today, so the word has to land this morning."
+ },
+ "council": "<p><b>Lady Longhorns Fall at Snowflake, 49-21, for Third Loss in a Row</b> — by Muggy. SNOWFLAKE HOLD — The Payson Lady Longhorns lost at Snowflake on Tuesday, 49-21. The loss is Payson's third in a row, and it leaves the Lady Longhorns at 3-3.</p><p>Snowflake made it five wins in a row. The Lobos have won four of those games by 28 points or more, and they have now won 13 of their last 14 games at home. Snowflake stands at 6-1.</p><p>Payson's next game stood as the home game against Heritage Academy Gateway on Thursday. Snowflake stays home and hosts Tuba City at 6:00 PM on Monday.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Winter Wonderland and the Electric Light Parade</a> — the Hold's biggest night of the season runs 3:00 to 9:00 PM at Green Valley Park and along Historic Main Street. Live music, free skating, Santa photos and hot cocoa start the afternoon at 3:00, and when dusk settles the Electric Light Parade rolls down Main Street at 6:00, wagons and floats all strung with lights. Bring a chair and a warm jacket — the evening turns cold once the sun drops behind the Rim.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Holiday Crafts at the Payson Public Library</a> — the library at 328 North McLane Road opens its craft tables at 11:00 AM today. Families can make wooden ornaments, a Christmas card wreath, finger-knit wreaths and snow globes to take home. It is free, easy with kids, and a warm place to spend a grey morning before the parade tonight."
+   ]
+  },
+  {
+   "town": "Pine-Strawberry",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Christmas Drive at the Pine Fire Station</a> — from 9:00 to 11:00 AM this morning, the fire station at 6198 Hardscrabble Mesa Road serves pancakes, cookies and hot drinks, with crafts and story time for the little ones. Each person is asked to bring one unwrapped school supply to give. A small, kind, very Pine way to start a Saturday."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\">The Nutcracker at Ruth Street Theater</a> — the Yavapai Ballet Theatre dances the Christmas classic tonight at 7:00 PM at 1050 Ruth Street. Sugar plums, snowflakes and the Mouse King, all in Arizona's Christmas City. Tickets run $15 to $85 — a fine excuse for the drive over the hills if your party loves the ballet.",
+    "WildLights at Heritage Park Zoo — the zoo at 1403 Heritage Park Road lights its paths with holiday displays from 6:00 PM tonight. Animals, lanterns and hot drinks along the walking paths — a gentle evening for families, and the animals are livelier after dark than you would think."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Mon, Dec. 14",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Nature Walk at Tonto Natural Bridge State Park</a> — a ranger leads a walk on the paved path at 9:30 AM. Keep an eye out for javelina, deer and winter birds along the way. The park's Waterfall Trail and the path over the top stand open; the trails under the bridge are closed after flooding.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Bell Choir Christmas Concert</a> — the Payson Public Library rings in the season at 5:00 PM with handbells and carols. A sweet, quiet way to end a Monday — come hear the bells before the week gets busy."
+   ]
+  },
+  {
+   "dat": "Tue, Dec. 15",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Goodfellow Lodge Tour</a> — a 30-minute look inside the historic lodge at Tonto Natural Bridge State Park, starting at 11:45 AM. Reserve ahead; the park entry covers the tour. Step inside one of Rim Country's grand old buildings and hear how the valley's first travelers lodged."
+   ]
+  },
+  {
+   "dat": "Wed, Dec. 16",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Chamber Lunch &amp; Learn</a> — local business owners gather at 902 West Main Street in Payson at 11:30 AM for a practical session on planning for a fire or other shutdown. Grim subject, glad knowledge — the kind of planning a Hold hopes never to need and is always glad to have.",
+    "A Christmas Carol (Film) at the Elks Theatre — Dickens on the big screen at 117 East Gurley Street in Prescott, 7:00 PM. Admission is free, with donations appreciated. Three ghosts, one miser, and a warm theater on a cold night."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 17",
+   "items": [
+    "GENTRI Christmas with the Prescott Pops — the gentlemen trio joins the Prescott Pops Symphony at 7:30 PM for a night of Christmas standards sung the big way. If your party loves a full orchestra under the carols, this is the week's grandest ticket."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 18",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Kids' Ornament Party in Pine</a> — the Isabelle Hunt Memorial Library at 6124 Randall Place holds its ornament party at 10:30 AM. Small-town library fun for the kids, with ornaments to make and take home for the tree.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Holiday Crafts at the Payson Public Library</a> — the craft tables open again at 11:00 AM: wooden ornaments, a Christmas card wreath, finger-knit wreaths and snow globes. Free, easy with kids, and running Friday and Saturday both.",
+    "Sedona Christmas Arts and Crafts Show — makers from all over the Verde Valley set out their work from 9:00 AM at Sedona Vista Village, 6657 State Route 179. Handmade gifts under the red rocks — a good road trip if your gift list still has names on it."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Wildflower Bread Company",
+  "town": "Sedona",
+  "blurb": "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder.",
+  "review": "highly recommend the lemon ricotta pancakes!",
+  "review_src": "Google review",
+  "website": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/",
+  "visit": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+  "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-12/merchant-wildflower-bread-company.jpg",
+  "image_alt": "Engraving of a baker carrying a tray of fresh loaves inside a timber-and-stone bakery",
+  "image_cap": "Fresh loaves and bread bowls at Wildflower, with the red rocks out the window."
+ },
+ "tale": {
+  "title": "The Seats Jethro Saved for the Parade",
+  "text": "Word went round the clearing that the Electric Light Parade would pass the Hearth road at dusk, and that dang ol' Jethro was not about to stand behind anybody's antlers. So by noon he had roped off the finest stretch of lane and set out Gus's best pie tins in a proud row — reserved seats, he said, fit for a jarl.\n\nEarl arrived first, lifted his great head to look, and walked straight into the rope. He stood there a long while, wearing it like a necklace, too dignified to admit a thing. Henny inspected every tin, chose the one the pale sun had warmed, and sat on it like she had paid good septims. Flurry, meaning to help, breathed his little frost over the whole row so the tins would shine like parade lanterns — and frosted Jethro's toes to the last tin in the bargain.\n\nMabel sighed the sigh of a wood elf who has moved this exact rope before. She shifted the whole row two feet back so the wagons could pass, freed Jethro's toes, and sat Earl at the end, where his antlers could do no harm. The parade, when it came, was splendid. Henny watched it all from the warmest seat in the Hold.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-12/tale.jpg",
+  "image_alt": "Engraving of a shaggy monster arranging pie tins as seats while an elk stands tangled in the rope",
+  "image_cap": "Jethro's reserved seats — Earl wears the rope, Henny keeps the warm tin."
+ }
+}

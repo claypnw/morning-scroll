@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-13",
+ "dateline": "Sunday, December 13, 2026",
+ "weather": {
+  "high": 41,
+  "low": 29,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:22 AM",
+  "sunset": "5:16 PM",
+  "tomorrow": "Sunny, 49/32",
+  "wind": "24 mph",
+  "feels": 30,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cold day — sunny skies, strong winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 30,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 20,
+   "wind_direction": 28,
+   "sock": "straight"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 38,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 15,
+   "wind_direction": 51,
+   "sock": "straight"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 37,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 12,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 31,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 150,
+   "sock": "limp"
+  }
+ ],
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-13/weather.jpg",
+ "weather_caption": "Gandy basks half-asleep in the bright cold sun while Maevy chases a leaf the wind keeps stealing.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-13/hero.jpg",
+ "hero_caption": "Bells, Nativity scenes and holiday crafts fill the Hold as the bright cold wind sweeps the pines.",
+ "headline": "A Giant Battery Planned on the Salt River, and Bells Ringing Monday",
+ "lead": "Hail, traveler, and good Sundas morning to you — the sun is up bright over the Rim, the air is cold enough to bite, and a strong wind is combing the ponderosas, with a high of only 41 by the Nine. Yesterday the Nativity Festival at St. Paul’s closed its doors and the Lady Longhorns’ hard road at Snowflake stood in the record at 49-21, their third loss in a row. Today the Holds rest and sing — a free holiday concert sounds in Camp Verde — and tomorrow brings a ranger’s nature walk and handbells at the library. Wrap warm, friend of the Hearth, and step out into the bright day.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "A Giant Battery Planned on the Salt River, Briefed to Gila County",
+  "author": "muggy",
+  "text": "TONTO BASIN HOLD — Salt River Project is planning a pumped storage plant on the Salt River that would work like a giant battery. Water would be pumped up to a new upper reservoir when power is plentiful, then let back down through turbines to make power when it is needed most.\n\nGila County supervisors were briefed on the plan on December 1. SRP is weighing two sites, one near Apache Lake and one near Roosevelt Lake, both in Gila County, along with 500-kilovolt transmission routes that run past Tonto National Monument and through the Superior and Florence Junction areas. Surveys of the sites are done; surveys of the transmission routes are still to come, and federal and state environmental review must come before building.\n\nSRP says the plant would hold between 1,000 and 2,000 megawatts — enough to serve about 225,000 to 450,000 homes for 10 hours after each refill — and is aimed to be in service by 2033.",
+  "details": "Salt River Pumped Storage Project. Briefed to the Gila County Board of Supervisors on December 1, 2026. Two candidate sites, near Apache Lake and near Roosevelt Lake; 500 kV transmission routes past Tonto National Monument and through Superior and Florence Junction; site surveys done, route surveys pending; federal and state review before building; 1,000 to 2,000 MW, about 225,000 to 450,000 homes for 10 hours; target in service by 2033. SRP contact: (602) 236-2872.",
+  "why": "A plant of this size, with two of its possible sites and its power lines in Gila County, would be one of the largest building projects in the county’s history — and the county’s own briefing on December 1, with SRP’s own project page, gives the town a checked first look while the choice of site is still open."
+ },
+ "events_today": [
+  {
+   "town": "Camp Verde",
+   "items": [
+    "<a href=\"https://sedona.biz/christmas-unwrapped-expect-the-unexpected/\">Christmas Unwrapped: Expect the Unexpected!</a> — the Cottonwood Community Band fills the Phillip England Center of the Arts, 210 Camp Lincoln Road, today at 3:00 PM with favorite Christmas movie scores, from Home Alone to How the Grinch Stole Christmas, and a festive singalong to finish. Admission is free, as always, so bring the whole hall — grandparents, young bards, and Valley Dwellers up for the day alike. It is the kind of warm, merry afternoon that sends everyone home humming."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.signalsaz.com/articles/events-for-prescott-valley-and-beyond-december-11th-12th-and-13th/\">Holiday Market with Soul — Cool Yule Edition</a> — Prescott Valley’s holiday market runs today from 11:00 AM to 3:00 PM, with handmade holiday gifts, local artisan vendors, sweet treats, and festive seasonal shopping all in one place. It is a fine stop for a gift no shop in the lowlands carries, made by a neighbor’s own hands. Go early for the best pickings, and bring a bag big enough for your finds."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Mon, Dec. 14",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Nature Walk at Tonto Natural Bridge State Park</a> — a ranger leads a walk at 9:30 AM along the park’s paved walking path, watching for wildlife as the park comes alive, 10 miles north of Payson on Highway 87. The park is open 9:00 AM to 5:00 PM, last entry 4:00 PM; entry is $10 for ages 14 and over, $5 for ages 7 to 13, and free for younger children. The Pine Creek and Anna Mae trails and the area under the bridge stay closed after flooding, while the Waterfall Trail, the paved top path, and the Gowan Trail to its observation deck are open.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Bell Choir Christmas Concert</a> — handbells and carols ring out at the Payson Public Library, 328 North McLane Road, at 5:00 PM. It is a gentle, joyful way to close a cold day — real bells, played by real neighbors, in a warm room full of song. Come a little early for a good seat, and let the bells do the talking.",
+    "<b>Mondays at the Museum: Verde Valley Woodcarvers</b> — the Sedona Heritage Museum, 735 Jordan Road, hosts the woodcarvers from 11:00 AM to 1:00 PM in a free demonstration. Watch plain blocks of wood turn into birds, beasts, and small wonders under patient knives. It is quiet, skillful work, and the carvers are glad to answer questions from guests of every age."
+   ]
+  },
+  {
+   "dat": "Tue, Dec. 15",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Goodfellow Lodge Tour at Tonto Natural Bridge</a> — a ranger or volunteer leads a walk through the historic lodge at 11:45 AM, about 30 minutes on the history of the property, the lodge, and the people who called this place home. Space is limited and reservations are required, and tour registration covers the park entry fee. Call the park at (928) 476-4202, and pair the tour with the open trails above the bridge."
+   ]
+  },
+  {
+   "dat": "Wed, Dec. 16",
+   "items": [
+    "<b>Chamber Lunch &amp; Learn</b> — the Rim Country chamber gathers at 902 West Main Street in Payson at 11:30 AM for lunch and learning with local merchants and neighbors. It is the Hold’s working midday table — news, introductions, and plans over a meal. Guests who want to know how the town’s shops and trades are faring will find no warmer room this week. Check with the chamber for the day’s topic before you go."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 18",
+   "items": [
+    "<b>Kids’ Christmas Party in Pine</b> — the Isabelle Hunt Memorial Library, 6124 Randall Place in Pine, holds its kids’ Christmas party at 10:30 AM. Expect stories, crafts, and holiday cheer sized for young travelers, in the twin villages’ own cozy library under the Rim. It is a sweet morning out for families staying in Pine-Strawberry. Arrive a little early — small rooms and big cheer fill fast.",
+    "<b>Oak Creek Arts and Crafts Show</b> — makers fill Sedona Vista Village from 9:00 AM to 5:00 PM, Friday through Sunday, December 18 to 20, with pottery, jewelry, and art made by hand. It is a fine road-trip day from the Hearth — red rocks, good browsing, and gifts with a maker’s name behind them. Valley Dwellers and Rim folk meet in the middle at the craft tables."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 19",
+   "items": [
+    "<b>Victorian Christmas Experience at Fort Verde</b> — Fort Verde State Historic Park in Camp Verde celebrates Christmas the 1800s army-camp way from 10:00 AM to 8:00 PM, with living-history volunteers, old-time ornament making, carolers and a tree lighting at dusk, and luminaries lighting the buildings into the evening. A visitor from the North Pole is expected, by the Nine. It is a full day of history and holiday warmth in one place.",
+    "<b>Frost Fest in Prescott</b> — the City of Prescott’s Frost Fest runs from 3:00 to 9:00 PM at Ken Lindley Field, 702 East Gurley Street, and it is free. Expect a town-sized holiday gathering on the ballfield to close the season’s big Saturdays. Pair it with an early supper downtown and warm clothes for after dark. The drive home under the pines is part of the gift."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "La Sierra Mexican Restaurant",
+  "town": "Payson",
+  "blurb": "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again. A little enchantment rides the kitchen — the margaritas arrive cold as a Flurry-kissed goblet, and the salsa lands on the table before you have settled your cloak. Try the Lunch Special Chimichanga with green sauce first.",
+  "review": "Hands down this is the best Mexican food that we’ve had so far in Arizona.",
+  "review_src": "Guest review quoted on the restaurant’s listing page",
+  "review_url": "https://lasierramexicanrestaurant.site/",
+  "website": "https://lasierramexicanrestaurant.site/",
+  "visit": "800 N Beeline Hwy, Payson. Open Sunday and Saturday 10:00 AM–9:00 PM, Monday–Friday 11:00 AM–9:00 PM. Phone (928) 468-6711. Moderate prices. Good to know: happy hour runs 2:00–5:00 PM on weekdays, and vegan and gluten-free choices stand on the menu.",
+  "why": "Great Praise is Great! — hearty plates, warm colors, and a peach margarita the road-weary praise by name; the Hearth sends guests here when the day calls for a feast, not a snack.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-13/merchant-la-sierra.jpg",
+  "image_alt": "Engraving of a cozy medieval Mexican restaurant feast",
+  "image_cap": "A chimichanga feast fit for a jarl, served warm on the Beeline road."
+ },
+ "tale": {
+  "title": "The Stars That Would Not Stay Hung",
+  "text": "Sundas dawned bright and cold, and Jethro (the Mogollon Monster) declared the big pine by the Hearth would wear paper stars for the holiday, every one hung before noon.\n\nEarl (an elk) stood as the ladder, dignified as ever, while Henny (the Hearth’s chicken) supervised from a stump and Mabel (a wood elf) tied the strings. Flurry (a young ice-breathing dragon) frosted each knot stiff — too stiff, it turned out, for the strong wind came combing through the clearing and bent every star sideways at once, like a row of tiny golden sails.\n\nJethro climbed, the wind gusted, and Earl took one careful step toward a sunbeam. The whole string slid round and crowned Earl’s antlers, stars and all. Mabel sighed, then laughed: the pine could wait, she said — the Hold already had its decorated tree, and it walked. Henny gave one approving cluck, and Earl wore his crown clear to supper, pretending not to be pleased.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-13/tale.jpg",
+  "image_alt": "Engraving of a monster and an elk hanging paper stars on a pine in the wind",
+  "image_cap": "Earl wears the decorations so the pine does not have to."
+ }
+}
