@@ -705,7 +705,11 @@
     @media (max-width: 700px) {
       .site-shell { width: 100%; padding: 0; }
       .archive-sheet, .edition-sheet { min-height: 100vh; box-shadow: none; border-top-width: 6px; }
-      .archive-sheet { padding: 24px 20px 42px; }
+      /* The sheets' first line clears the Back button (2026-12-13, the
+         no-button-covers-text sweep): at these widths the shell's room
+         is gone, so the sheets carry the room themselves. */
+      .archive-sheet { padding: 64px 20px 42px; }
+      .edition-sheet { padding-top: 64px; }
       .masthead-line { align-items: flex-start; }
       .masthead-line span:last-child { text-align: right; }
       .issue-link {

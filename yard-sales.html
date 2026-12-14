@@ -8,9 +8,6 @@
 <link rel="apple-touch-icon" href="tag-icon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Yard &amp; Estate Sales of the Holds</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
 <style>
   :root {
@@ -20,7 +17,7 @@
   * { box-sizing: border-box; }
   body {
     margin: 0; background: radial-gradient(120% 90% at 50% 0%, #3a2a1c 0%, var(--bg) 60%, #180f09 100%);
-    color: var(--paper); font-family: "Source Sans 3", "Trebuchet MS", sans-serif;
+    color: var(--paper); font-family: "Trebuchet MS", sans-serif;
     min-height: 100vh; display: flex; flex-direction: column; align-items: center;
     padding: 24px 20px 28px;
   }
@@ -34,13 +31,17 @@
     font-weight: 700; font-size: 1rem; text-decoration: none;
   }
   h1 {
-    font-family: "Alegreya SC", Georgia, serif; font-size: 1.7rem; margin: 0 0 2px;
+    font-family: Georgia, serif; font-size: 1.7rem; margin: 0 0 2px;
     color: var(--gold); letter-spacing: 1px; text-align: center;
   }
+  /* Phone widths (2026-12-13, the no-button-covers-text sweep): the
+     centered title runs the full width there and its first letters
+     would stand under the Back button, so the title steps down. */
+  @media (max-width: 560px) { h1 { margin-top: 44px; } }
   .sub { color: #c9bda9; margin: 0 0 6px; text-align: center; font-size: .95rem; }
   .sheet-count { color: #c9bda9; margin: 0 0 18px; text-align: center; font-size: .9rem; }
   h2 {
-    font-family: "Alegreya SC", Georgia, serif; font-size: 1.3rem; color: var(--gold);
+    font-family: Georgia, serif; font-size: 1.3rem; color: var(--gold);
     letter-spacing: .5px; margin: 22px 0 10px; border-bottom: 2px solid #8f8068; padding-bottom: 4px;
   }
   .card {
@@ -53,7 +54,7 @@
     font-size: .78rem; font-weight: 700; letter-spacing: 1.5px;
     text-transform: uppercase; color: var(--ember);
   }
-  .card .title { font-size: 1.12rem; font-weight: 700; font-family: "Alegreya SC", Georgia, serif; color: var(--wood-deep); }
+  .card .title { font-size: 1.12rem; font-weight: 700; font-family: Georgia, serif; color: var(--wood-deep); }
   .card .dates { font-weight: 600; margin-top: 2px; }
   .card .addr { margin-top: 2px; }
   .card .addr a { color: var(--wood); }
