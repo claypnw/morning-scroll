@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "edition": 64,
+   "label": "Edition 64 — December 14, 2026"
+  },
+  {
    "date": "2026-12-13",
    "edition": 63,
    "label": "Edition 63 — December 13, 2026"

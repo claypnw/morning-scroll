@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-14",
+ "dateline": "Monday, December 14, 2026",
+ "weather": {
+  "high": 47,
+  "low": 29,
+  "conditions": "Mostly sunny",
+  "rain": "0%",
+  "sunrise": "7:23 AM",
+  "sunset": "5:16 PM",
+  "tomorrow": "Sunny, 53/29",
+  "wind": "15 mph",
+  "feels": 37,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cold day — mostly sunny skies, a steady breeze, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 36,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 327,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 46,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 11,
+   "wind_direction": 33,
+   "sock": "half"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 42,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 3,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 37,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 10,
+   "wind_direction": 64,
+   "sock": "half"
+  }
+ ],
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-14/weather.jpg",
+ "weather_caption": "Gandy basks half-asleep in the bright cold sun while Maevy chases a butterfly that should know better in December.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-14/hero.jpg",
+ "hero_caption": "Walkers take the morning path under the great stone bridge while the handbells make their way to the library.",
+ "headline": "Bells Ring Tonight at the Library",
+ "lead": "Hail, wayfarer, and good Morndas morning to you — the sun stands bright over the Rim, the air is cold enough to wake a bard, and no rain rides in with it, with a high of 47. Today the Hold walks first and sings after: a ranger leads a nature walk at Tonto Natural Bridge at 9:30 AM, and handbells ring out carols at the Payson Public Library at 5:00 PM. Tomorrow's prize is the Goodfellow Lodge tour at the bridge at 11:45 AM. Wrap warm, friend of the Hearth, and step out into the bright day.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Nature Walk Monday, Goodfellow Lodge Tour Tuesday at Tonto Natural Bridge",
+  "author": "muggy",
+  "text": "PINE HOLD — Two ranger-led outings stand in the next two days at Tonto Natural Bridge State Park, 10 miles north of Payson on Highway 87.\n\nOn Monday, December 14, at 9:30 AM, a ranger leads a nature walk along the park's paved walking path, looking for the park's wildlife as the park comes alive. On Tuesday, December 15, at 11:45 AM, a ranger or volunteer leads a walk through the historic Goodfellow Lodge — about 30 minutes on the history of the property, the lodge, and the people who called Tonto Natural Bridge home. The lodge tour has limited space and reservations are required; tour registration covers the park entry fee.\n\nThe park is open 9:00 AM to 5:00 PM, with last entry at 4:00 PM. Entry is $10 for ages 14 and over, $5 for ages 7 to 13, and free for younger children. Two trails are still closed after flooding — Pine Creek and Anna Mae, and the area under the bridge — while the Waterfall Trail, the paved path along the top of the bridge, and the Gowan Trail to its observation deck are open. The park is closed on Christmas Day.",
+  "details": "Tonto Natural Bridge State Park, 10 miles north of Payson on Hwy 87, phone (928) 476-4202. Nature Walk: Monday, December 14, 9:30 AM, ranger-led, on the paved walking path. Goodfellow Lodge Tour: Tuesday, December 15, 11:45 AM, about 30 minutes, limited space, reservations required, tour registration covers the park entry fee. Park hours 9:00 AM–5:00 PM, last entry 4:00 PM. Entry: $10 ages 14 and over, $5 ages 7 to 13, free for younger children. Closed after flooding: Pine Creek and Anna Mae trails and the area under the bridge. Open: Waterfall Trail, the paved top path, and the Gowan Trail to its observation deck. Closed Christmas Day.",
+  "why": "Two outings a family can still join in the next two days, each with its day, time, and booking rule checked on Arizona State Parks' own pages — and the trail closures checked on the park's own page in the same run, so no one drives up expecting the closed trails."
+ },
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Nature Walk at Tonto Natural Bridge State Park</a> — a ranger leads a walk today at 9:30 AM along the park's paved walking path, watching for wildlife as the park comes alive, 10 miles north of Payson on Highway 87. The park is open 9:00 AM to 5:00 PM, last entry 4:00 PM; entry is $10 for ages 14 and over, $5 for ages 7 to 13, and free for younger children. The Pine Creek and Anna Mae trails and the area under the bridge stay closed after flooding, while the Waterfall Trail, the paved top path, and the Gowan Trail to its observation deck are open.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Bell Choir Christmas Concert</a> — handbells and carols ring out at the Payson Public Library, 328 North McLane Road, today at 5:00 PM. It is a gentle, joyful way to close a cold day — real bells, played by real neighbors, in a warm room full of song. Come a little early for a good seat, and let the bells do the talking. The Nativity Festival at St. Paul's Episcopal Church closed on Saturday, so tonight's concert is the festival season's last call at the library.",
+    "<a href=\"https://www.facebook.com/events/29691835100410811/\">Payson Food Distribution (Drive-Thru)</a> — a drive-thru food distribution runs today from 9:00 to 11:00 AM at the Payson Warming Center, 601 AZ-260, with fresh produce, pantry staples, and bakery items at no cost to neighbors in need. Empty your trunk before you come, as the crew loads cars in line; no walk-ups are permitted. It is the Hold looking after its own, plain and simple, and it ends at 11:00 AM sharp."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://sedonaoakcreekrealty.com/blog/most-of-west-sedonas-holiday-shows-let-out-before-sunset\">André Rieu's Christmas Concert, on the big screen</a> — the Mary D. Fisher Theatre, 2030 West State Route 89A, shows the beloved violinist's Christmas concert today at 3:00 PM. It is a warm seat, a grand orchestra, and carols as big as a cathedral, all without the drive to a city concert hall. Valley Dwellers up for the day and Rim folk alike will find it an easy afternoon's pleasure. The same screening shows again Tuesday at 7:00 PM.",
+    "<b>Mondays at the Museum: Verde Valley Woodcarvers</b> — the Sedona Heritage Museum, 735 Jordan Road, hosts the woodcarvers today from 11:00 AM to 1:00 PM in a free demonstration. Watch plain blocks of wood turn into birds, beasts, and small wonders under patient knives. It is quiet, skillful work, and the carvers are glad to answer questions from guests of every age. Pair it with a stroll through the museum's orchard grounds."
+   ]
+  },
+  {
+   "town": "Show Low",
+   "items": [
+    "<a href=\"https://itsshowlow.com/\">What the Elf? Hunt</a> — a free holiday hunt runs today from 8:00 AM to 5:00 PM along the walking trail at Show Low City Park, 751 South Clark Road, and it runs on through Sunday, December 20. Families walk the trail and keep their eyes open for the elf hiding along the way. It costs nothing, takes as long as young legs want it to, and turns a plain park walk into a small quest. Dress for a bright, cold day on the mountain."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Tue, Dec. 15",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Goodfellow Lodge Tour at Tonto Natural Bridge</a> — a ranger or volunteer leads a walk through the historic lodge at 11:45 AM, about 30 minutes on the history of the property, the lodge, and the people who called this place home. Space is limited and reservations are required, and tour registration covers the park entry fee. Call the park at (928) 476-4202, and pair the tour with the open trails above the bridge.",
+    "<a href=\"https://www.facebook.com/events/1472438804446703/\">Faith &amp; Frosting</a> — the WELL Women gather at Restoration Church, 1100 West Lake Drive in Payson, at 6:00 PM for an evening of worship, testimonies, fellowship, and cookie decorating. Come as you are, with a friend or on your own; there is a place at the table for every woman who walks in. It is a sweet, warm night in a cold week, and the frosting is not the only thing shared.",
+    "<b>Three Music Classes This Spring at the Rim Country Campus, Two of Them New Piano Classes</b> — Gila Community College's Rim Country Campus in Payson offers three music classes this spring: one-on-one piano lessons fitted to each student's level, a group piano class for beginners, and a music appreciation class at three credits. A neighbor who has never touched a piano, and one who only wants to understand the music he hears, both have a door in this spring. Ask the college about enrollment while seats stand open."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 18",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Kids' Christmas Party in Pine</a> — the Isabelle Hunt Memorial Library, 6124 Randall Place in Pine, holds its kids' Christmas party at 10:30 AM. Expect stories, crafts, and holiday cheer sized for young travelers, in the twin villages' own cozy library under the Rim. It is a sweet morning out for families staying in Pine-Strawberry. Arrive a little early — small rooms and big cheer fill fast.",
+    "<a href=\"https://thesedonascene.com/events-in-sedona-12-11-26/\">Oak Creek Arts and Crafts Show</a> — makers fill Sedona Vista Village, 6657 State Route 179, from 9:00 AM to 5:00 PM, Friday through Sunday, December 18 to 20, with paintings, pottery, jewelry, and art made by hand, with free admission. It is a fine road-trip day from the Hearth — red rocks, good browsing, and gifts with a maker's name behind them. Valley Dwellers and Rim folk meet in the middle at the craft tables.",
+    "<b>Joy to the World! A Sacred Celebration</b> — violinist Jenny Oaks Baker and Family Four bring a Christ-centered holiday concert to the Show Low High School Auditorium, 500 West Old Linden Road, at 7:00 PM, with tickets from $25. It is the White Mountains' big concert night of the season, in a school hall that knows how to fill. Book ahead if you mean to go — a named artist on a Friday night does not leave many empty seats."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 19",
+   "items": [
+    "<a href=\"https://azstateparks.com/fort-verde/events\">A Victorian Christmas at Fort Verde</a> — Fort Verde State Historic Park, 125 East Hollamon Street in Camp Verde, celebrates Christmas the 1800s army-camp way from 10:00 AM to 8:00 PM, with living-history volunteers, old-time ornament making, carolers and a tree lighting at dusk, and luminaries lighting the buildings into the evening. A visitor from the North Pole is expected. There is no extra fee beyond regular park admission — $10 for adults and $5 for ages 7 to 13.",
+    "<a href=\"https://www.prescott.com/christmas\">Frost Fest in Prescott</a> — the City of Prescott's first Frost Fest runs from 3:00 to 9:00 PM at Ken Lindley Field, 702 East Gurley Street, and it is free, with free ice skating, photos with Santa, carnival rides, games and crafts, food trucks, vendors, and live music. Free parking and a shuttle stand at Yavapai College, which saves circling downtown for a spot. Nights are cold at 5,400 feet, so bring a warm coat, gloves, and a hat for the rink.",
+    "<a href=\"https://www.facebook.com/events/28861290966884149/\">Christmas Parade in Strawberry</a> — a holiday parade rolls out from 5079 Highway 87 in Strawberry at 11:00 AM, with Santa for the kids, cookies to decorate, and hot chocolate, and all vehicles are welcome to join the line. It is small-town Christmas at its plainest and best, under the Rim in the twin villages. Come early, cheer loud, and stay for the cocoa."
+   ]
+  },
+  {
+   "dat": "Sun, Dec. 20",
+   "items": [
+    "<a href=\"https://verdevalleyinsider.com/verde-valley-christmas-new-years-2026/\">The Longest Night: Music at the Turning Year</a> — Arvel Bird, Kate Rose, and Arman Ramirez play a winter-solstice concert at Sedona's Mary D. Fisher Theatre at 4:00 PM, on the longest night of the year. Tickets are $20 in advance and $25 at the door. It is a quiet, candle-warm way to mark the turn of the year — music for the dark, with the light promised back tomorrow. Seats in that small hall go fast, so book ahead."
+   ]
+  },
+  {
+   "dat": "Sun, Jan. 3",
+   "items": [
+    "<b>Hunting and Fishing Fees May Rise for the First Time in 13 Years — Word Is Open Until January 3</b> — the Arizona Game and Fish Commission approved a draft plan on December 4 to raise hunting and fishing license, tag, stamp, and application fees, the first rise in 13 years, and the public has until Sunday, January 3, 2027 to say its piece by email to rulemaking@azgfd.gov, with more word at azgfd.gov/feechanges. Resident fees would rise toward the rise in prices since 2014; out-of-state licenses would sit at three times the resident price, and out-of-state tags at seven times. The department takes no Arizona general tax money, and nothing is final — the commission reads the comments before it approves a final list."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Stepping Stones Thrift Store",
+  "town": "Prescott Valley",
+  "blurb": "A warehouse-sized thrift store at 2651 North Industrial Way, run by Stepping Stones Agencies, with clothing, furniture, home goods, electronics, antiques, and a book section sorted by genre and author like a real bookstore. Every purchase supports the agency's 24-hour helpline, safe shelter, and advocacy services for families in West Yavapai County. Give yourself time — shoppers regularly run out of it before they have seen every aisle.",
+  "review": "one of the most organized thrift stores out there, with clean merchandise and tidy aisles",
+  "review_src": "We3Travel, summing up shoppers' reviews",
+  "review_url": "https://we3travel.com/this-gigantic-arizona-thrift-store-hides-brag-worthy-deals-in-every-single-aisle-auto-6490217c/",
+  "website": "https://steppingstonesaz.org/thrift/",
+  "visit": "2651 N Industrial Way, Prescott Valley. Open Tuesday–Saturday 9:00 AM–5:00 PM; closed Sunday and Monday, so the hunt starts Tuesday this week. Donations are taken Tuesday–Saturday 9:00 AM–4:00 PM. Phone (928) 499-3206. Inexpensive prices. Good to know: shoppers get seven days to bring an item back with a receipt, and large-item donation pickups can be booked at (928) 759-0225.",
+  "why": "A treasure hunt where every dollar does double duty — the Hearth sends guests here for the hunt itself, and for the good the till does after they leave.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-14/merchant-stepping-stones.jpg",
+  "image_alt": "Engraving of a vast, tidy medieval thrift hall with shoppers browsing long aisles",
+  "image_cap": "A treasure hall in Prescott Valley, kept tidy as a library — the hunt starts Tuesday at 9:00 AM."
+ },
+ "tale": {
+  "title": "The Sundial That Kept Moving Henny",
+  "text": "Morndas dawned bright and cold, and Jethro (the Mogollon Monster) declared the Hearth clearing needed a proper sundial, so a guest would always know when supper was. He set Gus's spare copper pie tin on a stump, stood a straight pine twig in its middle, and scratched hour marks round the rim with great ceremony.\n\nMabel (a wood elf) checked the first mark against her own reckoning and nodded, surprised. Flurry (a young ice-breathing dragon) breathed one careful frost ring to keep the twig standing straight. Then Henny (the Hearth's chicken) found the one patch of ground the tin's glare had warmed, and sat down in it like a queen taking a throne.\n\nEvery hour the warm patch moved, and every hour Henny moved with it, solemn as a judge. By noon she had crossed the whole clearing in six-inch sittings. Jethro gave up scratching marks and scratched a new one where she sat: HENNY O'CLOCK. Mabel ruled it the most honest hour the dial would ever tell.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-14/tale.jpg",
+  "image_alt": "Engraving of a monster and a wood elf setting up a pie-tin sundial while a chicken sits in the warm spot",
+  "image_cap": "Henny keeps the only hour that matters."
+ }
+}
