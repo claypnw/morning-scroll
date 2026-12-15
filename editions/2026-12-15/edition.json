@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-15",
+ "dateline": "Tuesday, December 15, 2026",
+ "weather": {
+  "high": 53,
+  "low": 34,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:23 AM",
+  "sunset": "5:17 PM",
+  "tomorrow": "Overcast, 58/38",
+  "wind": "5 mph",
+  "feels": 47,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, light winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 38,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 112,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 48,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 3,
+   "wind_direction": 135,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 48,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 271,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 40,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 55,
+   "sock": "limp"
+  }
+ ],
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-15/weather.jpg",
+ "weather_caption": "Maevy stalks one brave December butterfly from deck rail to sunny step while Gandy warms his white paws and pretends not to watch.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-15/hero.jpg",
+ "hero_caption": "Skaters take the new ice in Payson while walkers head for the great stone bridge and music waits at the library.",
+ "headline": "Sun, Ice, and Bells Over the Holds",
+ "lead": "Hail, traveler, and good Tirdas morning to you — bright sun stands over the Rim, the air is cold and clear, and no rain rides in, with a high of 53. Today a ranger opens the doors of Goodfellow Lodge at Tonto Natural Bridge at 11:45 AM, ukuleles sing at the Payson Public Library at 11:00 AM, and André Rieu’s Christmas concert lights the big screen in Sedona at 7:00 PM. The Payson Ice Rink is open for its season, the handbells rang at the library last night to close the festival days, and word from the wider Hold runs from a giant battery planned on the Salt River to $1,000 awards for more than a dozen Payson teachers — all of it stands inside, friend of the Hearth.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Payson Ice Rink Is Open for the Season, and School Winter Break Starts Monday",
+  "author": "muggy",
+  "text": "PAYSON HOLD — The Town of Payson’s outdoor ice rink is open for the season, from Sunday, December 13 to Sunday, January 10, near Julia Randall Elementary on West Main Street in Payson.\n\nThe Town lists 50-minute skating sessions for $10 and season passes for $100, with hockey and figure skating classes, special event nights, and igloo rentals. Sessions are booked at paysonparks.com, and the session schedule stands on Payson Parks and Rec’s Facebook page. Skating is free on New Year’s Eve from 4 to 7 PM, with a ball drop and fireworks at 7 PM at Green Valley Park.\n\nPayson schools are on winter break from Monday, December 21 through Monday, January 4, and classes start again on Tuesday, January 5, 2027. A family with kids home from school has the rink, at $10 a session, for most of that break.",
+  "details": "Payson Ice Rink, Town of Payson outdoor rink near Julia Randall Elementary on West Main Street, Payson. Season: December 13, 2026 to January 10, 2027. Town lists 50-minute sessions for $10, season passes for $100, hockey and figure skating classes, special event nights and igloo rentals. Book at paysonparks.com; session schedule on Payson Parks and Rec’s Facebook page. Free skating on New Year’s Eve from 4 to 7 PM; New Year’s Eve at Green Valley Park also has a ball drop and fireworks at 7 PM. Payson Unified winter break Monday, December 21, 2026 through Monday, January 4, 2027; classes resume Tuesday, January 5, 2027.",
+  "why": "The rink opened two days ago and runs through most of school winter break, with the season dates, the $10 session price, and the break dates all checked — a thing a Payson family can use this week, not after it ends."
+ },
+ "council": "<p><b>Last Day for the Nativity Festival Today, Bell Choir Monday — the festival days, closed.</b> The Nativity Festival at St. Paul's Episcopal Church, 401 East Tyler Parkway, Payson, ran Friday and Saturday, December 11 and 12, from 10:00 AM to 3:00 PM, with Nativity scenes from many cultures and artists, free. The Bell Choir Christmas Concert followed at the Payson Public Library on Monday, December 14, at 5:00 PM, with handbells and carols — so both stands are closed now, and the library's concert series goes on today with the ukulele recital in today's listings.</p><p><b>Lady Longhorns Fall at Snowflake, 49-21, for Third Loss in a Row.</b> The Payson Lady Longhorns lost at Snowflake on Tuesday, December 8, 49-21. The loss is Payson's third in a row, and it leaves the Lady Longhorns at 3-3. Snowflake won its fifth game in a row and stands at 6-1, with 13 wins in its last 14 home games.</p><p><b>A Giant Battery Planned on the Salt River, Briefed to Gila County.</b> Salt River Project is planning a pumped storage plant on the Salt River that would work like a giant battery — water pumped up to a new upper reservoir when power is plentiful, then let back down through turbines when power is needed most. Gila County supervisors were briefed on December 1. SRP is weighing two sites in Gila County, one near Apache Lake and one near Roosevelt Lake, with 500-kilovolt transmission routes, a capacity of 1,000 to 2,000 megawatts — enough for about 225,000 to 450,000 homes for 10 hours after each refill — and a target of service by 2033.</p><p><b>Nature Walk Monday, Goodfellow Lodge Tour Tuesday at Tonto Natural Bridge.</b> A ranger led a nature walk at Tonto Natural Bridge State Park on Monday, December 14, at 9:30 AM, and the Goodfellow Lodge tour stands today, Tuesday, December 15, at 11:45 AM — it stands in full in today's listings, with the park's hours, entry fees, and trail closures.</p><p><b>More Than a Dozen Payson Teachers Get $1,000 Awards for Supplies and Equipment.</b> More than a dozen Payson Unified School District teachers have received $1,000 awards to spend on educational supplies and equipment, after helping their students make significant gains on standardized tests. No teacher names or school list stand on the checked pages, so none are named here — the good news stands as checked.</p><p><b>Hunting and Fishing Fees May Rise for the First Time in 13 Years — Word Is Open Until January 3.</b> The Arizona Game and Fish Commission approved a draft plan on December 4 to raise hunting and fishing license, tag, stamp, and application fees, the first rise in 13 years. The department funds itself and takes no Arizona general tax money. Nothing is final, and public comment is open until Sunday, January 3, 2027, by email to the department's rulemaking address, with more word at azgfd.gov/feechanges.</p><p><b>Three Music Classes This Spring at the Rim Country Campus, Two of Them New Piano Classes.</b> Gila Community College's Rim Country Campus in Payson offers three music classes this spring: one-on-one piano lessons fitted to each student's level, a group piano class for beginners, and a music appreciation class at three credits. A neighbor who has never touched a piano, and one who only wants to understand the music he hears, both have a door in this spring.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://azstateparks.com/events\">Goodfellow Lodge Tour at Tonto Natural Bridge</a> — a ranger or volunteer leads a walk today at 11:45 AM through the historic lodge, 10 miles north of Payson on Highway 87 in Payson country, telling the history of the property and the people who called the bridge home. The tour runs about 30 minutes, space is limited, and reservations are required, with tour registration covering the park entry fee. The park is open 9:00 AM to 5:00 PM, last entry 4:00 PM; entry is $10 for ages 14 and over, $5 for ages 7 to 13, and free for younger children. Call (928) 476-4202 to book.",
+    "<a href=\"https://rimcountryinsider.com/winter-break-with-kids-payson/\">Ukulele Recital at the Payson Public Library</a> — the library’s Christmas concert series turns from last night’s handbells to ukuleles today at 11:00 AM at the Payson Public Library, 328 North McLane Road, Payson. It is a warm room, bright little strings, and carols played by neighbors — an easy late-morning outing for guests of every age. Come a little early for a good seat. The series closes Monday, December 21, at 5:00 PM with the Christmas Star Carolers.",
+    "<a href=\"https://www.facebook.com/events/1472438804446703/\">Faith &amp; Frosting</a> — the WELL Women gather tonight at 6:00 PM at Restoration Church, 1100 West Lake Drive, Payson, for worship, testimonies, fellowship, and cookie decorating. Come as you are, with a friend or on your own; there is a place at the table for every woman who walks in. It is a sweet, warm night in a cold week, and the frosting is not the only thing shared."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://sedonafilmfestival.com/event/andre-rieus-2026-christmas-concert-let-it-snow/\">André Rieu’s 2026 Christmas Concert: Let It Snow, on the big screen</a> — the Mary D. Fisher Theatre, 2030 West State Route 89A, Sedona, shows the beloved violinist’s Christmas concert tonight at 7:00 PM, the last of its three Sedona showings. Tickets are $15, or $13 for Film Festival members; call 928-282-1177. Expect waltzes, beloved Christmas classics, and a hall full of neighbors glad to be out of the cold. This is the final showing, so tonight is the night."
+   ]
+  },
+  {
+   "town": "Show Low",
+   "items": [
+    "<b>Line Dancing in Show Low</b> — dancers gather today from 10:00 AM to 12:00 PM at the Art Alliance of the White Mountains, 251 Penrod Road, Show Low, for the regular Tuesday line dancing session. It is a friendly, move-at-your-own-pace morning — good music, good company, and steps a beginner can pick up by watching the row. Wear shoes that slide a little, and bring water for the breaks.",
+    "<a href=\"https://itsshowlow.com/\">What the Elf? Hunt</a> — Show Low City Park walking trail, 751 South Clark Road, Show Low, today 8:00 AM–5:00 PM, free; the hunt runs through Sunday, December 20, so families who miss today still have days left to find the elf."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Wed, Dec. 16",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Chamber Lunch &amp; Learn in Payson</a> — the Rim Country Regional Chamber gathers Wednesday at 11:30 AM at 902 West Main Street, Payson, for its Lunch &amp; Learn. It is the Hold’s merchants and neighbors at one table over the midday meal — a good hour for anyone who does business in Rim Country, or wants to meet the folks who do. Check with the chamber for the day’s speaker and meal details before you go."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 17",
+   "items": [
+    "<a href=\"https://sedonaoakcreekrealty.com/blog/most-of-west-sedonas-holiday-shows-let-out-before-sunset\">The Bergamot: A South Shore Christmas</a> — a live holiday concert Thursday from 7:00 to 8:30 PM at the Mary D. Fisher Theatre, 2030 West State Route 89A, Sedona. Tickets are $25 in advance or $30 at the door. It is an intimate evening of Christmas songs in a small warm theatre — the kind of night that sends you home humming. Book ahead; a small room and a named act fill fast."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 18",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\">Kids’ Christmas Party in Pine</a> — the Isabelle Hunt Memorial Library, 6124 Randall Place, Pine, holds its kids’ Christmas party Friday at 10:30 AM. Expect stories, crafts, and holiday cheer sized for young travelers, in the twin villages’ own cozy library under the Rim. It is a sweet morning out for families staying in Pine-Strawberry. Arrive a little early — small rooms and big cheer fill fast."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 19",
+   "items": [
+    "<a href=\"https://azstateparks.com/fort-verde/events\">A Victorian Christmas at Fort Verde</a> — Fort Verde State Historic Park, 125 East Hollamon Street, Camp Verde, celebrates Saturday from 10:00 AM to 8:00 PM with living-history volunteers, old-time ornament and craft making, carolers, and a tree lighting at dusk, with luminaries lighting the buildings into the evening. A visitor from the North Pole is expected. There is no extra fee beyond regular park admission — $10 for adults and $5 for ages 7 to 13.",
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\">Frost Fest in Prescott</a> — the City of Prescott’s new free winter festival runs Saturday from 3:00 to 9:00 PM at Ken Lindley Field, 702 East Gurley Street, Prescott, with free ice skating, photos with Santa, carnival rides, games and crafts, food trucks, vendors, and live music. Free parking and a shuttle stand at Yavapai College. Nights are cold at that height, so bring a warm coat, gloves, and a hat.",
+    "<a href=\"https://www.facebook.com/events/28861290966884149/\">Christmas Parade in Strawberry</a> — a holiday parade rolls out Saturday at 11:00 AM from 5079 Highway 87, Strawberry, with Santa for the kids, cookies to decorate, and hot chocolate. All vehicles are welcome in the line. It is the twin villages’ own parade morning — small, bright, and neighborly — and a fine reason for Hearth guests to drive up the highway. Dress warm and come early for a place along the road."
+   ]
+  },
+  {
+   "dat": "Sun, Dec. 20",
+   "items": [
+    "<a href=\"https://gatewaycottagewellness.com/sedona-in-december\">The Longest Night: Music at the Turning Year</a> — a winter solstice concert Sunday from 4:00 to 6:00 PM at the Mary D. Fisher Theatre, 2030 West State Route 89A, Sedona. Tickets are $20 in advance or $25 at the door. On the year’s longest night, music in a warm theatre is a fine way to mark the turning — and you are still home at a decent hour."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 21",
+   "items": [
+    "<a href=\"https://rimcountryinsider.com/winter-break-with-kids-payson/\">Christmas Star Carolers at the Payson Public Library, and School Winter Break Begins</a> — the carolers close the library’s Christmas concert series Monday at 5:00 PM at the Payson Public Library, 328 North McLane Road, Payson, on the same day Payson schools begin winter break, which runs through Monday, January 4, with classes back Tuesday, January 5. It is a gentle first night of the break — carols at the library, then home to a warm supper. Families in town for the break will find the ice rink open all week."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Big 5 Sporting Goods",
+  "town": "Payson",
+  "blurb": "A sporting goods store on Highway 260 in Payson with camping and hiking gear, boots and shoes, clothing, lanterns, and gear for just about every game a family can play outdoors. If a zipper broke, a boot sole gave out, or the cold caught a guest without gloves, this is the Hold’s quick fix — big brands at low prices, as the store itself puts it, with a little scrying-mirror magic in the lantern aisle that lets a small lamp throw light like a torch.",
+  "review": "Shoppers rate this Payson store highly and praise it for getting them ready to play, with the gear they need at low prices.",
+  "review_src": "Big 5 Sporting Goods store page, summing up shoppers’ ratings",
+  "review_url": "https://www.big5sportinggoods.com/locations/az/payson/220-highway-260-457.html",
+  "website": "https://www.big5sportinggoods.com/locations/az/payson/220-highway-260-457.html",
+  "visit": "220 East State Highway 260, Payson. Open Tuesday 10:00 AM–7:30 PM; Monday, Wednesday and Thursday 10:00 AM–7:30 PM, Friday 10:00 AM–8:30 PM, Saturday 9:00 AM–7:00 PM, Sunday 9:30 AM–7:00 PM. Phone (928) 474-2092. Moderate prices. Good to know: it stands right on Highway 260, so a gear run pairs easily with errands across town.",
+  "why": "Broken boot, missing gloves, dead lantern the night before a Rim hike — the Hearth sends guests here because the fix is ten minutes away and the shelves hold it.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-15/merchant-big-5-sporting-goods.jpg",
+  "image_alt": "Engraving of a medieval sporting goods shop with boots, lanterns, and camping gear",
+  "image_cap": "Boots, lanterns, and warm gloves in Payson — the gear fix stands on Highway 260."
+ },
+ "tale": {
+  "title": "The Skating Lesson Henny Never Signed Up to Teach",
+  "text": "That dang ol’ Henny (the Hearth’s plump chicken) has a new job, and nobody asked her. On this bright cold Tirdas, Flurry (a young ice-breathing dragon) breathed a smooth sheet of ice across the wide birdbath on the Hearth deck, purely to see if he could, and Henny stepped onto it to reach the far rim — and slid, grand as a queen, clean across.\n\nJethro (the Mogollon Monster) took one look and declared a skating school. He tied on two pie tins, stepped out bravely, and went over backwards into a soft bank of pine needles, laughing the whole way down. Mabel (a wood elf) held up a pinecone score card — a nine for Henny, a two for Jethro, and the two was for courage.\n\nBy supper Henny had crossed the birdbath eleven times without once looking impressed, which the whole Hold agrees is the finest skating form ever seen on a deck. Flurry keeps the ice smooth now, on request, and charges one bottle cap a lesson. Henny, unbothered as ever, collects the caps for him — a professional’s professional, even on skates she never asked for.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-15/tale.jpg",
+  "image_alt": "Engraving of a chicken skating across a frozen birdbath while a monster slides beside her",
+  "image_cap": "Henny crosses the birdbath like a queen while Jethro takes the pine needles for a nine-point landing in reverse."
+ }
+}
