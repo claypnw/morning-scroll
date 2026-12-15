@@ -845,8 +845,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="79" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-14" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="79" step="1" value="79" data-min-date="2026-09-24" data-max-date="2026-12-14" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="80" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-15" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="80" step="1" value="80" data-min-date="2026-09-24" data-max-date="2026-12-15" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -872,11 +872,38 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-15" hidden aria-labelledby="edition-title-2026-12-15">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 15</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Tuesday, December 15, 2026</p>
+              <h1 id="edition-title-2026-12-15">Sun, Ice, and Bells Over the Holds</h1>
+              <p class="edition-greeting">“Hail, traveler, and good Tirdas morning to you — bright sun stands over the Rim, the air is cold and clear, and no rain rides in, with a high of 53. Today a ranger opens the doors of Goodfellow Lodge at Tonto Natural Bridge at 11:45 AM, ukuleles sing at the Payson Public Library at 11:00 AM, and André Rieu’s Christmas concert lights the big screen in Sedona at 7:00 PM. The Payson Ice Rink is open for its season, the handbells rang at the library last night to close the festival days, and word from the wider Hold runs from a giant battery planned on the Salt River to $1,000 awards for more than a dozen Payson teachers — all of it stands inside, friend of the Hearth.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-15-page-1-r1-b522e1c9.png" alt="Page 1 of the Tuesday, December 15, 2026 edition">
+          <img src="scroll-2026-12-15-page-2-r1-2f347c1a.png" alt="Page 2 of the Tuesday, December 15, 2026 edition">
+          <img src="scroll-2026-12-15-page-3-r1-ec6b06a0.png" alt="Page 3 of the Tuesday, December 15, 2026 edition">
+          <img src="scroll-2026-12-15-page-4-r1-b5b954d0.png" alt="Page 4 of the Tuesday, December 15, 2026 edition">
+          <img src="scroll-2026-12-15-page-5-r1-cbfd65b0.png" alt="Page 5 of the Tuesday, December 15, 2026 edition">
+          <img src="scroll-2026-12-15-page-6-r1-d5b74905.png" alt="Page 6 of the Tuesday, December 15, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-14" hidden aria-labelledby="edition-title-2026-12-14">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 14</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3593,6 +3620,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-15': {
+            element: document.getElementById('edition-2026-12-15'),
+            title: 'December 15, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-14': {
             element: document.getElementById('edition-2026-12-14'),
             title: 'December 14, 2026 — The Payson Morning Scroll'

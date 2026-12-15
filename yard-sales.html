@@ -71,8 +71,42 @@
   .ledger-line { color: var(--paper); font-size: 1rem; text-align: center; margin: 24px 0; }
   footer { margin-top: 20px; color: #8a7c68; font-size: .78rem; text-align: center; }
 </style>
+<style>
+  /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
+     help — tan plaster, brown edge, dotted, turned -20 degrees,
+     pale pad, over the words in the dark chip. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
 </head>
 <body>
+  <a class="mh-help-tab" href="help-yardsales.html" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
+
   <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">← Back</a>
   <div class="wrap">
     <h1>Yard &amp; Estate Sales</h1>
@@ -272,5 +306,6 @@ fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/yard-sales-
   }
 })();
 </script>
+  <a class="mh-help-footlink" href="help-yardsales.html">Help — stuck? Need a hand?</a>
 </body>
 </html>

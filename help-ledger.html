@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — The Steward's Ledger</title>
+<style>
+  /* The Journal help's dress, carried whole (the model, 2026-12-13):
+     dark ground, gold headings, Georgia serif — internal fonts only,
+     no outside font is called by any draft in this run. */
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background-color:#1d130a;background-image:radial-gradient(ellipse 65% 42% at 12% 6%,rgba(232,179,75,.07),rgba(0,0,0,0) 70%),radial-gradient(ellipse 55% 38% at 88% 20%,rgba(143,128,104,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse 75% 52% at 50% 98%,rgba(84,45,27,.10),rgba(0,0,0,0) 70%);color:#f3e5c3;font-family:Georgia,'Times New Roman',serif;
+    max-width:720px;margin:0 auto;padding:64px 12px 12px;
+    min-height:100vh;min-height:100dvh;
+  }
+  body>*{margin:0 0 12px}
+  body>*:last-child{margin-bottom:0}
+  h1{margin:0;text-align:center;font-size:32px;color:#e8b34b;letter-spacing:2px;font-variant:small-caps;border-bottom:3px double #6b5320;padding-bottom:8px}
+  .sub{margin:0;text-align:center;font-size:16px;color:#c9b18a;font-style:italic}
+  h2{
+    margin:22px 0 10px;font-size:23px;color:#e8b34b;font-weight:normal;
+    border-bottom:3px double #6b5320;padding-bottom:4px;
+    font-variant:small-caps;letter-spacing:1px;
+  }
+  h3{margin:16px 0 6px;font-size:19px;color:#ffe9b0;font-weight:normal;font-variant:small-caps;letter-spacing:.5px}
+  p,li{font-size:17px;line-height:1.5}
+  p{margin:0 0 10px}
+  ul,ol{margin:0 0 10px;padding-left:24px}
+  li{margin:0 0 6px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:#2e2013;color:#f3e5c3;text-decoration:none;
+    border:2px solid #6b5320;border-radius:10px;
+    padding:12px;font-size:18px;line-height:1.2;min-height:50px;width:100%;
+    font-family:inherit;cursor:pointer;
+    box-shadow:inset 0 1px 0 rgba(255,233,176,.16),2px 3px 0 rgba(0,0,0,.35);
+  }
+  .menu-back{position:fixed;top:10px;left:10px;z-index:60;
+    display:inline-block;padding:8px 14px;color:#e8b64c;
+    background:rgba(24,15,9,.88);border:2px solid #8f8068;
+    border-radius:10px;font-family:Georgia,'Times New Roman',serif;
+    font-weight:700;font-size:11pt;text-decoration:none}
+  @media print{.menu-back{display:none}}
+  .note{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;font-size:16px;line-height:1.45;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .note>*{margin:0 0 10px}
+  .note>*:last-child{margin-bottom:0}
+  .note p,.note li{font-size:16px}
+  .stuck{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;margin:14px 0;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .stuck h3{margin:0 0 8px;color:#e8b34b}
+  .stuck p{font-size:16px}
+  .stuck p:last-child{margin-bottom:0}
+  .flowbox{
+    border:2px solid #6b5320;border-radius:10px;background:#2e2013;
+    padding:12px 14px;text-align:center;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .flowbox .fname{font-size:20px;color:#ffe9b0}
+  .flowbox .fwhat{font-size:15px;color:#c9b18a;margin-top:2px}
+  .flowarrow{text-align:center;font-size:20px;color:#e8b34b;line-height:1.1;margin:2px 0}
+  .flowback{text-align:center;font-size:14px;color:#c9b18a;margin:2px 0 6px}
+  .indexbox{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;padding:12px 14px;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .indexbox p{margin:0 0 6px}
+  .indexbox p:last-child{margin-bottom:0}
+  .indexbox a{color:#ffe9b0}
+  .foot{margin:0;text-align:center;font-size:14px;color:#8a744e;font-style:italic}
+  /* THE HELP TAB (the standing drawing, carried whole): the one
+     Band-Aid mark of help. On a draft it marks the page as help and
+     leads back to the draft's own parts list. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
+</head>
+<body>
+  <a class="menu-back" href="https://morning-scroll-53x.pages.dev/stewards-ledger.html">&larr; Back</a>
+  <a class="mh-help-tab" href="#parts" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
+
+  <h1>Help</h1>
+  <p class="sub">Stuck, or need a hand? The answers stand here.</p>
+
+  <div class="indexbox" id="parts">
+    <p><b>The parts of this help:</b></p>
+    <p><a href="#road">The Ledger at a glance</a></p>
+    <p><a href="#reading">Reading a day</a></p>
+    <p><a href="#finding">Finding an older day</a></p>
+    <p><a href="#words">Words we use</a></p>
+    <p><a href="#host">Still stuck?</a></p>
+    <p><b>Find your trouble.</b> Tap a line, and you land on its answer.</p>
+    <p><a href="#q-road-today">Today's Ledger is not here yet.</a></p>
+    <p><a href="#q-reading-missing">A meeting I follow is not in today's Ledger.</a></p>
+    <p><a href="#q-reading-film">The film will not start where the guide says.</a></p>
+  </div>
+
+  <h2 id="road">The Ledger at a Glance</h2>
+  <p>The Steward's Ledger documents the public meetings of the Payson Hold for its citizens. One new edition stands here each day. The page opens on the current day.</p>
+  <div class="flowbox"><div class="fname">Today in the Ledger</div><div class="fwhat">The day in short: what met, what is new, and what carries forward.</div></div>
+  <div class="flowarrow">&#8595;</div>
+  <div class="flowbox"><div class="fname">The Sections</div><div class="fwhat">One section for each meeting body, each with its own last-update date.</div></div>
+  <div class="flowarrow">&#8595;</div>
+  <div class="flowbox"><div class="fname">Agenda, Minutes, and the Film Guide</div><div class="fwhat">What will be taken up, what was decided, and where each item stands in the film.</div></div>
+  <p class="flowback">&#8617; The Back button leads back to the Ledger itself.</p>
+  <p>The body of the Ledger is straight and factual. Only its titles wear the house's dress. What it tells can be checked against each body's own posted pages.</p>
+  <div class="stuck">
+    <h3>If you are stuck — The Ledger at a Glance</h3>
+    <p id="q-road-today"><b>Today's Ledger is not here yet.</b> A new edition stands each day, and gathering it takes time. If the page opens on yesterday, today's is still being made. Look again later.</p>
+  </div>
+
+  <h2 id="reading">Reading a Day</h2>
+  <p>At the top stands a <b>Day</b> picker. The page opens on the current day. Pick another day there, and that day's edition stands in its place.</p>
+  <p>Each edition opens with <b>Today in the Ledger</b>: the day in short, in plain words. It tells what meets today, what is new in this check, and what carries forward unchanged.</p>
+  <p>Under it stand the <b>sections</b>, one for each meeting body — the Town Council, the fire district board, and the rest. Each section carries:</p>
+  <ul>
+    <li>The body's name, and when and where it meets.</li>
+    <li>Its own <b>Last update</b> date — the day this section last changed. The edition's <b>Published</b> date stands at the head, and it never moves.</li>
+    <li>The <b>agenda</b>, in brief: what will be taken up, item by item.</li>
+    <li>The <b>minutes</b>, when they stand published: what was decided, and what was said.</li>
+    <li>A <b>guide to the meeting's film</b>. Each item stands with the time it stands at in the film. You can go straight to the part you want.</li>
+  </ul>
+  <p>A long day's telling is laid down in parts. If a day seems to end early, look for the road to lay down more of it — the rest stands ready below.</p>
+  <div class="stuck">
+    <h3>If you are stuck — Reading a Day</h3>
+    <p id="q-reading-missing"><b>A meeting I follow is not in today's Ledger.</b> A body with nothing new keeps its section from the day it last changed. Its telling stands in that day's edition, with its own last-update date. Pick that day at the top, or read the section's date here and look there.</p>
+    <p id="q-reading-film"><b>The film will not start where the guide says.</b> The guide's time is the place the item stands in the film. If the film does not jump there on its own, set the film to that time by hand, and play from there.</p>
+  </div>
+
+  <h2 id="finding">Finding an Older Day</h2>
+  <p>The Day picker at the top holds every day the Ledger has covered, newest first. Pick a day, and its whole edition stands: its own summary, its sections as they stood then, and their dates.</p>
+  <p>Nothing in an old edition changes. A section's last-update date tells you the day its telling was last made new, whichever edition you read it in.</p>
+
+  <h2 id="words">Words We Use</h2>
+  <ul>
+    <li><b>Agenda</b> — what a meeting will take up, item by item, told before the meeting.</li>
+    <li><b>Minutes</b> — the meeting's own record after it: what was decided, and what was said.</li>
+    <li><b>Published</b> — the date at an edition's head. It is the day that edition stands for, and it never moves.</li>
+    <li><b>Last update</b> — the date on a section. It is the day that section's telling last changed.</li>
+    <li><b>Steward</b> — in the house's dress, the keeper of the record: the one who gathers the meetings' tellings into this one page.</li>
+  </ul>
+
+  <h2 id="host">Still Stuck? Ask Thy Host</h2>
+  <p>If this help does not hold your answer, ask your host at the Hearth, face to face. He keeps the Ledger, and he can put any day, and any meeting, on the screen for you.</p>
+
+  <a class="mh-help-footlink" href="#parts">Help — stuck? Need a hand?</a>
+  <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
+</body>
+</html>

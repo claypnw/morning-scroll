@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — The Morning Scroll</title>
+<style>
+  /* The Journal help's dress, carried whole (the model, 2026-12-13):
+     dark ground, gold headings, Georgia serif — internal fonts only,
+     no outside font is called by any draft in this run. */
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background-color:#1d130a;background-image:radial-gradient(ellipse 65% 42% at 12% 6%,rgba(232,179,75,.07),rgba(0,0,0,0) 70%),radial-gradient(ellipse 55% 38% at 88% 20%,rgba(143,128,104,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse 75% 52% at 50% 98%,rgba(84,45,27,.10),rgba(0,0,0,0) 70%);color:#f3e5c3;font-family:Georgia,'Times New Roman',serif;
+    max-width:720px;margin:0 auto;padding:64px 12px 12px;
+    min-height:100vh;min-height:100dvh;
+  }
+  body>*{margin:0 0 12px}
+  body>*:last-child{margin-bottom:0}
+  h1{margin:0;text-align:center;font-size:32px;color:#e8b34b;letter-spacing:2px;font-variant:small-caps;border-bottom:3px double #6b5320;padding-bottom:8px}
+  .sub{margin:0;text-align:center;font-size:16px;color:#c9b18a;font-style:italic}
+  h2{
+    margin:22px 0 10px;font-size:23px;color:#e8b34b;font-weight:normal;
+    border-bottom:3px double #6b5320;padding-bottom:4px;
+    font-variant:small-caps;letter-spacing:1px;
+  }
+  h3{margin:16px 0 6px;font-size:19px;color:#ffe9b0;font-weight:normal;font-variant:small-caps;letter-spacing:.5px}
+  p,li{font-size:17px;line-height:1.5}
+  p{margin:0 0 10px}
+  ul,ol{margin:0 0 10px;padding-left:24px}
+  li{margin:0 0 6px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:#2e2013;color:#f3e5c3;text-decoration:none;
+    border:2px solid #6b5320;border-radius:10px;
+    padding:12px;font-size:18px;line-height:1.2;min-height:50px;width:100%;
+    font-family:inherit;cursor:pointer;
+    box-shadow:inset 0 1px 0 rgba(255,233,176,.16),2px 3px 0 rgba(0,0,0,.35);
+  }
+  .menu-back{position:fixed;top:10px;left:10px;z-index:60;
+    display:inline-block;padding:8px 14px;color:#e8b64c;
+    background:rgba(24,15,9,.88);border:2px solid #8f8068;
+    border-radius:10px;font-family:Georgia,'Times New Roman',serif;
+    font-weight:700;font-size:11pt;text-decoration:none}
+  @media print{.menu-back{display:none}}
+  .note{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;font-size:16px;line-height:1.45;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .note>*{margin:0 0 10px}
+  .note>*:last-child{margin-bottom:0}
+  .note p,.note li{font-size:16px}
+  .stuck{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;margin:14px 0;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .stuck h3{margin:0 0 8px;color:#e8b34b}
+  .stuck p{font-size:16px}
+  .stuck p:last-child{margin-bottom:0}
+  .flowbox{
+    border:2px solid #6b5320;border-radius:10px;background:#2e2013;
+    padding:12px 14px;text-align:center;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .flowbox .fname{font-size:20px;color:#ffe9b0}
+  .flowbox .fwhat{font-size:15px;color:#c9b18a;margin-top:2px}
+  .flowarrow{text-align:center;font-size:20px;color:#e8b34b;line-height:1.1;margin:2px 0}
+  .flowback{text-align:center;font-size:14px;color:#c9b18a;margin:2px 0 6px}
+  .indexbox{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;padding:12px 14px;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .indexbox p{margin:0 0 6px}
+  .indexbox p:last-child{margin-bottom:0}
+  .indexbox a{color:#ffe9b0}
+  .foot{margin:0;text-align:center;font-size:14px;color:#8a744e;font-style:italic}
+  /* THE HELP TAB (the standing drawing, carried whole): the one
+     Band-Aid mark of help. On a draft it marks the page as help and
+     leads back to the draft's own parts list. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
+</head>
+<body>
+  <a class="menu-back" href="https://morning-scroll-53x.pages.dev/">&larr; Back</a>
+  <a class="mh-help-tab" href="#parts" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
+
+  <h1>Help</h1>
+  <p class="sub">Stuck, or need a hand? The answers stand here.</p>
+
+  <div class="indexbox" id="parts">
+    <p><b>The parts of this help:</b></p>
+    <p><a href="#road">The paper, day by day</a></p>
+    <p><a href="#reading">Reading the paper</a></p>
+    <p><a href="#listening">Listening to the paper</a></p>
+    <p><a href="#finding">Finding an older paper</a></p>
+    <p><a href="#words">Words we use</a></p>
+    <p><a href="#host">Still stuck?</a></p>
+    <p><b>Find your trouble.</b> Tap a line, and you land on its answer.</p>
+    <p><a href="#q-road-today">Today's paper is not here yet.</a></p>
+    <p><a href="#q-reading-small">The words are too small to read.</a></p>
+    <p><a href="#q-reading-picture">A picture is too small to see well.</a></p>
+    <p><a href="#q-listening-sound">I tapped Listen and hear nothing.</a></p>
+    <p><a href="#q-listening-panel">The listening panel has closed.</a></p>
+    <p><a href="#q-finding-none">The search found nothing.</a></p>
+    <p><a href="#q-finding-loading">The list of papers will not stand.</a></p>
+  </div>
+
+  <h2 id="road">The Paper, Day by Day</h2>
+  <p>One new paper stands here each morning. The first page you meet is the list of all the papers, newest first. Today's paper stands at the head of the list. Tap it, and the paper opens.</p>
+  <div class="flowbox"><div class="fname">The List of Papers</div><div class="fwhat">Every paper stands here, newest first, each with its date.</div></div>
+  <div class="flowarrow">&#8595;</div>
+  <div class="flowbox"><div class="fname">Today's Paper</div><div class="fwhat">Tap the first paper in the list, and it opens.</div></div>
+  <div class="flowarrow">&#8595;</div>
+  <div class="flowbox"><div class="fname">The Paper's Parts</div><div class="fwhat">The weather, the day's big story, what is on, one shop, and a tale.</div></div>
+  <p class="flowback">&#8617; The foot of the paper leads back to the list, and to the Hearth's menu.</p>
+  <p>Each paper keeps its own date. A paper from last week reads just as it stood that morning. Nothing in an old paper changes.</p>
+  <div class="stuck">
+    <h3>If you are stuck — The Paper, Day by Day</h3>
+    <p id="q-road-today"><b>Today's paper is not here yet.</b> A new paper stands each morning, and making it takes time. If the head of the list is yesterday's paper, today's is still being made. Look again later in the morning.</p>
+  </div>
+
+  <h2 id="reading">Reading the Paper</h2>
+  <p>At the top stands the paper's name and its date, told two ways. The dressed way names the day and the month in the old style. The plain date stands beside it, so you never have to work the dressed one out.</p>
+  <p>Under the date stands the <b>weather box</b>, for Payson. It tells the day's high and low, the sun's rising and setting, and the day in four parts. A picture stands in the box: the house cats, Gandy and Maevy. The words under the picture tell what the cats are doing in it.</p>
+  <p>Then the paper's parts stand in this order:</p>
+  <ul>
+    <li><b>The greeting</b> — a short word of welcome to the day.</li>
+    <li><b>Word from the Hold</b> — the day's big story. Under it stands a block of plain facts, and a line that starts <i>Why go</i>, telling why the story matters here.</li>
+    <li><b>Happening in the Holds Today</b> — what is on today, town by town. Each item can be tapped, and it leads to that event's own page.</li>
+    <li><b>The Days Ahead</b> — what is on in the days to come, day by day.</li>
+    <li><b>Merchant of the Hold</b> — one shop or eating place, told in full: what it is, where it stands, and when it is open. A guest's own words about it stand quoted there.</li>
+    <li><b>Tales from the Treeline</b> — a short tale to end the paper, with its picture.</li>
+  </ul>
+  <p>A bar stands at the top of the screen while you read. Its controls make the paper's words bigger or smaller.</p>
+  <p>Tap any <b>picture</b> in the paper, and it opens big, with its words under it. Tap anywhere, and you are back on the paper.</p>
+  <p>Some words in the paper can be tapped, and they lead off the paper. They lead to an event's page, or to a shop's own site. The foot of the paper carries the roads back: to the list of papers, and to the Hearth's menu.</p>
+  <div class="stuck">
+    <h3>If you are stuck — Reading the Paper</h3>
+    <p id="q-reading-small"><b>The words are too small to read.</b> Use the bar at the top of the screen. Its controls make the words bigger. Tap the bigger size until the words read well, and read on.</p>
+    <p id="q-reading-picture"><b>A picture is too small to see well.</b> Tap the picture. It opens big, with its words under it. Tap anywhere on the screen, and you are back on the paper, where you were.</p>
+  </div>
+
+  <h2 id="listening">Listening to the Paper</h2>
+  <p>You do not have to read the paper. You can hear it.</p>
+  <ul>
+    <li>Each part of the paper carries its own <b>Listen</b> link, at its head. Tap it, and that part is read aloud.</li>
+    <li>When the reading starts, a <b>panel</b> opens at the top right of the screen. The panel names the part you are hearing.</li>
+    <li>The panel's buttons pause the reading, start it again, and stop it. One button goes back to the part before. One goes on to the part after.</li>
+    <li>Left alone, the reading goes on by itself, part by part, in the paper's order. At the last part's end, the panel closes.</li>
+    <li>The <b>Stop</b> button ends the reading and closes the panel at once.</li>
+  </ul>
+  <div class="stuck">
+    <h3>If you are stuck — Listening to the Paper</h3>
+    <p id="q-listening-sound"><b>I tapped Listen and hear nothing.</b> First check the tablet's own sound: it must be on, and turned up. Then tap Listen once more. If the room is loud, hold the tablet closer.</p>
+    <p id="q-listening-panel"><b>The listening panel has closed.</b> The panel closes when the reading ends, or when Stop is tapped. Nothing is lost. Tap any part's Listen link, and the reading starts again from that part.</p>
+  </div>
+
+  <h2 id="finding">Finding an Older Paper</h2>
+  <p>The Scroll's first page is the list of all the papers. They stand newest first, each with its date. Scroll down the list to the day you want, and tap that paper.</p>
+  <p>At the top of the list stands a <b>search box</b>. Type one word, or a few words, and the list shows the papers that hold those words. A place name works well. So does a shop's name, or a word from a tale.</p>
+  <p>Clear the box, and the whole list stands again.</p>
+  <div class="stuck">
+    <h3>If you are stuck — Finding an Older Paper</h3>
+    <p id="q-finding-none"><b>The search found nothing.</b> Try one word instead of a few. The search looks for papers holding all your words at once, so fewer words find more papers. A place name or a shop's name is the best word to try.</p>
+    <p id="q-finding-loading"><b>The list of papers will not stand.</b> The list is a long one, and it takes a moment to be brought in. Wait a little. If it still does not stand, the tablet may have lost the internet — tell your host.</p>
+  </div>
+
+  <h2 id="words">Words We Use</h2>
+  <ul>
+    <li><b>The dressed date</b> — the paper names its days and months in the old style. Sundas is Sunday, and Evening Star is December. The plain date always stands beside it. You never have to work the dressed one out.</li>
+    <li><b>Hold</b> — in the paper's voice, a town and the country round it. Payson is a hold. So is Tonto Basin. The first line of a story names the hold it comes from.</li>
+    <li><b>Scroll</b> — the paper itself. One scroll is one day's paper.</li>
+    <li><b>The Greybeards</b> — the line at the paper's foot names its makers in the house's dressed style. It reads: <i>The Greybeards of High Hrothgar — Publisher &amp; Proprietor</i>. It is the paper's own credit line.</li>
+  </ul>
+
+  <h2 id="host">Still Stuck? Ask Thy Host</h2>
+  <p>If this help does not hold your answer, ask your host at the Hearth, face to face. He can put any paper on the screen for you.</p>
+  <p>The foot of each paper also carries a letter road: a link that writes to the Hearth by email. A note about the paper is welcome there.</p>
+
+  <a class="mh-help-footlink" href="#parts">Help — stuck? Need a hand?</a>
+  <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
+</body>
+</html>
