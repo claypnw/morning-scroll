@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-16",
+ "dateline": "Wednesday, December 16, 2026",
+ "weather": {
+  "high": 57,
+  "low": 34,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:24 AM",
+  "sunset": "5:17 PM",
+  "tomorrow": "Sunny, 56/36",
+  "wind": "6 mph",
+  "feels": 50,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, light winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 39,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 229,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 52,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 81,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 48,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 9,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 39,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 351,
+   "sock": "limp"
+  }
+ ],
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-16/weather.jpg",
+ "weather_caption": "Gandy basks half-asleep in the bright sun while Maevy chases one brave December butterfly across the deck.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-16/hero.jpg",
+ "hero_caption": "School satchels head for the bus in Payson while riders roll toward the new five-mile loop below the Highline.",
+ "headline": "Sun, School Buses, and a New Trail Loop",
+ "lead": "Hail, wayfarer, and good Middas morning to you — bright sun stands over the Rim, the air is cold and clear, and no rain rides in, with a high of 57. Payson schools will spend $80,000 on a system to track students on the buses, trail builders have finished a five-mile mountain bike loop below the Highline a month early, the Chamber’s Lunch & Learn meets in Payson at 11:30 AM, and a free film of A Christmas Carol lights the Elks Theatre in Prescott at 7:00 PM — all of it stands inside, friend of the Hearth.",
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Payson Schools Will Spend $80,000 on a System to Track Students on Buses",
+  "author": "muggy",
+  "text": "PAYSON HOLD — The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.\n\nThe Payson Roundup report that carries the story says the system provides an additional layer of security while helping administrators better manage bus routes.\n\nThat is the whole of what the checked page gives: no start date, no vendor name, and no route-by-route detail stand on the page read for this edition, so none are named here.",
+  "details": "Payson Roundup report, Payson schools will launch system to track students on buses, published December 12, 2026. The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses, providing an additional layer of security while helping administrators better manage bus routes.",
+  "why": "A Payson family with a child on a school bus can use this word now: the district is spending $80,000 so it knows when a student gets on and off a bus, and so it can manage its routes better."
+ },
+ "council": "<p><b>Five-Mile Mountain Bike Loop Below the Highline Is Done a Month Early.</b> Rim Country trail builders are taking a victory lap after completing a five-mile loop connecting the Pine Trailhead to the Highline Trail, in Pine. The Payson Roundup report that carries the story says the loop was completed a month early, and mountain bikers of all experience levels are invited to join a group ride this weekend to preview the new route. No ride time or meeting place stands on the checked page, so none are named here — a rider checks with the trail builders before he goes. Payson Roundup report published December 8, 2026.</p>",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Chamber Lunch &amp; Learn: Business Emergency &amp; Disaster Planning</b></a> — Wednesday, Dec. 16, 11:30 AM to 1:00 PM, at 902 W. Main St., Payson. The Rim Country Regional Chamber hosts a plain, useful session for local business owners and property managers on planning for a fire or other shutdown. Come with your questions and leave with a plan for keeping your doors open when trouble comes. The town calendar carries the listing and RSVP details, so check there before you go.",
+    "<b>Payson Ice Rink, open for the season</b> — the Town’s outdoor rink stands open today near Julia Randall Elementary on West Main Street, Payson, in its season running to January 10. Fifty-minute sessions are $10 and season passes $100, booked at paysonparks.com. It is a fine bright-day outing for guests and grandkids alike while the sun is up and the ice is fresh. Check the session schedule on Payson Parks and Rec’s page before you head over."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://casadelsedona.com/sedona-events-calendar/\"><b>Sound Healing</b></a> — Wednesday, Dec. 16, 4:00 PM, in Sedona. An afternoon hour of quiet tones and rest in the red-rock town, listed on the Sedona events calendar for today. It suits a traveler who wants a calm pause between trails and shops. The calendar listing gives the town and hour but no street address, so check the calendar page before you go and confirm where to meet."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-in-december/\"><b>A Christmas Carol (Film)</b></a> — Wednesday, Dec. 16, 7:00 PM, at the Elks Theatre, 117 E. Gurley St., Prescott. Dickens’ ghosts ride onto the big screen in Arizona’s Christmas City, and the showing is free, with donations appreciated. Arrive a little early for a good seat in the old theatre. It is a warm, easy evening out for anyone who loves the tale told by lamplight."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Thu, Dec. 17",
+   "items": [
+    "<a href=\"https://pusd10.org/calendar/vibe-holiday-show-starts-at-6pm/\"><b>Vibe Holiday Show</b></a> — Thursday, Dec. 17, 6:00 PM, at Payson High School, 301 S. McLane Rd., Payson. The school’s holiday show fills the auditorium with student music and seasonal cheer. Families and neighbors are the heart of this one — come cheer the young bards of the Hold. The school calendar carries the listing, so check it for any late change of hour.",
+    "<a href=\"https://gatewaycottagewellness.com/blog/christmas-in-sedona\"><b>The Bergamot: A South Shore Christmas</b></a> — Thursday, Dec. 17, 7:00 PM, at the Mary D. Fisher Theatre in Sedona. A Christmas concert on the theatre stage, with tickets $25 in advance and $30 at the door. It is a fine excuse for an evening drive to the red rocks and a hall full of song. Buy ahead if you can — holiday shows in Sedona fill fast.",
+    "<b>Free Karaoke Party at Midtown Yard</b> — Thursday, Dec. 17, 7:00 to 10:00 PM, at 3870 E. AZ Hwy 260, Star Valley. B&amp;B Music hosts a free, low-pressure karaoke night at the bar and grill on the Payson and Star Valley line. Sing one song or sing all night; the wings and smash burgers will keep your strength up. Today’s Merchant of the Hold, below, is this very house — so the Scroll’s word and the week’s doings meet at one table."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 18",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Kids’ Christmas Party</b></a> — Friday, Dec. 18, 10:30 AM, at the Isabelle Hunt Memorial Library, 6124 Randall Pl., Pine. A morning Christmas party for kids at the little library in Pine, with holiday fun sized for young guests. Pine and Strawberry families, this one is yours — close to home and easy on the purse. Check with the library before you go, as holiday hours can shift.",
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Holiday Crafts</b></a> — Friday, Dec. 18, 11:00 AM, at the Payson Public Library, 328 N. McLane Rd., Payson. Hands-on holiday crafting at the library, part of its Friday and Saturday craft days running through Dec. 19. Bring the grandkids, make something merry, and take it home for the tree. Supplies and welcome are the library’s gift; just bring your good cheer."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 19",
+   "items": [
+    "<a href=\"https://azstateparks.com/fort-verde/events\"><b>A Victorian Christmas at Fort Verde</b></a> — Saturday, Dec. 19, 10:00 AM to 8:00 PM, at Fort Verde State Historic Park, 125 E. Hollamon St., Camp Verde. Step back to a frontier-army Christmas: living history, old-time ornament and craft making, a guest from the North Pole, a tree lighting with carolers at dusk, and luminaria-lit buildings to tour until 8 PM. Regular park admission applies — $10 for adults, $5 for ages 7–13, free for 6 and under. One of the finest holiday days out in the Verde Valley, by the Nine.",
+    "<a href=\"https://gatewaycottagewellness.com/blog/christmas-in-sedona\"><b>The Sweet Stroll at Tlaquepaque</b></a> — Saturday, Dec. 19, 3:00 to 7:00 PM, at Tlaquepaque Arts &amp; Shopping Village on SR 179 in Sedona. Stroll the village lanes as the luminarias are lit at 5:00 PM, with shops open and the whole place glowing. Admission is free, and the red rocks at dusk do the rest of the decorating. Go early for parking — Valley Dwellers and locals alike love this one.",
+    "<a href=\"https://rimcountryinsider.com/rim-country-christmas-events/\"><b>Wreaths Across America</b></a> — Saturday, Dec. 19, 11:00 AM, at the Veterans Memorial in Green Valley Park, Payson, with ceremonies the same morning in Pine. Volunteers place remembrance wreaths on veterans’ graves in a quiet national tradition of honor. All are welcome to stand, remember, and help lay the wreaths. Dress warmly — the Rim morning will be cold and bright.",
+    "<a href=\"https://www.facebook.com/events/28861290966884149/\"><b>Christmas Parade in Strawberry</b></a> — Saturday, Dec. 19, leaving 11:00 AM, from 5079 Hwy 87, Strawberry. A small-town parade with Santa for the kids, cookies to decorate, and hot chocolate, and all vehicles are welcome to join the line. This is Pine-Strawberry at its merriest — homemade, friendly, and proud. Come early, wave hard, and stay for the cookies."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 21",
+   "items": [
+    "<b>Christmas Star Carolers</b> — Monday, Dec. 21, 5:00 PM, at the Payson Public Library, 328 N. McLane Rd., Payson. The carolers close the library’s December concert run with an evening of Christmas song. It is free, warm, and close to home — a gentle way to open Christmas week. Check the library’s events page before you go, as holiday schedules can change."
+   ]
+  }
+ ],
+ "merchant": {
+  "name": "Midtown Yard",
+  "town": "Star Valley",
+  "blurb": "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings praised as the best in town, a smoked tri-tip sandwich, and house-made chips — with karaoke, trivia, and live music most weekends. A little hearth-magic keeps the tri-tip smoking low and slow over cherry wood while the bards tune up, so the meat is tender and the songs start on time. Try the wings first, then the tri-tip sandwich on its grilled hoagie roll.",
+  "review": "great atmosphere good food friendly staff all around a fun place",
+  "review_src": "a Restaurantji review",
+  "review_url": "https://www.restaurantji.com/az/payson/midtown-yard-/",
+  "website": "http://www.midtownyardstarvalley.com/",
+  "visit": "3870 E. AZ Hwy 260, Star Valley, AZ 85541. Open Mon–Thu and Sun 11:00 AM–10:00 PM, Fri–Sat 11:00 AM–2:00 AM. Phone (928) 363-4074. Moderate prices. Good to know: Thursday is the free karaoke party, 7:00 to 10:00 PM — come for supper and stay for the singing.",
+  "why": "Great Praise is Great! — the Hearth sends guests here for wings, tri-tip, and a mead-hall night of music and karaoke, all in one warm room.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-16/merchant-midtown-yard.jpg",
+  "image_alt": "Engraving of a merry timber-and-stone mead hall grill, with guests eating wings and tri-tip at long wooden tables",
+  "image_cap": "Midtown Yard in Star Valley, as our court engraver imagines its mead-hall welcome."
+ },
+ "tale": {
+  "title": "The Hiccups That Shook Earl’s Antlers",
+  "text": "That dang ol’ Jethro (the Mogollon Monster) swears it began with a cold drink of well water, but by mid-morning Earl (an elk) had the hiccups so grand that every HIC rattled his antlers and shook a pinecone loose over the sunny Hearth clearing.\n\nMabel (a wood elf) prescribed a cup of water, sipped slow. Henny (the Hearth’s plump chicken) prescribed herself: she flapped up onto the fence rail and delivered one enormous cluck straight into Earl’s ear. Flurry (a young ice-breathing dragon) helpfully breathed one small puff of ice crystals at the exact wrong moment, and Earl hiccupped, sneezed, and wore a sparkling frost cap all at once.\n\nThen Jethro tried the oldest cure in the Hold: he leapt out from behind the woodpile shouting BOO with his whole chest. Earl, dignified to the last, did not startle — but Jethro landed in the leaf pile, and laughing at the sight of him cured the hiccups clean away. Mabel ruled the cure was laughter, Henny ruled it was her cluck, and Flurry has frosted the fence rail in honor of the day.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-16/tale.jpg",
+  "image_alt": "Engraving of Earl the elk hiccupping while Jethro leaps, Henny clucks, and Flurry breathes ice crystals",
+  "image_cap": "Earl’s hiccups meet every cure in the Hold at once — and laughter wins."
+ }
+}
