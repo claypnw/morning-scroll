@@ -54,7 +54,7 @@
       min-width: 0;
       background: var(--canvas);
       color: var(--ink);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-family: Arial, sans-serif;
       line-height: 1.55;
       text-rendering: optimizeLegibility;
     }
@@ -205,16 +205,16 @@
     .search-reset {
       flex: 0 0 auto;
       min-width: 68px;
-      min-height: 50px;
-      padding: 11px 18px;
-      border: 2px solid #2f1a12;
-      border-radius: 9px;
-      background: #542d1b;
-      color: #fff;
+      min-height: 48px;
+      padding: 10px 13px;
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+      background: transparent;
+      color: var(--accent-ink);
       font-weight: 700;
       cursor: pointer;
     }
-    .search-reset:hover { background: #6a3d24; }
+    .search-reset:hover { border-color: var(--accent); }
     .search-reset:focus-visible { outline: 3px solid var(--accent-wash); outline-offset: 2px; }
     .search-reset[hidden] { display: none; }
     .search-help,
@@ -775,8 +775,8 @@
     }
   </style>
 <style>
-.scroll-read-btn{font:inherit;font-size:0.9em;padding:11px 18px;min-height:50px;border:2px solid #2f1a12;border-radius:9px;background:#542d1b;color:#fff;font-weight:700;cursor:pointer}
-.scroll-read-btn.reading{background:#7a4a28;color:#fff}
+.scroll-read-btn{font:inherit;font-size:0.9em;padding:8px 16px;border:1px solid #8a6d3b;border-radius:6px;background:#f7f0dc;color:#3a2f16;cursor:pointer}
+.scroll-read-btn.reading{background:#8a6d3b;color:#fff}
 .scroll-read-note{display:block;margin-top:6px;font-size:0.9em;color:#7a1f1f}
 .scroll-read-note[hidden]{display:none}
 </style>
@@ -808,8 +808,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
 .gilded-link { border-top: 3px double var(--accent); background: var(--accent-wash); }
 </style>
 <style>
-.scroll-read-btn{font:inherit;font-size:0.9em;padding:11px 18px;min-height:50px;border:2px solid #2f1a12;border-radius:9px;background:#542d1b;color:#fff;font-weight:700;cursor:pointer}
-.scroll-read-btn.reading{background:#7a4a28;color:#fff}
+.scroll-read-btn{font:inherit;font-size:0.9em;padding:8px 16px;border:1px solid #8a6d3b;border-radius:6px;background:#f7f0dc;color:#3a2f16;cursor:pointer}
+.scroll-read-btn.reading{background:#8a6d3b;color:#fff}
 .scroll-read-note{display:block;margin-top:6px;font-size:0.9em;color:#7a1f1f}
 .scroll-read-note[hidden]{display:none}
 </style>
@@ -824,7 +824,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
             <span>Payson, Arizona</span>
             <span>Established 2026</span>
           </div>
-          <h1 id="archive-title">The Payson Morning Scroll</h1>
+          <h1 id="archive-title">The Morning Scroll</h1>
           <p class="deck">All the news worth knowing before the mead hall opens.</p>
         </header>
 
@@ -3646,7 +3646,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
       var editions = {
                                 '#edition-2026-12-16': {
             element: document.getElementById('edition-2026-12-16'),
-            title: 'December 16, 2026 — The Payson Morning Scroll'
+            title: 'December 16, 2026 — The Morning Scroll'
           },
                                 '#edition-2026-12-15': {
             element: document.getElementById('edition-2026-12-15'),
