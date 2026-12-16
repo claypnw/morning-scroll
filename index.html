@@ -64,7 +64,7 @@
     img { display: block; max-width: 100%; }
 
     .site-shell {
-      width: min(1120px, calc(100% - 32px));
+      width: 100%;
       margin: 0 auto;
       padding: 32px 0 64px;
     }
@@ -173,7 +173,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      max-width: 700px;
+      max-width: none;
     }
     .search-field::before {
       content: "⌕";
@@ -224,7 +224,7 @@
     }
     .search-help { margin: 8px 0 0; }
     .date-filter {
-      max-width: 700px;
+      max-width: none;
       margin-top: 20px;
     }
     .date-filter-heading {
@@ -501,7 +501,7 @@
     .edition-view {
       position: relative;
       left: 50%;
-      width: min(1320px, calc(100vw - 32px));
+      width: 100%;
       transform: translateX(-50%);
     }
     .back-row {
@@ -595,7 +595,7 @@
     .gallery-list figure { margin: 0; }
     .zoom-frame {
       position: relative;
-      width: min(100%, 1100px);
+      width: 100%;
       aspect-ratio: 1224 / 1584;
       margin: 0 auto;
       overflow: hidden;
@@ -650,7 +650,7 @@
       outline-offset: 1px;
     }
     .gallery-list figcaption {
-      width: min(100%, 1100px);
+      width: 100%;
       margin: 9px auto 0;
       color: var(--muted);
       font-size: .82rem;
@@ -692,7 +692,7 @@
     .back-to-first:hover { background: var(--accent-wash); }
     .back-to-first:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
     .page-top-nav {
-      width: min(100%, 1100px);
+      width: 100%;
       margin: 0 auto;
       text-align: right;
     }
