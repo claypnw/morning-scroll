@@ -16,17 +16,12 @@
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: #171008;
+    margin: 0; background: radial-gradient(120% 90% at 50% 0%, #3a2a1c 0%, var(--bg) 60%, #180f09 100%);
     color: var(--paper); font-family: "Trebuchet MS", sans-serif;
     min-height: 100vh; display: flex; flex-direction: column; align-items: center;
     padding: 24px 20px 28px;
   }
-  /* The sheet: the Scroll's own parchment (the Admin's word,
-     2026-12-16), on the dark ground the body carries. */
-  .wrap {
-    width: 100%; max-width: 720px; padding: 30px 30px 34px;
-    background: #e8c98c url("scroll-parchment.jpg") 0 0 / 100% 100% no-repeat;
-  }
+  .wrap { width: 100%; max-width: 720px; }
   a.menu-back {
     position: absolute; top: 12px; left: 12px; z-index: 50;
     display: inline-block; padding: 10px 16px;
@@ -37,16 +32,16 @@
   }
   h1 {
     font-family: Georgia, serif; font-size: 1.7rem; margin: 0 0 2px;
-    color: #2f1a12; letter-spacing: 1px; text-align: center;
+    color: var(--gold); letter-spacing: 1px; text-align: center;
   }
   /* Phone widths (2026-12-13, the no-button-covers-text sweep): the
      centered title runs the full width there and its first letters
      would stand under the Back button, so the title steps down. */
   @media (max-width: 560px) { h1 { margin-top: 44px; } }
-  .sub { color: #6b5a43; margin: 0 0 6px; text-align: center; font-size: .95rem; }
-  .sheet-count { color: #6b5a43; margin: 0 0 18px; text-align: center; font-size: .9rem; }
+  .sub { color: #c9bda9; margin: 0 0 6px; text-align: center; font-size: .95rem; }
+  .sheet-count { color: #c9bda9; margin: 0 0 18px; text-align: center; font-size: .9rem; }
   h2 {
-    font-family: Georgia, serif; font-size: 1.3rem; color: #542d1b;
+    font-family: Georgia, serif; font-size: 1.3rem; color: var(--gold);
     letter-spacing: .5px; margin: 22px 0 10px; border-bottom: 2px solid #8f8068; padding-bottom: 4px;
   }
   .card {
@@ -72,9 +67,9 @@
     float: left; max-width: 150px; max-height: 120px; width: auto; height: auto;
     border-radius: 6px; margin: 4px 12px 6px 0;
   }
-  .empty-line { color: #6b5a43; font-size: .95rem; margin: 0 0 8px; }
-  .ledger-line { color: #211e19; font-size: 1rem; text-align: center; margin: 24px 0; }
-  footer { margin-top: 20px; color: #7a6a52; font-size: .78rem; text-align: center; }
+  .empty-line { color: #c9bda9; font-size: .95rem; margin: 0 0 8px; }
+  .ledger-line { color: var(--paper); font-size: 1rem; text-align: center; margin: 24px 0; }
+  footer { margin-top: 20px; color: #8a7c68; font-size: .78rem; text-align: center; }
 </style>
 <style>
   /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
@@ -110,7 +105,7 @@
 </style>
 </head>
 <body>
-  <a class="mh-help-tab" href="help-yardsales.html" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
+  <a class="mh-help-tab" href="help-yardsales.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
 
   <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">← Back</a>
   <div class="wrap">
@@ -311,6 +306,6 @@ fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/yard-sales-
   }
 })();
 </script>
-  <a class="mh-help-footlink" href="help-yardsales.html">Help — stuck? Need a hand?</a>
+  <a class="mh-help-footlink" href="help-yardsales.html">help</a>
 </body>
 </html>
