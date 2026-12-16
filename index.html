@@ -522,12 +522,13 @@
       text-decoration: none;
     }
     .back-link:hover, .back-link:focus-visible { color: var(--accent-ink); }
-    .menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
-      display: inline-block; padding: 8px 14px; color: #e8b64c;
-      background: rgba(24,15,9,.88); border: 2px solid #8f8068;
-      border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
-      font-weight: 700; font-size: 11pt; text-decoration: none; }
-    @media print { .menu-back { display: none; } }
+    .menu-back {
+      position: absolute; top: 12px; left: 12px; z-index: 50;
+      display: inline-block; padding: 10px 16px;
+      color: #e8b64c; background: rgba(24,15,9,.85);
+      border: 2px solid #8f8068; border-radius: 10px;
+      font-weight: 700; font-size: 1rem; text-decoration: none;
+    }
     .edition-sheet { padding: clamp(22px, 3vw, 42px); }
     .edition-heading {
       padding-bottom: 24px;
@@ -813,8 +814,42 @@ body { font-family: Georgia, "Times New Roman", serif; }
 .scroll-read-note{display:block;margin-top:6px;font-size:0.9em;color:#7a1f1f}
 .scroll-read-note[hidden]{display:none}
 </style>
+<style>
+  /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
+     help — tan plaster, brown edge, dotted, turned -20 degrees,
+     pale pad, over the words in the dark chip. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
 </head>
 <body>
+  <a class="mh-help-tab" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
+
   <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
   <main class="site-shell">
     <section class="archive-view" id="archive" aria-labelledby="archive-title">
@@ -824,7 +859,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
             <span>Payson, Arizona</span>
             <span>Established 2026</span>
           </div>
-          <h1 id="archive-title">The Morning Scroll</h1>
+          <h1 id="archive-title">The Payson Morning Scroll</h1>
           <p class="deck">All the news worth knowing before the mead hall opens.</p>
         </header>
 
@@ -3646,7 +3681,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
       var editions = {
                                 '#edition-2026-12-16': {
             element: document.getElementById('edition-2026-12-16'),
-            title: 'December 16, 2026 — The Morning Scroll'
+            title: 'December 16, 2026 — The Payson Morning Scroll'
           },
                                 '#edition-2026-12-15': {
             element: document.getElementById('edition-2026-12-15'),
@@ -4857,5 +4892,6 @@ body { font-family: Georgia, "Times New Roman", serif; }
   }).catch(showReadError);
 })();
 </script>
+  <a class="mh-help-footlink" href="help-scroll.html">help</a>
 </body>
 </html>
