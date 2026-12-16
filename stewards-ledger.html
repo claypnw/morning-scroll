@@ -89,6 +89,64 @@
       display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
     }
   }
+
+  /* The wide test copy (Clay's order, 2026-12-16): the text runs the
+     full width of the screen, and a search-term box stands at the
+     left. A tap on a term lights up every place that term stands in
+     the edition on screen; the number after a term is that count. */
+  body { padding:22px 16px 40px; }
+  .layout { display:flex; gap:22px; align-items:flex-start; max-width:none; }
+  .page { flex:1 1 auto; min-width:0; max-width:none; margin:0; }
+  .day-pick { max-width:none; }
+  .termbox { flex:0 0 288px; position:sticky; top:14px;
+    max-height:calc(100vh - 28px); overflow-y:auto;
+    background:rgba(255,255,255,.45); border:1px solid var(--rule);
+    border-radius:10px; padding:14px 14px 10px; }
+  .termbox h2 { font-family:Georgia,serif; font-size:1.1rem; color:#3a2c18;
+    margin:0 0 6px; border-bottom:1px solid var(--rule); padding-bottom:4px; }
+  .termbox .term-note { font-size:.82rem; color:var(--muted); margin:0 0 10px; line-height:1.45; }
+  .termbox button.term { display:block; width:100%; text-align:left;
+    font:inherit; font-size:.92rem; color:var(--ink);
+    background:#fff8e6; border:1px solid var(--rule); border-radius:8px;
+    padding:6px 9px; margin:0 0 6px; cursor:pointer; }
+  .termbox button.term:hover { border-color:var(--gold); }
+  .termbox button.term.on { background:#ffe9a8; border-color:var(--gold); font-weight:700; }
+  .termbox button.term.zero { opacity:.45; }
+  .termbox button.term .n { color:var(--muted); font-weight:600; }
+  .termbox button.term.on .n { color:#5a4a28; }
+  mark.term-hit { background:#ffe066; color:inherit; padding:0 1px; border-radius:2px; }
+  /* Term maintenance (Clay's order, 2026-12-16, second round): a
+     plain "Maintain terms" button under the box opens the keeping
+     controls — take a term out, put one back, add a word or phrase
+     of his own. His changes are kept in the browser, on his device
+     (localStorage), and read back on every later visit. */
+  .termbox [hidden] { display:none !important; }
+  .termbox .maint-btn { display:block; width:100%; font:inherit; font-size:.85rem;
+    color:var(--muted); background:transparent; border:1px dashed var(--rule);
+    border-radius:8px; padding:5px 9px; margin:2px 0 8px; cursor:pointer; }
+  .termbox .maint-btn:hover { color:var(--ink); border-color:var(--gold); }
+  .termbox .mrow { display:flex; gap:6px; align-items:stretch; margin:0 0 6px; }
+  .termbox .mrow .term { flex:1 1 auto; margin:0; }
+  .termbox .tname { flex:1 1 auto; font-size:.92rem; color:var(--ink);
+    background:#fff8e6; border:1px solid var(--rule); border-radius:8px;
+    padding:6px 9px; }
+  .termbox .tname .n { color:var(--muted); font-weight:600; }
+  .termbox .mini { flex:0 0 auto; font:inherit; font-size:.8rem; color:var(--ink);
+    background:#fff8e6; border:1px solid var(--rule); border-radius:8px;
+    padding:6px 8px; cursor:pointer; }
+  .termbox .mini:hover { border-color:var(--gold); }
+  .termbox h3 { font-family:Georgia,serif; font-size:.98rem; color:#3a2c18;
+    margin:14px 0 6px; border-bottom:1px solid var(--rule); padding-bottom:3px; }
+  .termbox .addrow { display:flex; gap:6px; margin:0 0 6px; }
+  .termbox .addrow input { flex:1 1 auto; min-width:0; font:inherit; font-size:.92rem;
+    color:var(--ink); background:#fffdf4; border:1px solid var(--rule);
+    border-radius:8px; padding:6px 9px; }
+  .termbox .mnote { font-size:.82rem; color:var(--muted); margin:0 0 8px; line-height:1.45; }
+  @media (max-width:820px) {
+    .layout { flex-direction:column; }
+    .termbox { flex:none; width:100%; position:static; max-height:330px; }
+  }
+  @media print { .termbox { display:none; } }
 </style>
 </head>
 <body>
@@ -99,7 +157,27 @@
   <label for="ledger-day">Day:</label>
   <select id="ledger-day" aria-label="Choose a day of the Ledger"></select>
 </div>
+<div class="layout">
+<aside class="termbox" id="term-box" aria-label="Search terms">
+<h2>Search terms</h2>
+<p class="term-note">Tap a term and every place it stands in this edition lights up. The number after a term is how many places it stands in the edition on screen.</p>
+<button type="button" class="maint-btn" id="maint-open">Maintain terms</button>
+<div id="maint-panel" hidden>
+<p class="mnote">Take a term out of the box, put one back, or add a word or phrase of your own. Changes are kept in this browser, on this device.</p>
+<h3>Taken out</h3>
+<div id="out-list"></div>
+<h3>Add a term</h3>
+<div class="addrow">
+<input type="text" id="add-input" placeholder="Word or phrase" aria-label="Word or phrase to add">
+<button type="button" class="mini" id="add-btn">Add</button>
+</div>
+<p class="mnote" id="add-note"></p>
+<button type="button" class="maint-btn" id="maint-done">Done</button>
+</div>
+<div id="term-list"></div>
+</aside>
 <div class="page" id="ledger-content"></div>
+</div>
 <script>
 /* The return road (Clay, 2026-12-08): every page remembers the
    menu its reader came from and sends them back to that menu.
@@ -153,31 +231,288 @@
 </script>
 
 <script>
-/* The Steward's Ledger (2026-12-09): the Ledger stands as this one
-   page. The days stand in ledger-data/ beside this page — one file
-   per day, its blocks in the day's own order — and the day list in
-   ledger-data/index.json, newest first. This page reads the list
-   when it opens, opens on the current day, and lays the chosen
-   day's blocks down 50 at a time — the first 50 at once, then the
-   next 50 on their own — and never sorts. A new day now means a
-   new data file and a new first entry in the list; this page does
-   not change. The reads carry a per-day version stamp, so a
-   returning reader never silently gets a stale day. A day can be
-   named in the address (?date=YYYY-MM-DD); the page opens on it. */
+/* The wide test copy (2026-12-16): the days and the search terms ride
+   in one bundle file beside this page (ledger-bundle.json) — the same
+   blocks in the same order as the standing page reads from
+   ledger-data/. The picker, the chunked render, and the ?date= road
+   stand as they stood. The term box counts each term in the edition
+   on screen and re-counts when the edition changes. The "Maintain
+   terms" controls (second round, 2026-12-16) let the Admin take a
+   term out, put one back, or add his own; his keeping is held in
+   the browser on his device and laid over the bundle's list. */
 (function () {
   var pickEl = document.getElementById('ledger-day');
   var contentEl = document.getElementById('ledger-content');
-  if (!pickEl || !contentEl) return;
+  var listEl = document.getElementById('term-list');
+  if (!pickEl || !contentEl || !listEl) return;
   var PAGE_SIZE = 50;
   var blocks = [];
   var shown = 0;
   var chain = 0;
+  var bundle = null;
+  var curDate = '';
+  var curText = '';
+  var activeTerm = '';
+  var KEEP_KEY = 'stewards-ledger-terms-v1';
+  var keep = { out: [], added: [] };
+  var maintaining = false;
+  var textCache = {};
   var now = new Date();
   var stamp = '' + now.getFullYear() +
     ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2);
 
   function showReadError() {
     contentEl.innerHTML = "<p>The ledger can't be reached just now — a flash flood blocks the road ahead. Try again in a little while.</p>";
+  }
+
+  function esc(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+  function termRe(term) {
+    return new RegExp('(?<![A-Za-z0-9])' + esc(term) + '(?![A-Za-z0-9])', 'gi');
+  }
+  function countIn(text, term) {
+    var m = text.match(termRe(term));
+    return m ? m.length : 0;
+  }
+  function plainText(htmlStr) {
+    var d = document.createElement('div');
+    d.innerHTML = htmlStr;
+    return (d.textContent || '').replace(/\s+/g, ' ');
+  }
+
+  function clearHits() {
+    var marks = contentEl.querySelectorAll('mark.term-hit');
+    for (var i = 0; i < marks.length; i++) {
+      var p = marks[i].parentNode;
+      if (p) { p.replaceChild(document.createTextNode(marks[i].textContent), marks[i]); p.normalize(); }
+    }
+  }
+  function applyHits() {
+    if (!activeTerm) return;
+    var re = termRe(activeTerm);
+    var walker = document.createTreeWalker(contentEl, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (!n.nodeValue || !n.parentNode) return NodeFilter.FILTER_REJECT;
+        var tag = n.parentNode.nodeName;
+        if (tag === 'MARK' || tag === 'SCRIPT' || tag === 'STYLE') return NodeFilter.FILTER_REJECT;
+        re.lastIndex = 0;
+        return re.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    var nodes = [];
+    var n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    obs.disconnect();
+    for (var i = 0; i < nodes.length; i++) {
+      var node = nodes[i], text = node.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var mk = document.createElement('mark');
+        mk.className = 'term-hit';
+        mk.textContent = m[0];
+        frag.appendChild(mk);
+        last = m.index + m[0].length;
+        if (m[0].length === 0) re.lastIndex++;
+      }
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    }
+    watch();
+  }
+  var obs = new MutationObserver(function () {
+    if (activeTerm) applyHits();
+  });
+  function watch() { obs.observe(contentEl, { childList: true, subtree: true }); }
+  watch();
+
+  /* ---------- Term maintenance (2026-12-16, second round) ----------
+     The box's standing list rides in the bundle. The Admin's own
+     keeping rides in the browser on his device (localStorage): the
+     terms he has taken out, and the words or phrases he has added.
+     The box he sees is the standing list, less his taken-out terms,
+     plus his added terms, in the standing order — newest use first,
+     then the greater count across all editions. */
+  function loadKeep() {
+    try {
+      var raw = window.localStorage.getItem(KEEP_KEY);
+      if (!raw) return;
+      var k = JSON.parse(raw);
+      if (k && k.out instanceof Array) {
+        keep.out = k.out.filter(function (x) { return typeof x === 'string'; });
+      }
+      if (k && k.added instanceof Array) {
+        keep.added = k.added.filter(function (x) { return typeof x === 'string'; });
+      }
+    } catch (e) { /* a damaged keeping reads as no keeping */ }
+  }
+  function saveKeep() {
+    try { window.localStorage.setItem(KEEP_KEY, JSON.stringify(keep)); } catch (e) {}
+  }
+  function sameTerm(a, b) { return a.toLowerCase() === b.toLowerCase(); }
+  function inList(list, term) {
+    for (var i = 0; i < list.length; i++) if (sameTerm(list[i], term)) return true;
+    return false;
+  }
+  function editionText(date) {
+    if (textCache[date] !== undefined) return textCache[date];
+    var ed = bundle && bundle.editions[date];
+    var t = ed ? plainText((ed.blocks || []).join(' ')) : '';
+    textCache[date] = t;
+    return t;
+  }
+  function termStats(term) {
+    var newest = '', total = 0;
+    var dates = Object.keys((bundle && bundle.editions) || {}).sort();
+    for (var i = 0; i < dates.length; i++) {
+      var n = countIn(editionText(dates[i]), term);
+      if (n > 0) { total += n; if (dates[i] > newest) newest = dates[i]; }
+    }
+    return { term: term, newest: newest, total: total };
+  }
+  function boxTerms() {
+    var out = [];
+    var base = (bundle && bundle.terms) || [];
+    var i, j, k, dup;
+    for (i = 0; i < base.length; i++) {
+      if (!inList(keep.out, base[i].term)) out.push(base[i]);
+    }
+    for (j = 0; j < keep.added.length; j++) {
+      if (inList(keep.out, keep.added[j])) continue;
+      dup = false;
+      for (k = 0; k < out.length; k++) {
+        if (sameTerm(out[k].term, keep.added[j])) { dup = true; break; }
+      }
+      if (!dup) out.push(termStats(keep.added[j]));
+    }
+    out.sort(function (a, b) {
+      if (a.newest !== b.newest) return a.newest < b.newest ? 1 : -1;
+      return b.total - a.total;
+    });
+    return out;
+  }
+  function outTerms() {
+    var out = [];
+    var base = (bundle && bundle.terms) || [];
+    var i, j;
+    for (i = 0; i < base.length; i++) {
+      if (inList(keep.out, base[i].term)) out.push(base[i].term);
+    }
+    for (j = 0; j < keep.added.length; j++) {
+      if (inList(keep.out, keep.added[j]) && !inList(out, keep.added[j])) out.push(keep.added[j]);
+    }
+    return out;
+  }
+  function toggleTerm(term) {
+    if (activeTerm === term) { activeTerm = ''; clearHits(); }
+    else { clearHits(); activeTerm = term; applyHits(); }
+    renderTermList();
+  }
+  function takeOut(term) {
+    if (activeTerm === term) { activeTerm = ''; clearHits(); }
+    if (!inList(keep.out, term)) keep.out.push(term);
+    saveKeep();
+    renderTermList();
+  }
+  function putBack(name) {
+    keep.out = keep.out.filter(function (x) { return !sameTerm(x, name); });
+    saveKeep();
+    renderTermList();
+  }
+  function addTerm() {
+    var input = document.getElementById('add-input');
+    var note = document.getElementById('add-note');
+    if (!input || !note) return;
+    var name = (input.value || '').replace(/\s+/g, ' ').trim();
+    if (!name) { note.textContent = 'Type a word or phrase first.'; return; }
+    if (inList(keep.out, name)) {
+      putBack(name);
+      input.value = '';
+      note.textContent = name + ' was taken out; it stands back in the box.';
+      return;
+    }
+    var terms = boxTerms();
+    for (var i = 0; i < terms.length; i++) {
+      if (sameTerm(terms[i].term, name)) {
+        note.textContent = name + ' already stands in the box.';
+        return;
+      }
+    }
+    if (!inList(keep.added, name)) keep.added.push(name);
+    saveKeep();
+    input.value = '';
+    note.textContent = termStats(name).total > 0 ? '' :
+      name + ' does not stand in any edition yet; it waits in the box at (0).';
+    renderTermList();
+  }
+  function renderOutList() {
+    var outEl = document.getElementById('out-list');
+    if (!outEl) return;
+    outEl.innerHTML = '';
+    var outs = outTerms();
+    if (!outs.length) {
+      var p = document.createElement('p');
+      p.className = 'mnote';
+      p.textContent = 'No terms are taken out.';
+      outEl.appendChild(p);
+      return;
+    }
+    for (var i = 0; i < outs.length; i++) {
+      (function (name) {
+        var row = document.createElement('div');
+        row.className = 'mrow';
+        var nm = document.createElement('span');
+        nm.className = 'tname';
+        nm.appendChild(document.createTextNode(name + ' '));
+        var s = document.createElement('span');
+        s.className = 'n';
+        s.textContent = '(' + countIn(curText, name) + ')';
+        nm.appendChild(s);
+        var pb = document.createElement('button');
+        pb.type = 'button';
+        pb.className = 'mini';
+        pb.textContent = 'Put back';
+        pb.addEventListener('click', function () { putBack(name); });
+        row.appendChild(nm);
+        row.appendChild(pb);
+        outEl.appendChild(row);
+      })(outs[i]);
+    }
+  }
+
+  function renderTermList() {
+    listEl.innerHTML = '';
+    var terms = boxTerms();
+    for (var i = 0; i < terms.length; i++) {
+      (function (t) {
+        var n = countIn(curText, t.term);
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'term' + (n === 0 ? ' zero' : '') + (activeTerm === t.term ? ' on' : '');
+        b.appendChild(document.createTextNode(t.term + ' '));
+        var s = document.createElement('span');
+        s.className = 'n';
+        s.textContent = '(' + n + ')';
+        b.appendChild(s);
+        b.addEventListener('click', function () { toggleTerm(t.term); });
+        if (maintaining) {
+          var row = document.createElement('div');
+          row.className = 'mrow';
+          var x = document.createElement('button');
+          x.type = 'button';
+          x.className = 'mini';
+          x.textContent = 'Take out';
+          x.addEventListener('click', function () { takeOut(t.term); });
+          row.appendChild(b);
+          row.appendChild(x);
+          listEl.appendChild(row);
+        } else {
+          listEl.appendChild(b);
+        }
+      })(terms[i]);
+    }
+    renderOutList();
   }
 
   function renderMore(myChain) {
@@ -197,23 +532,54 @@
     blocks = [];
     shown = 0;
     contentEl.innerHTML = '';
-    fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/ledger-data/ledger-' + date + '.json?v=' + stamp)
-      .then(function (r) {
-        if (!r.ok) throw new Error('read failed');
-        return r.json();
-      }).then(function (data) {
-        if (my !== chain) return;
-        if (data.title) document.title = data.title;
-        blocks = data.blocks || [];
-        if (!blocks.length) { showReadError(); return; }
-        renderMore(my);
-      }).catch(function () { if (my === chain) showReadError(); });
+    activeTerm = '';
+    curDate = date;
+    var ed = bundle.editions[date];
+    if (!ed) { showReadError(); return; }
+    if (ed.title) document.title = ed.title;
+    blocks = ed.blocks || [];
+    curText = plainText(blocks.join(' '));
+    renderTermList();
+    if (!blocks.length) { showReadError(); return; }
+    renderMore(my);
+    var h = (window.location.hash || '').match(/^#term=(.+)$/);
+    if (h) {
+      var want = decodeURIComponent(h[1].replace(/\+/g, ' '));
+      var iv = window.setInterval(function () {
+        if (shown >= blocks.length) {
+          window.clearInterval(iv);
+          activeTerm = want;
+          applyHits();
+          renderTermList();
+        }
+      }, 120);
+    }
   }
 
-  fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/ledger-data/index.json?v=' + stamp).then(function (r) {
+  loadKeep();
+  var maintOpen = document.getElementById('maint-open');
+  var maintPanel = document.getElementById('maint-panel');
+  var maintDone = document.getElementById('maint-done');
+  function setMaint(on) {
+    maintaining = on;
+    if (maintPanel) maintPanel.hidden = !on;
+    if (maintOpen) maintOpen.hidden = on;
+    renderTermList();
+  }
+  if (maintOpen) maintOpen.addEventListener('click', function () { setMaint(true); });
+  if (maintDone) maintDone.addEventListener('click', function () { setMaint(false); });
+  var addBtn = document.getElementById('add-btn');
+  var addInput = document.getElementById('add-input');
+  if (addBtn) addBtn.addEventListener('click', addTerm);
+  if (addInput) addInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); addTerm(); }
+  });
+
+  fetch('ledger-bundle.json?v=' + stamp).then(function (r) {
     if (!r.ok) throw new Error('read failed');
     return r.json();
   }).then(function (data) {
+    bundle = data;
     var days = data.days || [];
     if (!days.length) { showReadError(); return; }
     for (var i = 0; i < days.length; i++) {
@@ -229,6 +595,7 @@
     }
     pickEl.value = start;
     pickEl.addEventListener('change', function () {
+      if (window.location.hash) history.replaceState(null, '', window.location.pathname + window.location.search);
       loadDay(pickEl.value);
     });
     loadDay(start);
