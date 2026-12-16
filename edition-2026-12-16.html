@@ -7,10 +7,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="daypage-icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="daypage-icon-512.png">
 <link rel="apple-touch-icon" href="daypage-icon-180.png">
-<title>The Morning Scroll — Middas, the 16th of Evening Star (Wednesday, December 16, 2026)</title>
+<title>Payson's Morning Scroll — Middas, the 16th of Evening Star (Wednesday, December 16, 2026)</title>
 <style>
   @page { size: Letter; margin: 0.62in 0.5in 0.60in 0.5in;
-    @top-left { content: "The Morning Scroll"; font-variant: small-caps; font-weight: bold; letter-spacing: 1px; font-size: 8.5pt; color: #3a2c1c; vertical-align: bottom; padding-bottom: 5px; }
+    @top-left { content: "Payson's Morning Scroll"; font-variant: small-caps; font-weight: bold; letter-spacing: 1px; font-size: 8.5pt; color: #3a2c1c; vertical-align: bottom; padding-bottom: 5px; }
     @top-right { content: "16th of Evening Star (Dec 16, 2026)"; font-variant: small-caps; letter-spacing: 0.5px; font-size: 8pt; color: #3a2c1c; vertical-align: bottom; padding-bottom: 5px; }
     @bottom-center { content: "\00B7  Page " counter(page) "  \00B7"; font-variant: small-caps; letter-spacing: 1px; font-size: 8.5pt; color: #3a2c1c; vertical-align: top; padding-top: 5px; }
   }
@@ -412,8 +412,42 @@ img { max-width: 100%; }
   font-weight: 700; font-size: 11pt; text-decoration: none; }
 @media print { .menu-back { display: none; } }
 </style>
+<style>
+  /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
+     help — tan plaster, brown edge, dotted, turned -20 degrees,
+     pale pad, over the words in the dark chip. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
 </head>
 <body>
+  <a class="mh-help-tab" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
+
   <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
 
 <div id="read-controls" role="group" aria-label="Paper size controls">
@@ -426,7 +460,7 @@ img { max-width: 100%; }
 
 
 <div class="masthead">
-  <p class="nameplate">The Morning Scroll</p>
+  <p class="nameplate">Payson's Morning Scroll</p>
   
   <div class="pastscrolls"><a href="https://morning-scroll-53x.pages.dev/">Past Morning Scrolls</a></div>
   <div class="mapscorner"><a href="https://claypnw.github.io/mogollon-s-hearth-build-page/maps/">World of Nirn &mdash; the maps</a></div>
@@ -501,7 +535,7 @@ img { max-width: 100%; }
     timeEl.textContent = fmt(audio.currentTime) + ' of ' + fmt(audio.duration);
     if ('mediaSession' in navigator) {
       try {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: TRACKS[idx].title, artist: 'The Morning Scroll' });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: TRACKS[idx].title, artist: 'Payson Morning Scroll' });
       } catch (e) {}
     }
   }
@@ -892,5 +926,6 @@ img { max-width: 100%; }
 })();
 </script>
 <script src="guest-tablet-check.js"></script>
+  <a class="mh-help-footlink" href="help-scroll.html">help</a>
 </body>
 </html>
