@@ -54,7 +54,7 @@
       min-width: 0;
       background: var(--canvas);
       color: var(--ink);
-      font-family: Arial, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.55;
       text-rendering: optimizeLegibility;
     }
@@ -522,12 +522,13 @@
       text-decoration: none;
     }
     .back-link:hover, .back-link:focus-visible { color: var(--accent-ink); }
-    .menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
-      display: inline-block; padding: 8px 14px; color: #e8b64c;
-      background: rgba(24,15,9,.88); border: 2px solid #8f8068;
-      border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
-      font-weight: 700; font-size: 11pt; text-decoration: none; }
-    @media print { .menu-back { display: none; } }
+    .menu-back {
+      position: absolute; top: 12px; left: 12px; z-index: 50;
+      display: inline-block; padding: 10px 16px;
+      color: #e8b64c; background: rgba(24,15,9,.85);
+      border: 2px solid #8f8068; border-radius: 10px;
+      font-weight: 700; font-size: 1rem; text-decoration: none;
+    }
     .edition-sheet { padding: clamp(22px, 3vw, 42px); }
     .edition-heading {
       padding-bottom: 24px;
@@ -824,7 +825,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
             <span>Payson, Arizona</span>
             <span>Established 2026</span>
           </div>
-          <h1 id="archive-title">The Morning Scroll</h1>
+          <h1 id="archive-title">The Payson Morning Scroll</h1>
           <p class="deck">All the news worth knowing before the mead hall opens.</p>
         </header>
 
@@ -3646,7 +3647,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
       var editions = {
                                 '#edition-2026-12-16': {
             element: document.getElementById('edition-2026-12-16'),
-            title: 'December 16, 2026 — The Morning Scroll'
+            title: 'December 16, 2026 — The Payson Morning Scroll'
           },
                                 '#edition-2026-12-15': {
             element: document.getElementById('edition-2026-12-15'),
@@ -4805,13 +4806,25 @@ body { font-family: Georgia, "Times New Roman", serif; }
     currentMonth = rec.month;
   }
 
+  var SKY_MONTHS = ['Morning Star', "Sun's Dawn", 'First Seed', "Rain's Hand", 'Second Seed', 'Mid Year', "Sun's Height", 'Last Seed', 'Hearthfire', 'Frostfall', "Sun's Dusk", 'Evening Star'];
+  var SKY_DAYS = ['Morndas', 'Tirdas', 'Middas', 'Turdas', 'Fredas', 'Loredas', 'Sundas'];
+  function skyOrdinal(n) {
+    if (n % 100 >= 10 && n % 100 <= 20) return n + 'th';
+    return n + ({1: 'st', 2: 'nd', 3: 'rd'}[n % 10] || 'th');
+  }
+  function skyForm(iso) {
+    var p = String(iso || '').split('-');
+    if (p.length !== 3) return '';
+    var dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    return SKY_DAYS[(dt.getDay() + 6) % 7] + ', the ' + skyOrdinal(dt.getDate()) + ' of ' + SKY_MONTHS[dt.getMonth()];
+  }
   function cardHtml(rec) {
     var q = rec.quote === 'curly' ? ['\u201c', '\u201d'] : ['"', '"'];
     return '<div class="issue-link"><a class="issue-open" href="' + esc(rec.href) +
       '" aria-label="Read the ' + esc(rec.weekday + ', ' + rec.day_label) +
       ' edition: ' + esc(rec.headline) + '"></a>' +
-      '<div class="issue-date"><strong>' + esc(rec.weekday) + ',</strong> ' +
-      esc(rec.day_label) + '</div>' +
+      '<div class="issue-date"><strong>' + esc(skyForm(rec.date)) + '</strong> (' +
+      esc(rec.weekday) + ', ' + esc(rec.day_label) + ')</div>' +
       '<div class="issue-copy"><p class="greeting">' + q[0] + esc(rec.teaser) + q[1] + '</p>' +
       '<h2 class="issue-title">' + esc(rec.headline) + '</h2>' +
       '<div class="issue-number">Vol. ' + esc(rec.vol) + ' \u00b7 No. ' + esc(rec.no) + (rec.form === 'print' ? ' \u00b7 Printed paper (PDF)' : '') + '</div></div>' +
