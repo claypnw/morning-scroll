@@ -16,12 +16,17 @@
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: radial-gradient(120% 90% at 50% 0%, #3a2a1c 0%, var(--bg) 60%, #180f09 100%);
+    margin: 0; background: #171008;
     color: var(--paper); font-family: Arial, sans-serif;
     min-height: 100vh; display: flex; flex-direction: column; align-items: center;
     padding: 24px 20px 28px;
   }
-  .wrap { width: 100%; max-width: none; }
+  /* The sheet: the Scroll's own parchment (the Admin's word,
+     2026-12-16), on the dark ground the body carries. */
+  .wrap {
+    width: 100%; max-width: none; padding: 30px 30px 34px;
+    background: #e8c98c url("scroll-parchment.jpg") 0 0 / 100% 100% no-repeat;
+  }
   .menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
     display: inline-block; padding: 8px 14px; color: #e8b64c;
     background: rgba(24,15,9,.88); border: 2px solid #8f8068;
@@ -30,16 +35,16 @@
   @media print { .menu-back { display: none; } }
   h1 {
     font-family: Georgia, serif; font-size: 1.7rem; margin: 0 0 2px;
-    color: var(--gold); letter-spacing: 1px; text-align: center;
+    color: #2f1a12; letter-spacing: 1px; text-align: center;
   }
   /* Phone widths (2026-12-13, the no-button-covers-text sweep): the
      centered title runs the full width there and its first letters
      would stand under the Back button, so the title steps down. */
   @media (max-width: 560px) { h1 { margin-top: 44px; } }
-  .sub { color: #c9bda9; margin: 0 0 6px; text-align: center; font-size: .95rem; }
-  .sheet-count { color: #c9bda9; margin: 0 0 18px; text-align: center; font-size: .9rem; }
+  .sub { color: #6b5a43; margin: 0 0 6px; text-align: center; font-size: .95rem; }
+  .sheet-count { color: #6b5a43; margin: 0 0 18px; text-align: center; font-size: .9rem; }
   h2 {
-    font-family: Georgia, serif; font-size: 1.3rem; color: var(--gold);
+    font-family: Georgia, serif; font-size: 1.3rem; color: #542d1b;
     letter-spacing: .5px; margin: 22px 0 10px; border-bottom: 2px solid #8f8068; padding-bottom: 4px;
   }
   .card {
@@ -65,9 +70,9 @@
     float: left; max-width: 150px; max-height: 120px; width: auto; height: auto;
     border-radius: 6px; margin: 4px 12px 6px 0;
   }
-  .empty-line { color: #c9bda9; font-size: .95rem; margin: 0 0 8px; }
-  .ledger-line { color: var(--paper); font-size: 1rem; text-align: center; margin: 24px 0; }
-  footer { margin-top: 20px; color: #8a7c68; font-size: .78rem; text-align: center; }
+  .empty-line { color: #6b5a43; font-size: .95rem; margin: 0 0 8px; }
+  .ledger-line { color: #211e19; font-size: 1rem; text-align: center; margin: 24px 0; }
+  footer { margin-top: 20px; color: #7a6a52; font-size: .78rem; text-align: center; }
 </style>
 <style>
   /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
