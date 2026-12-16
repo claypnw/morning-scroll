@@ -30,8 +30,23 @@
   .gap { font-size:.88rem; color:var(--muted); font-style:italic; }
   footer { margin-top:28px; border-top:3px double var(--rule); padding-top:12px; color:var(--muted); font-size:.82rem; text-align:center; }
 </style>
+
+<style>
+  /* The day picker (Clay, 2026-12-16): the same picker the Ledger's
+     main page carries, standing on this dated page too. */
+  .day-pick { max-width:680px; margin:0 auto 16px; text-align:center; }
+  .day-pick label { font-weight:600; color:#5a4a28; margin-right:8px; }
+  .day-pick select { font:inherit; font-size:.95rem; padding:8px 10px;
+    border:1px solid #c9bda4; border-radius:8px; background:#fff8e6;
+    color:#26221c; max-width:100%; }
+  @media print { .day-pick { display:none; } }
+</style>
 </head>
 <body>
+<div class="day-pick">
+  <label for="ledger-day">Day:</label>
+  <select id="ledger-day" aria-label="Choose a day of the Ledger"></select>
+</div>
 <div class="page">
 
   <div class="pubdate">Published: Tirdas, the 1st of Evening Star (Tuesday, December 1, 2026)</div>
@@ -286,5 +301,38 @@
   </footer>
 
 </div>
+
+<script>
+/* The day picker (Clay, 2026-12-16): the same picker the Ledger's
+   main page carries. The day list is read from the same
+   ledger-data/index.json the main page reads, newest first, with
+   the same daily version stamp; this page's own day stands chosen.
+   Choosing a day opens the Ledger's main page on that day. */
+(function () {
+  var pickEl = document.getElementById('ledger-day');
+  if (!pickEl) return;
+  var OWN = '2026-12-01';
+  var now = new Date();
+  var stamp = '' + now.getFullYear() +
+    ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2);
+  fetch('ledger-data/index.json?v=' + stamp).then(function (r) {
+    if (!r.ok) throw new Error('read failed');
+    return r.json();
+  }).then(function (data) {
+    var days = data.days || [];
+    for (var i = 0; i < days.length; i++) {
+      var opt = document.createElement('option');
+      opt.value = days[i].date;
+      opt.textContent = days[i].label;
+      pickEl.appendChild(opt);
+    }
+    pickEl.value = OWN;
+    pickEl.addEventListener('change', function () {
+      window.location.href = 'stewards-ledger.html?date=' +
+        encodeURIComponent(pickEl.value);
+    });
+  }).catch(function () { /* the list could not be read; the page stands as it is */ });
+})();
+</script>
 </body>
 </html>

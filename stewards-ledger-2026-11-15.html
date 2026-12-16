@@ -30,8 +30,23 @@
   .gap { font-size:.88rem; color:var(--muted); font-style:italic; }
   footer { margin-top:28px; border-top:3px double var(--rule); padding-top:12px; color:var(--muted); font-size:.82rem; text-align:center; }
 </style>
+
+<style>
+  /* The day picker (Clay, 2026-12-16): the same picker the Ledger's
+     main page carries, standing on this dated page too. */
+  .day-pick { max-width:680px; margin:0 auto 16px; text-align:center; }
+  .day-pick label { font-weight:600; color:#5a4a28; margin-right:8px; }
+  .day-pick select { font:inherit; font-size:.95rem; padding:8px 10px;
+    border:1px solid #c9bda4; border-radius:8px; background:#fff8e6;
+    color:#26221c; max-width:100%; }
+  @media print { .day-pick { display:none; } }
+</style>
 </head>
 <body>
+<div class="day-pick">
+  <label for="ledger-day">Day:</label>
+  <select id="ledger-day" aria-label="Choose a day of the Ledger"></select>
+</div>
 <div class="page">
 
   <div class="pubdate">Published: Sundas, the 15th of Sun's Dusk (Sunday, November 15, 2026)</div>
@@ -221,11 +236,11 @@
   <h2 class="section">Quiet Weeks — No Meeting Held</h2>
   <div class="meeting">
     <div class="secupdate">Last update: Morndas, the 12th of Frostfall (Monday, October 12, 2026)</div>
-    <p><b>U.S. Forest Service / Tonto National Forest:</b> the forest projects page was re-checked today (November 15); no new Payson-area public meeting or comment period was identified in that listing. <a href="https://www.fs.usda.gov/r03/tonto/projects">Tonto National Forest projects page</a></p>
+    <p><b>U.S. Forest Service / Tonto National Forest:</b> the forest projects page was re-checked today (November 15); no new Payson-area public meeting or comment period was identified in that listing. <a href="http://www.fs.usda.gov/r03/tonto/projects">Tonto National Forest projects page</a></p>
   </div>
   <div class="meeting">
     <div class="secupdate">Last update: Fredas, the 23rd of Frostfall (Friday, October 23, 2026)</div>
-    <p><b>Water Wheel Fire &amp; Medical District:</b> the minutes of the district's regular meeting of Thursday, June 25, 2026, are posted on the district's site and were documented in Edition 12. In today's check (November 15), no minutes newer than June 25, 2026, were found, and no October meeting could be confirmed from public sources. <a href="https://img1.wsimg.com/blobby/go/ef4da6a9-0ffd-44e9-9146-6ba1d4646324/downloads/636c973f-f1c9-428c-802e-83e44e17f9ce/WWFMD%20Meeting%20Minutes%20June%202026.pdf?ver=1787766032447">Minutes — June 25, 2026 regular meeting (PDF)</a> <span class="gap">The Ledger will confirm by phone (928-474-3088).</span></p>
+    <p><b>Water Wheel Fire &amp; Medical District:</b> the minutes of the district's regular meeting of Thursday, June 25, 2026, are posted on the district's site and were documented in Edition 12. In today's check (November 15), no minutes newer than June 25, 2026, were found, and no October meeting could be confirmed from public sources. <a href="http://img1.wsimg.com/blobby/go/ef4da6a9-0ffd-44e9-9146-6ba1d4646324/downloads/636c973f-f1c9-428c-802e-83e44e17f9ce/WWFMD%20Meeting%20Minutes%20June%202026.pdf?ver=1787766032447">Minutes — June 25, 2026 regular meeting (PDF)</a> <span class="gap">The Ledger will confirm by phone (928-474-3088).</span></p>
   </div>
 
   <h2 class="section">The Ledger Keeps Watching</h2>
@@ -253,5 +268,38 @@
   </footer>
 
 </div>
+
+<script>
+/* The day picker (Clay, 2026-12-16): the same picker the Ledger's
+   main page carries. The day list is read from the same
+   ledger-data/index.json the main page reads, newest first, with
+   the same daily version stamp; this page's own day stands chosen.
+   Choosing a day opens the Ledger's main page on that day. */
+(function () {
+  var pickEl = document.getElementById('ledger-day');
+  if (!pickEl) return;
+  var OWN = '2026-11-15';
+  var now = new Date();
+  var stamp = '' + now.getFullYear() +
+    ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2);
+  fetch('ledger-data/index.json?v=' + stamp).then(function (r) {
+    if (!r.ok) throw new Error('read failed');
+    return r.json();
+  }).then(function (data) {
+    var days = data.days || [];
+    for (var i = 0; i < days.length; i++) {
+      var opt = document.createElement('option');
+      opt.value = days[i].date;
+      opt.textContent = days[i].label;
+      pickEl.appendChild(opt);
+    }
+    pickEl.value = OWN;
+    pickEl.addEventListener('change', function () {
+      window.location.href = 'stewards-ledger.html?date=' +
+        encodeURIComponent(pickEl.value);
+    });
+  }).catch(function () { /* the list could not be read; the page stands as it is */ });
+})();
+</script>
 </body>
 </html>
