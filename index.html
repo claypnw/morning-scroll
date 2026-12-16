@@ -845,8 +845,8 @@ body { font-family: Georgia, "Times New Roman", serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="80" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-15" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="80" step="1" value="80" data-min-date="2026-09-24" data-max-date="2026-12-15" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="81" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-16" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="81" step="1" value="81" data-min-date="2026-09-24" data-max-date="2026-12-16" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -872,11 +872,36 @@ body { font-family: Georgia, "Times New Roman", serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-16" hidden aria-labelledby="edition-title-2026-12-16">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 16</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Wednesday, December 16, 2026</p>
+              <h1 id="edition-title-2026-12-16">Sun, School Buses, and a New Trail Loop</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and good Middas morning to you — bright sun stands over the Rim, the air is cold and clear, and no rain rides in, with a high of 57. Payson schools will spend $80,000 on a system to track students on the buses, trail builders have finished a five-mile mountain bike loop below the Highline a month early, the Chamber’s Lunch &amp; Learn meets in Payson at 11:30 AM, and a free film of A Christmas Carol lights the Elks Theatre in Prescott at 7:00 PM — all of it stands inside, friend of the Hearth.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-16-page-1-r1-14f8bbd8.png" alt="Page 1 of the Wednesday, December 16, 2026 edition">
+          <img src="scroll-2026-12-16-page-2-r1-dae3d46d.png" alt="Page 2 of the Wednesday, December 16, 2026 edition">
+          <img src="scroll-2026-12-16-page-3-r1-2395dd87.png" alt="Page 3 of the Wednesday, December 16, 2026 edition">
+          <img src="scroll-2026-12-16-page-4-r1-e1bda6a0.png" alt="Page 4 of the Wednesday, December 16, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-15" hidden aria-labelledby="edition-title-2026-12-15">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 15</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3620,6 +3645,10 @@ body { font-family: Georgia, "Times New Roman", serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-16': {
+            element: document.getElementById('edition-2026-12-16'),
+            title: 'December 16, 2026 — The Payson Morning Scroll'
+          },
                                 '#edition-2026-12-15': {
             element: document.getElementById('edition-2026-12-15'),
             title: 'December 15, 2026 — The Payson Morning Scroll'
