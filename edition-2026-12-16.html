@@ -288,10 +288,12 @@
 
 <style>
 /* The web page's screen sheet (2026-10-26): how the paper sits on a
-   screen — a parchment sheet at the paper's own width on a darker
-   ground; on narrow screens the sheet fills the screen and the
-   story's two columns flow as one. The paper's own styles above lay
-   out its parts; nothing here changes a word or hides a part. */
+   screen — a parchment sheet on a darker ground; since the width
+   round of 2026-12-16 the sheet runs the full width the device
+   allows (the printed paper keeps its own 8.5in sheet — this sheet
+   is screen only); on narrow screens the sheet fills the screen and
+   the story's two columns flow as one. The paper's own styles above
+   lay out its parts; nothing here changes a word or hides a part. */
 html { background: #a08c62; }
 body { max-width: none; margin: 0; padding: 0.32in 0.5in 0.55in;
        background: #f2e6c2; box-shadow: 0 2px 18px rgba(40,28,8,.5); }
@@ -302,6 +304,32 @@ img { max-width: 100%; }
    stands under the windsock instead — where the paper's own design
    note puts it — inside the cell at every width. */
 .wxpics .wxmph { display: block; margin: 1px 0 0 0; }
+/* The tighten round (2026-12-16, the admin's order): on a wide
+   screen the paper's print widths left the parts of a box standing
+   far apart with empty stretch between them — the weather box
+   first: its picture and caption in a narrow column at the left,
+   its words floating in the middle of a wide cell, its moon column
+   pinned to the far edge. On screen the parts of a box stand close
+   together instead: the weather row packs its picture, its words,
+   and its moon column side by side at the top; each By the Hours
+   block groups its words and its pictures together at its middle;
+   the merchant box's two word columns take shares of the width so
+   they end nearer the same depth; and the closing advertisement
+   box hugs its own words and picture instead of standing at the
+   printed page's leftover height. Narrow screens keep the stacked
+   flow below, untouched, and print keeps the paper's own layout —
+   this sheet is screen only, as it has always been. */
+.fillerad { height: auto !important; }
+@media (min-width: 701px) {
+  .wxrow1 { display: flex; align-items: flex-start; gap: 16px; }
+  .weather .wimg { display: block; flex: 0 0 1.8in; width: 1.8in;
+    padding-right: 0; }
+  .weather .wbody { display: block; flex: 0 1 auto; text-align: left; }
+  .weather .wquote { display: block; flex: 0 1 1.55in; }
+  .weather .wmoons { display: block; flex: 0 1 1.55in; }
+  .wxmain { width: auto; margin: 0 auto; }
+  .mcols td.mtext1 { width: 40%; }
+}
 @media (max-width: 700px) {
   body { margin: 0; padding: 10px 12px 22px; }
   .masthead .nameplate { font-size: 20pt; letter-spacing: 1px; }
