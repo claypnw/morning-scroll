@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — Yard & Estate Sales</title>
+<style>
+  /* The Journal help's dress, carried whole (the model, 2026-12-13):
+     dark ground, gold headings, Georgia serif — internal fonts only,
+     no outside font is called by any draft in this run. */
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background-color:#1d130a;background-image:radial-gradient(ellipse 65% 42% at 12% 6%,rgba(232,179,75,.07),rgba(0,0,0,0) 70%),radial-gradient(ellipse 55% 38% at 88% 20%,rgba(143,128,104,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse 75% 52% at 50% 98%,rgba(84,45,27,.10),rgba(0,0,0,0) 70%);color:#f3e5c3;font-family:Georgia,'Times New Roman',serif;
+    max-width:720px;margin:0 auto;padding:64px 12px 12px;
+    min-height:100vh;min-height:100dvh;
+  }
+  body>*{margin:0 0 12px}
+  body>*:last-child{margin-bottom:0}
+  h1{margin:0;text-align:center;font-size:32px;color:#e8b34b;letter-spacing:2px;font-variant:small-caps;border-bottom:3px double #6b5320;padding-bottom:8px}
+  .sub{margin:0;text-align:center;font-size:16px;color:#c9b18a;font-style:italic}
+  h2{
+    margin:22px 0 10px;font-size:23px;color:#e8b34b;font-weight:normal;
+    border-bottom:3px double #6b5320;padding-bottom:4px;
+    font-variant:small-caps;letter-spacing:1px;
+  }
+  h3{margin:16px 0 6px;font-size:19px;color:#ffe9b0;font-weight:normal;font-variant:small-caps;letter-spacing:.5px}
+  p,li{font-size:17px;line-height:1.5}
+  p{margin:0 0 10px}
+  ul,ol{margin:0 0 10px;padding-left:24px}
+  li{margin:0 0 6px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:#2e2013;color:#f3e5c3;text-decoration:none;
+    border:2px solid #6b5320;border-radius:10px;
+    padding:12px;font-size:18px;line-height:1.2;min-height:50px;width:100%;
+    font-family:inherit;cursor:pointer;
+    box-shadow:inset 0 1px 0 rgba(255,233,176,.16),2px 3px 0 rgba(0,0,0,.35);
+  }
+  .menu-back{position:fixed;top:10px;left:10px;z-index:60;
+    display:inline-block;padding:8px 14px;color:#e8b64c;
+    background:rgba(24,15,9,.88);border:2px solid #8f8068;
+    border-radius:10px;font-family:Georgia,'Times New Roman',serif;
+    font-weight:700;font-size:11pt;text-decoration:none}
+  @media print{.menu-back{display:none}}
+  .note{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;font-size:16px;line-height:1.45;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .note>*{margin:0 0 10px}
+  .note>*:last-child{margin-bottom:0}
+  .note p,.note li{font-size:16px}
+  .stuck{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;
+    padding:12px 14px;margin:14px 0;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .stuck h3{margin:0 0 8px;color:#e8b34b}
+  .stuck p{font-size:16px}
+  .stuck p:last-child{margin-bottom:0}
+  .flowbox{
+    border:2px solid #6b5320;border-radius:10px;background:#2e2013;
+    padding:12px 14px;text-align:center;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .flowbox .fname{font-size:20px;color:#ffe9b0}
+  .flowbox .fwhat{font-size:15px;color:#c9b18a;margin-top:2px}
+  .flowarrow{text-align:center;font-size:20px;color:#e8b34b;line-height:1.1;margin:2px 0}
+  .flowback{text-align:center;font-size:14px;color:#c9b18a;margin:2px 0 6px}
+  .indexbox{
+    background:#241a12;border:2px solid #6b5320;border-radius:10px;padding:12px 14px;
+    box-shadow:3px 4px 0 rgba(0,0,0,.35);
+  }
+  .indexbox p{margin:0 0 6px}
+  .indexbox p:last-child{margin-bottom:0}
+  .indexbox a{color:#ffe9b0}
+  .foot{margin:0;text-align:center;font-size:14px;color:#8a744e;font-style:italic}
+  /* THE HELP TAB (the standing drawing, carried whole): the one
+     Band-Aid mark of help. On a draft it marks the page as help and
+     leads back to the draft's own parts list. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:44px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:block;position:relative;width:38px;height:18px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:9px;background-color:#d9a05f;
+    background-image:radial-gradient(circle at center,#b57e3e 1.3px,rgba(0,0,0,0) 1.5px);
+    background-size:8px 8px;background-position:center;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+  }
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
+  }
+</style>
+</head>
+<body>
+  <a class="menu-back" href="https://morning-scroll-53x.pages.dev/yard-sales.html">&larr; Back</a>
+  <a class="mh-help-tab" href="#parts" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
+
+  <h1>Help</h1>
+  <p class="sub">Stuck, or need a hand? The answers stand here.</p>
+
+  <div class="indexbox" id="parts">
+    <p><b>The parts of this help:</b></p>
+    <p><a href="#road">The sheet at a glance</a></p>
+    <p><a href="#reading">Reading the sheet</a></p>
+    <p><a href="#words">Words we use</a></p>
+    <p><a href="#host">Still stuck?</a></p>
+    <p><b>Find your trouble.</b> Tap a line, and you land on its answer.</p>
+    <p><a href="#q-road-reading">The sheet stays at Reading the list.</a></p>
+    <p><a href="#q-reading-over">A sale I drove to is over.</a></p>
+    <p><a href="#q-reading-none">No sales stand near me.</a></p>
+  </div>
+
+  <h2 id="road">The Sheet at a Glance</h2>
+  <p>Yard &amp; Estate Sales of the Holds is one sheet. It lists the week's garage sales, yard sales, and estate sales around the Holds. The list is read fresh each time this page opens, so what stands here is the newest word the Hearth has.</p>
+  <div class="flowbox"><div class="fname">The Sales</div><div class="fwhat">Each sale with its address, its dates and hours, and what is being sold.</div></div>
+  <p class="flowback">&#8617; The Back button leads back to the sheet itself.</p>
+  <div class="stuck">
+    <h3>If you are stuck — The Sheet at a Glance</h3>
+    <p id="q-road-reading"><b>The sheet stays at Reading the list.</b> The list is brought in fresh each time the page opens, and that takes a moment. Wait a little. If it still does not stand, the tablet may have lost the internet — tell your host.</p>
+  </div>
+
+  <h2 id="reading">Reading the Sheet</h2>
+  <p>Each sale on the sheet tells the same things:</p>
+  <ul>
+    <li>Its <b>address</b>, with its town named in it.</li>
+    <li>Its <b>dates and hours</b>: the days it runs, and the times of day.</li>
+    <li>Its <b>details</b>: what is being sold, in the seller's own telling — dishes, tools, furniture, and the like.</li>
+  </ul>
+  <p>Read a sale's dates before you set out. A sale that ran last week does not stand on the sheet now, and a sale on it may run one day or several.</p>
+  <p>The sheet is a listing, not a promise. The Hearth gathers the sales from where they are posted. A seller can change a sale's hours, or end it, without the sheet hearing of it.</p>
+  <div class="stuck">
+    <h3>If you are stuck — Reading the Sheet</h3>
+    <p id="q-reading-over"><b>A sale I drove to is over.</b> Check the sale's dates and hours on the sheet before you set out — they stand on its line. If you went inside its hours and found it done, the seller ended it early. Tell your host which sale it was, and he can note it.</p>
+    <p id="q-reading-none"><b>No sales stand near me.</b> The sheet covers the whole of the Holds, and some weeks are thin in one town and full in another. The address on each sale names its town, so you can see at a glance which sales stand near. Look again later in the week — new sales are added as they are posted.</p>
+  </div>
+
+  <h2 id="words">Words We Use</h2>
+  <ul>
+    <li><b>Estate sale</b> — a sale of a household's goods, often the whole house at once, when a home is being emptied.</li>
+    <li><b>Sheet</b> — this page: one list of the week's sales.</li>
+    <li><b>Hold</b> — a town and the country round it. Payson is a hold.</li>
+  </ul>
+
+  <h2 id="host">Still Stuck? Ask Thy Host</h2>
+  <p>If this help does not hold your answer, ask your host at the Hearth, face to face. He knows the week's sales, and he can put the sheet on the screen for you.</p>
+
+  <a class="mh-help-footlink" href="#parts">help</a>
+  <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
+</body>
+</html>
