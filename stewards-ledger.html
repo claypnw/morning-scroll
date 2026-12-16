@@ -61,8 +61,7 @@
 <style>
   /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
      help — tan plaster, brown edge, dotted, turned -20 degrees,
-     with the word help written on the bandage itself. The whole
-     bandage is the button: a tap anywhere on it opens help. */
+     pale pad, over the words in the dark chip. */
   .mh-help-tab{
     position:fixed;right:0;top:36%;width:44px;z-index:45;
     text-align:center;text-decoration:none;
@@ -75,11 +74,20 @@
     background-size:8px 8px;background-position:center;
     transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
   }
-  .mh-help-onband{
-    display:block;position:absolute;left:50%;top:50%;
-    transform:translate(-50%,-52%);
-    font-size:10px;font-weight:bold;letter-spacing:.3px;line-height:1;
-    color:#4a2a0e;white-space:nowrap;
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
   }
 
   /* The wide test copy (Clay's order, 2026-12-16): the text runs the
@@ -114,19 +122,19 @@
      (localStorage), and read back on every later visit. */
   .termbox [hidden] { display:none !important; }
   .termbox .maint-btn { display:block; width:100%; font:inherit; font-size:.85rem;
-    color:var(--muted); background:transparent; border:1px dashed var(--rule);
-    border-radius:8px; padding:5px 9px; margin:2px 0 8px; cursor:pointer; }
-  .termbox .maint-btn:hover { color:var(--ink); border-color:var(--gold); }
+    color:#fff; background:#542d1b; border:2px solid #2f1a12;
+    border-radius:9px; padding:11px 18px; min-height:50px; font-weight:700; margin:2px 0 8px; cursor:pointer; }
+  .termbox .maint-btn:hover { background:#6a3d24; }
   .termbox .mrow { display:flex; gap:6px; align-items:stretch; margin:0 0 6px; }
   .termbox .mrow .term { flex:1 1 auto; margin:0; }
   .termbox .tname { flex:1 1 auto; font-size:.92rem; color:var(--ink);
     background:#fff8e6; border:1px solid var(--rule); border-radius:8px;
     padding:6px 9px; }
   .termbox .tname .n { color:var(--muted); font-weight:600; }
-  .termbox .mini { flex:0 0 auto; font:inherit; font-size:.8rem; color:var(--ink);
-    background:#fff8e6; border:1px solid var(--rule); border-radius:8px;
-    padding:6px 8px; cursor:pointer; }
-  .termbox .mini:hover { border-color:var(--gold); }
+  .termbox .mini { flex:0 0 auto; font:inherit; font-size:.8rem; color:#fff;
+    background:#542d1b; border:2px solid #2f1a12; border-radius:9px;
+    padding:11px 18px; min-height:50px; font-weight:700; cursor:pointer; }
+  .termbox .mini:hover { background:#6a3d24; }
   .termbox h3 { font-family:Georgia,serif; font-size:.98rem; color:#3a2c18;
     margin:14px 0 6px; border-bottom:1px solid var(--rule); padding-bottom:3px; }
   .termbox .addrow { display:flex; gap:6px; margin:0 0 6px; }
@@ -142,7 +150,7 @@
 </style>
 </head>
 <body>
-  <a class="mh-help-tab" href="help-ledger.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="mh-help-tab" href="help-ledger.html" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
 
 <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
 <div class="day-pick">
@@ -594,5 +602,6 @@
   }).catch(showReadError);
 })();
 </script>
+  <a class="mh-help-footlink" href="help-ledger.html">Help — stuck? Need a hand?</a>
 </body>
 </html>
