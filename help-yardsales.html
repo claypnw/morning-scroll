@@ -11,21 +11,20 @@
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{
-    background-color:#1d130a;background-image:radial-gradient(ellipse 65% 42% at 12% 6%,rgba(232,179,75,.07),rgba(0,0,0,0) 70%),radial-gradient(ellipse 55% 38% at 88% 20%,rgba(143,128,104,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse 75% 52% at 50% 98%,rgba(84,45,27,.10),rgba(0,0,0,0) 70%);color:#f3e5c3;font-family:Arial,sans-serif;
-    max-width:none;margin:0 auto;padding:64px 12px 12px;
+    background-color:#1d130a;background-image:radial-gradient(ellipse 65% 42% at 12% 6%,rgba(232,179,75,.07),rgba(0,0,0,0) 70%),radial-gradient(ellipse 55% 38% at 88% 20%,rgba(143,128,104,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse 75% 52% at 50% 98%,rgba(84,45,27,.10),rgba(0,0,0,0) 70%);color:#f3e5c3;font-family:Georgia,'Times New Roman',serif;
+    max-width:720px;margin:0 auto;padding:64px 12px 12px;
     min-height:100vh;min-height:100dvh;
   }
   body>*{margin:0 0 12px}
   body>*:last-child{margin-bottom:0}
-  h1{font-family:Georgia,'Times New Roman',serif;margin:0;text-align:center;font-size:32px;color:#e8b34b;letter-spacing:2px;font-variant:small-caps;border-bottom:3px double #6b5320;padding-bottom:8px}
+  h1{margin:0;text-align:center;font-size:32px;color:#e8b34b;letter-spacing:2px;font-variant:small-caps;border-bottom:3px double #6b5320;padding-bottom:8px}
   .sub{margin:0;text-align:center;font-size:16px;color:#c9b18a;font-style:italic}
   h2{
-    font-family:Georgia,'Times New Roman',serif;
     margin:22px 0 10px;font-size:23px;color:#e8b34b;font-weight:normal;
     border-bottom:3px double #6b5320;padding-bottom:4px;
     font-variant:small-caps;letter-spacing:1px;
   }
-  h3{font-family:Georgia,'Times New Roman',serif;margin:16px 0 6px;font-size:19px;color:#ffe9b0;font-weight:normal;font-variant:small-caps;letter-spacing:.5px}
+  h3{margin:16px 0 6px;font-size:19px;color:#ffe9b0;font-weight:normal;font-variant:small-caps;letter-spacing:.5px}
   p,li{font-size:17px;line-height:1.5}
   p{margin:0 0 10px}
   ul,ol{margin:0 0 10px;padding-left:24px}
@@ -77,10 +76,9 @@
   .indexbox p:last-child{margin-bottom:0}
   .indexbox a{color:#ffe9b0}
   .foot{margin:0;text-align:center;font-size:14px;color:#8a744e;font-style:italic}
-  /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
-     help — tan plaster, brown edge, dotted, turned -20 degrees,
-     with the word help written on the bandage itself. The whole
-     bandage is the button: a tap anywhere on it opens help. */
+  /* THE HELP TAB (the standing drawing, carried whole): the one
+     Band-Aid mark of help. On a draft it marks the page as help and
+     leads back to the draft's own parts list. */
   .mh-help-tab{
     position:fixed;right:0;top:36%;width:44px;z-index:45;
     text-align:center;text-decoration:none;
@@ -93,17 +91,26 @@
     background-size:8px 8px;background-position:center;
     transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
   }
-  .mh-help-onband{
-    display:block;position:absolute;left:50%;top:50%;
-    transform:translate(-50%,-52%);
-    font-size:10px;font-weight:bold;letter-spacing:.3px;line-height:1;
-    color:#4a2a0e;white-space:nowrap;
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
   }
 </style>
 </head>
 <body>
   <a class="menu-back" href="https://morning-scroll-53x.pages.dev/yard-sales.html">&larr; Back</a>
-  <a class="mh-help-tab" href="#parts" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="mh-help-tab" href="#parts" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
 
   <h1>Help</h1>
   <p class="sub">Stuck, or need a hand? The answers stand here.</p>
@@ -154,6 +161,7 @@
   <h2 id="host">Still Stuck? Ask Thy Host</h2>
   <p>If this help does not hold your answer, ask your host at the Hearth, face to face. He knows the week's sales, and he can put the sheet on the screen for you.</p>
 
+  <a class="mh-help-footlink" href="#parts">help</a>
   <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
 </body>
 </html>
