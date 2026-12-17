@@ -59,7 +59,7 @@
   @media print { .day-pick { display:none; } }
 </style>
 <style>
-  /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
+/* THE HELP TAB (the standing drawing): the one Band-Aid mark of
      help — tan plaster, brown edge, dotted, turned -20 degrees,
      with the word help written on the bandage itself. The whole
      bandage is the button: a tap anywhere on it opens help. */
@@ -140,6 +140,27 @@
   }
   @media print { .termbox { display:none; } }
 </style>
+<style>
+/* THE TERM-STEPPING BAR (Clay's order, 2026-12-16): when a term is
+   picked in the term box, this bar stands at the top of the page and
+   stays there while the page scrolls. It names the term, shows the
+   count of the use he stands on ("3 of 34"), and carries Back and
+   Next buttons that jump the page from use to use. It stands in the
+   flow at the top, so it pushes the page down and hides nothing. */
+  .termbar { position:sticky; top:8px; z-index:55;
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    background:#fff8e6; border:1px solid var(--gold); border-radius:10px;
+    padding:8px 14px; margin:0 0 14px; }
+  .termbar[hidden] { display:none !important; }
+  .termbar .tb-name { font-family:Georgia,serif; font-weight:700; font-size:1rem; color:#3a2c18; }
+  .termbar .tb-count { font-size:.92rem; color:#5a4a28; font-weight:600; }
+  .termbar .tb-btn { font:inherit; font-size:.9rem; font-weight:700; color:#fff;
+    background:#542d1b; border:2px solid #2f1a12; border-radius:9px;
+    padding:11px 18px; min-height:50px; cursor:pointer; }
+  .termbar .tb-btn:hover { background:#6a3d24; }
+  mark.term-hit.now { background:#ff9f1c; outline:2px solid #8a6a2a; outline-offset:1px; font-weight:700; }
+  @media print { .termbar { display:none; } }
+</style>
 </head>
 <body>
   <a class="mh-help-tab" href="help-ledger.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
@@ -148,6 +169,12 @@
 <div class="day-pick">
   <label for="ledger-day">Day:</label>
   <select id="ledger-day" aria-label="Choose a day of the Ledger"></select>
+</div>
+<div class="termbar" id="term-bar" hidden>
+  <span class="tb-name" id="term-bar-name"></span>
+  <span class="tb-count" id="term-bar-count" aria-live="polite"></span>
+  <button type="button" class="tb-btn" id="term-bar-back">Back</button>
+  <button type="button" class="tb-btn" id="term-bar-next">Next</button>
 </div>
 <div class="layout">
 <aside class="termbox" id="term-box" aria-label="Search terms">
@@ -314,10 +341,81 @@
     watch();
   }
   var obs = new MutationObserver(function () {
-    if (activeTerm) applyHits();
+    if (activeTerm) { applyHits(); barSync(); }
   });
   function watch() { obs.observe(contentEl, { childList: true, subtree: true }); }
   watch();
+
+  /* ---------- Term-stepping bar (2026-12-16) ----------
+     When a term is picked, the bar at the top of the page shows:
+     the term's name, the count of the use he stands on ("3 of 34"),
+     and Back and Next buttons. A step jumps the page straight to
+     that use and moves the strong mark to it; stepping past either
+     end wraps to the other end. Clearing the term takes the bar
+     away. The marks themselves are made by applyHits above; this
+     code only follows them as they stand and as more of the
+     edition renders. */
+  var barEl = document.getElementById('term-bar');
+  var barNameEl = document.getElementById('term-bar-name');
+  var barCountEl = document.getElementById('term-bar-count');
+  var hitIdx = -1;
+  var hitMark = null;
+  var wantFirst = false;
+
+  function hitMarks() { return contentEl.querySelectorAll('mark.term-hit'); }
+  function setHit(idx, marks, jump) {
+    if (hitMark) hitMark.classList.remove('now');
+    hitIdx = idx;
+    hitMark = marks[idx];
+    if (hitMark) {
+      hitMark.classList.add('now');
+      if (barCountEl) barCountEl.textContent = (idx + 1) + ' of ' + marks.length;
+      if (jump && hitMark.scrollIntoView) {
+        try { hitMark.scrollIntoView({ block: 'center' }); } catch (e) {}
+      }
+    }
+  }
+  function barSync() {
+    if (!barEl) return;
+    if (!activeTerm) {
+      barEl.hidden = true;
+      hitIdx = -1; hitMark = null; wantFirst = false;
+      return;
+    }
+    barEl.hidden = false;
+    if (barNameEl) barNameEl.textContent = activeTerm;
+    var marks = hitMarks();
+    if (!marks.length) {
+      if (barCountEl) barCountEl.textContent = '0 of ' + countIn(curText, activeTerm);
+      return;
+    }
+    var idx = -1;
+    if (hitMark && !wantFirst) {
+      for (var i = 0; i < marks.length; i++) if (marks[i] === hitMark) { idx = i; break; }
+    }
+    if (idx >= 0) {
+      hitIdx = idx;
+      if (barCountEl) barCountEl.textContent = (idx + 1) + ' of ' + marks.length;
+    } else {
+      setHit(0, marks, wantFirst);
+      wantFirst = false;
+    }
+  }
+  function stepHit(dir) {
+    var marks = hitMarks();
+    if (!marks.length) return;
+    var idx = -1;
+    if (hitMark) {
+      for (var i = 0; i < marks.length; i++) if (marks[i] === hitMark) { idx = i; break; }
+    }
+    if (idx < 0) idx = dir > 0 ? 0 : marks.length - 1;
+    else idx = (idx + dir + marks.length) % marks.length;
+    setHit(idx, marks, true);
+  }
+  var barBackBtn = document.getElementById('term-bar-back');
+  var barNextBtn = document.getElementById('term-bar-next');
+  if (barBackBtn) barBackBtn.addEventListener('click', function () { stepHit(-1); });
+  if (barNextBtn) barNextBtn.addEventListener('click', function () { stepHit(1); });
 
   /* ---------- Term maintenance (2026-12-16, second round) ----------
      The box's standing list rides in the bundle. The Admin's own
@@ -398,14 +496,16 @@
   }
   function toggleTerm(term) {
     if (activeTerm === term) { activeTerm = ''; clearHits(); }
-    else { clearHits(); activeTerm = term; applyHits(); }
+    else { clearHits(); activeTerm = term; wantFirst = true; applyHits(); }
     renderTermList();
+    barSync();
   }
   function takeOut(term) {
     if (activeTerm === term) { activeTerm = ''; clearHits(); }
     if (!inList(keep.out, term)) keep.out.push(term);
     saveKeep();
     renderTermList();
+    barSync();
   }
   function putBack(name) {
     keep.out = keep.out.filter(function (x) { return !sameTerm(x, name); });
@@ -532,6 +632,7 @@
     blocks = ed.blocks || [];
     curText = plainText(blocks.join(' '));
     renderTermList();
+    barSync();
     if (!blocks.length) { showReadError(); return; }
     renderMore(my);
     var h = (window.location.hash || '').match(/^#term=(.+)$/);
@@ -541,8 +642,10 @@
         if (shown >= blocks.length) {
           window.clearInterval(iv);
           activeTerm = want;
+          wantFirst = true;
           applyHits();
           renderTermList();
+          barSync();
         }
       }, 120);
     }
