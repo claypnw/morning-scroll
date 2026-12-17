@@ -10,7 +10,7 @@
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f2e6c2" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#241a10" media="(prefers-color-scheme: dark)" />
-  <title>Morning Scroll Archive</title>
+  <title>The Morning Scroll Archive</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -4628,7 +4628,7 @@ body { font-family: Georgia, "Times New Roman", serif; }
         Object.keys(editions).forEach(function (hash) {
           editions[hash].element.hidden = editions[hash] !== selected;
         });
-        document.title = selected ? (selected.title || 'Morning Scroll Archive') : 'Morning Scroll Archive';
+        document.title = selected ? (selected.title || 'The Morning Scroll Archive') : 'The Morning Scroll Archive';
         zoomControllers.forEach(function (controller) { controller.reset(); });
         window.scrollTo(0, 0);
       }
