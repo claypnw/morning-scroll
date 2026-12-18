@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sales": [
+  {
+   "kind": "Yard Sale",
+   "title": "Huge Yard Sale",
+   "dates": "Fri-Sun, Dec 18-20, 2026 · 9:00 AM – 2:00 PM",
+   "date_start": "2026-12-18",
+   "date_end": "2026-12-20",
+   "address": "(No street address given — see listing link below)",
+   "hours": "9am - 2pm",
+   "details": "Huge Yard Sale - This Friday, Saturday & Sunday\n$1 - 85541\n\nDiverse collection of items available including vintage knick-knacks, vintage Christmas decor, glass, vases, shoes, toys, and home decor. Sale runs from 9:00 AM to 2:00 PM. Everything is priced to sell.\n\nThe sale flyer (second group post, by Toni Salem) adds: everything must go, great deals priced to sell; vintage knick-knacks, vintage Christmas, glass & vases, clothes, shoes, books, toys, decor. Follow the arrows!",
+   "notes": "Posted in the Facebook group \"Payson, AZ Online yardsale\" on 2026-12-17 (main post 3524017301118370; flyer post 3524009774452456 by Toni Salem). No street address is given in either post — the flyer's location line stands as the template placeholder \"[INSERT YOUR ADDRESS HERE]\". Comments on the main post say there will be signs off Highway 87 and Highway 260, then arrows leading to the sale, and that the sale is also listed on KMOG. \"This Friday, Saturday & Sunday\" is read from the Thursday 2026-12-17 post date: Fri Dec 18, Sat Dec 19, Sun Dec 20, 2026.",
+   "link": "https://facebook.com/groups/188254348028032/permalink/3524017301118370/?sale_post_id=3524017301118370",
+   "link_label": "Facebook group listing",
+   "section": "today"
+  },
   {
    "address": "901 S Mud Springs Rd, Payson, AZ",
    "date_end": "2026-12-19",
