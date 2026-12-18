@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-18",
+ "dateline": "Friday, December 18, 2026",
+ "weather": {
+  "high": 61,
+  "low": 38,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:25 AM",
+  "sunset": "5:18 PM",
+  "tomorrow": "Overcast, 62/40",
+  "wind": "8 mph",
+  "feels": 55,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, a steady breeze, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 42,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 1,
+   "wind_direction": 120,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 56,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 5,
+   "wind_direction": 108,
+   "sock": "half"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 55,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 41,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 45,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 15,
+   "sock": "limp"
+  }
+ ],
+ "headline": "Library Doors Swing Wide for the Youngest Bards of the Hold",
+ "lead": "Hail, wayfarer, and a bright Fredas morning to you — the sun rides clear over the Rim, the air turns cool and clean to a high of 61, and no rain travels with it, by the Nine. The libraries hold the day: a Kids’ Christmas Party at 10:30 AM in Pine and Holiday Crafts at 11:00 AM in Payson, with handbells ringing in Prescott this afternoon. Christmas week stands mapped inside too — carolers on Monday, the great stone bridge open on Christmas Eve, and tree permits while they last — so take up your mug and read on, friend of the Hearth.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-18/hero.jpg",
+ "hero_caption": "Young makers fill the library hall with ornaments, wreaths, and Christmas cheer this morning.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-18/weather.jpg",
+ "weather_caption": "Maevy chases a butterfly in the sunshine while Gandy sleeps through the whole hunt.",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Holiday Crafts</b></a> — Friday, Dec. 18, 11:00 AM, at the Payson Public Library, 328 N. McLane Rd., Payson. Hands go busy with wooden ornaments, a Christmas card wreath, finger-knit wreaths, and snow globes, all free and easy for kids to join. It is the kind of morning a grandparent and a small maker remember all season. These craft days run today and tomorrow, Saturday, Dec. 19, so a family that misses one still gets the other. Check with the library before you go, as times can change.",
+    "<a href=\"https://rimcountryinsider.com/winter-break-with-kids-payson/\"><b>Payson Ice Rink Skating</b></a> — Friday, Dec. 18, at the Payson Ice Rink, near Julia Randall Elementary on West Main Street, Payson. The town’s outdoor rink stands open for the season, Dec. 13 to Jan. 10, with 50-minute skating sessions at $10. Blades on ice under the pines make a fine Fredas outing for guests and Valley Dwellers alike. Dress warm, hold the rail without shame, and cheer the brave. Session times can shift, so check before you set out."
+   ]
+  },
+  {
+   "town": "Pine-Strawberry",
+   "items": [
+    "<a href=\"https://rimcountrylifestyle.com/this-week-in-rim-country-december-7-20-2026/\"><b>Kids’ Christmas Party</b></a> — Friday, Dec. 18, 10:30 AM, at the Isabelle Hunt Memorial Library, 6124 Randall Pl., Pine. A Christmas party sized for the smallest guests of the Hold, with an ornament party in the offing and small-town library fun all through it. Pine and Strawberry families stand close to home for this one, and the price of cheer is only the ride over. Bring the young ones early so no one misses the start. Check with the library before you go, as times can change."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.signalsaz.com/articles/events-for-prescott-valley-and-beyond-december-18th-19th-and-20th/\"><b>Third Friday Chamber Music</b></a> — Friday, Dec. 18, 3:00 PM to 4:00 PM, in Prescott. This month the series brings the Prescott Handbell Choir under the direction of Jim Klein, local chamber musicians and guests ringing in the season together. An hour of handbells on a Fredas afternoon suits any traveler already bound for the courthouse town. Come a little early and settle in before the first ring. Check the listing before you go, as times can change."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Sat, Dec. 19",
+   "items": [
+    "<b>A Victorian Christmas at Fort Verde</b> — Saturday, Dec. 19, 10:00 AM to 8:00 PM, Fort Verde State Historic Park, 125 E. Hollamon St., Camp Verde (full write-up ran Dec. 17; nothing has changed).",
+    "<b>Wreaths Across America</b> — Saturday, Dec. 19, 11:00 AM, Veterans Memorial in Green Valley Park, Payson (full write-up ran Dec. 17; nothing has changed).",
+    "<b>Christmas Parade</b> — Saturday, Dec. 19, 11:00 AM, from 5079 Hwy. 87, Strawberry (full write-up ran Dec. 17; nothing has changed).",
+    "<a href=\"https://www.azarchsoc.org/RimCountry\"><b>Rock Art Conservation Talk</b></a> — Saturday, Dec. 19, 10:00 AM, at the Payson Public Library, 328 N. McLane Rd., Payson. The Rim Country Chapter of the Arizona Archaeological Society hears Chris Loendorf on rock art conservation efforts in the Gila River Indian Community. The chapter meets on the third Saturday morning of the month, and old stones have long memories worth hearing about. Anyone with a love of the Rim’s deep past will find good company here. Arrive a little early for a seat.",
+    "<a href=\"https://martindebokay.com/blog/prescotts-december-after-the-courthouse-lighting-weekend-by-weekend\"><b>Frost Fest</b></a> — Saturday, Dec. 19, 3:00 PM to 9:00 PM, at Ken Lindley Field, 702 E. Gurley St., Prescott. The City of Prescott’s free Frost Fest closes the season on a ballfield, an evening gathering for families in the courthouse town. It pairs well with the WildLights Holiday Cheers night at the heritage zoo the same evening. Two merry stops stand in one town, so plan which one gets your full night. Check the city’s special events page before you go."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 21",
+   "items": [
+    "<b>Christmas Star Carolers</b> — Monday, Dec. 21, 5:00 PM, Payson Public Library, 328 N. McLane Rd., Payson (full write-up ran Dec. 17; nothing has changed).",
+    "<b>Holiday Giveback</b> — Monday, Dec. 21, 1:00 PM, Main Street, Payson (full write-up ran Dec. 17; nothing has changed)."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 24",
+   "items": [
+    "<a href=\"https://rimcountryinsider.com/winter-break-with-kids-payson/\"><b>Tonto Natural Bridge on Christmas Eve</b></a> — Thursday, Dec. 24, 9:00 AM to 2:00 PM, at Tonto Natural Bridge State Park, near Pine. The great stone bridge keeps short Christmas Eve hours, then closes on Friday, Dec. 25, so Christmas Eve morning is the week’s one sure window. A family wanting the viewpoints and the cool air under the Rim should go early in that window. Many businesses close or shorten hours on Christmas, so call ahead for any other stop. Dress for a cool, bright walk.",
+    "<a href=\"https://rimcountryinsider.com/winter-break-with-kids-payson/\"><b>Christmas Tree Permits</b></a> — through Thursday, Dec. 31, in the Tonto National Forest. A family still wanting its own tree can cut one with a $15 permit from Recreation.gov, for cutting in the Payson and Pleasant Valley ranger districts. Fourth graders get theirs free with an Every Kid Outdoors pass. The permit season ends with the year, so the days left are few. Read the permit’s own rules before the saw comes out."
+   ]
+  }
+ ],
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Kids’ Christmas Party Today in Pine, Holiday Crafts in Payson Today and Tomorrow",
+  "author": "muggy",
+  "text": "PINE — A Kids’ Christmas Party stands today, Friday, December 18, at 10:30 AM at the Isabelle Hunt Memorial Library, 6124 Randall Place in Pine.\n\nThe Rim Country events list calls it a Christmas party, then an ornament party, and calls it small-town library fun for the kids.\n\nIn Payson, Holiday Crafts stand at the Payson Public Library, 328 North McLane Road, at 11 AM today and tomorrow, Saturday, December 19. The list names wooden ornaments, a Christmas card wreath, finger-knit wreaths and snow globes, and calls them free and easy with kids.\n\nTimes can change, so check with the library before you go.\n\nPAYSON — The Christmas Star Carolers sing at the Payson Public Library on Monday, December 21, at 5 PM.\n\nUp the road, Tonto Natural Bridge State Park is open on Thursday, December 24, from 9 AM to 2 PM, and closed on Friday, December 25. The Rim Country winter break guide adds that many businesses close or shorten hours on Christmas, so call ahead.\n\nA family still wanting its own tree can cut one in the Tonto National Forest: permits are $15 on Recreation.gov for cutting in the Payson and Pleasant Valley ranger districts through December 31, and fourth graders get theirs free with an Every Kid Outdoors pass.",
+  "details": "Rim Country Lifestyle, This Week in Rim Country: December 7 to 20, 2026, and Rim Country Insider, Winter Break with Kids in Payson & Rim Country (2026-27), checked against the Town of Payson, Arizona State Parks and Recreation.gov as those pages state. Times can change, so check with the organizer before you go.",
+  "why": "Both library parties stand today, the Payson crafts stand tomorrow as well, and Christmas week’s hours are set out plain — word a Rim Country family can use this morning."
+ },
+ "merchant": {
+  "name": "Sweetpeas Infusions Cafe",
+  "town": "Lakeside",
+  "blurb": "A White Mountain smoothie and coffee house pouring real-fruit blends like Berries A’more and Mango Tango alongside 100% Kona coffee — a little hearth-magic in the blender lets each cup carry a guest’s chosen add-in, so every drink lands just as ordered. Try a blended vanilla chai or a bright fruit smoothie first, and ask the keeper what suits you best.",
+  "review": "Guests praise the kind, knowing help and the delicious smoothies, and say they will be back — the balm and the infused sodas get warm words too.",
+  "review_src": "Online reviews, paraphrased",
+  "review_url": "http://www.sweetpeasinfusions.com/",
+  "website": "http://www.sweetpeasinfusions.com/",
+  "visit": "43 W. White Mountain Blvd., Lakeside, AZ. Open Friday 10:00 AM–4:30 PM, Saturday 10:00 AM–3:30 PM, Monday 10:00 AM–4:00 PM, Tuesday–Wednesday 10:00 AM–4:30 PM, Thursday 10:00 AM–12:30 PM. Phone (928) 933-2609. Inexpensive. Good to know: hours run short on Thursdays, so plan a morning stop.",
+  "why": "A bright, friendly smoothie stop on the Show Low road — just the thing to send guests toward after a morning among the White Mountain pines.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-18/merchant-sweetpeas-infusions-cafe.jpg",
+  "image_alt": "Engraving of a cozy timber-and-stone mountain cafe, with guests at wooden tables drinking fruit smoothies and coffee while the keeper blends bright fruit",
+  "image_cap": "Sweetpeas Infusions Cafe in Lakeside, as our court engraver imagines its bright welcome."
+ },
+ "tale": {
+  "title": "The Paper Chain That Chained Earl",
+  "text": "Jethro (the Mogollon Monster) woke with a grand plan: a paper chain, link by link, strung clear across the Hearth clearing to cheer the library parties. Henny (the Hearth’s plump chicken) inspected every link by standing on it, which slowed the work and improved it not at all.\n\nFlurry (a young ice-breathing dragon) offered to carry the far end across. He zigzagged true to form, landed in Mabel’s herb garden, and came back with the chain, three links of rosemary, and no apology. Mabel (a wood elf) sighed the sigh of a woman who has seen this exact morning before.\n\nThen Earl (an elk) walked under the sagging middle at the worst possible moment. The chain settled over his enormous antlers link by link, grand as a mayor’s necklace, and Earl — dignified as ever — simply stood there wearing it. Jethro declared him the best-decorated elk in the Hold. Earl has not taken it off yet. He says it is growing on him, which, given the rosemary, it may be.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-18/tale.jpg",
+  "image_alt": "Engraving of Jethro and Henny hanging a sagging paper chain between pines, with Flurry on a bench and Earl the elk wearing the chain over his antlers while Mabel holds a ladder",
+  "image_cap": "Earl wears the clearing’s finest paper chain, and wears it like a lord."
+ },
+ "rim": {
+  "title": "He Was HERE Ten Minutes Ago",
+  "text": "A miller down the river road swears it, and the ferryman swears it louder: the horn errand has moved west again. At dawn the ferry boat went out empty toward the far bank, and it came back the same way — empty but for wet boot prints ending mid-plank and a bench still warm, though no soul stood on either bank to board it.\n\nOn the ridge above the crossing, a horn sounded once, low and far, from a place where no horn hangs. The miller dropped his sack and ran — ten minutes, no more — and found the stone waymarker’s bench warm and the horn’s wrapping cloth gone west with the wind.\n\nMabel doesn’t believe a word of it. The Hold, as ever, arrived ten minutes late, and saw nothing but the prints, the bench, and each other’s wondering faces.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-18/rimstory.jpg",
+  "image_alt": "Engraving of an empty ferry raft returning at dawn with wet boot prints ending mid-plank, amazed onlookers on the bank, and a tiny distant hooded figure on a far ridge",
+  "image_cap": "The dawn boat came back empty again — but for the prints, and the warm bench."
+ }
+}
