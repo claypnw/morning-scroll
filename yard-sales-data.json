@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sales": [
+  {
+   "address": "901 S Mud Springs Rd, Payson, AZ",
+   "date_end": "2026-12-19",
+   "date_start": "2026-12-19",
+   "dates": "Sat, Dec 19, 2026 · 10:00 AM – 1:00 PM",
+   "details": "Moving Sale 12/19\n$1 - Payson, AZ\n\n1st of 2 moving sales. Mostly kitchen stuff this week. Next sale will be Jan 2nd.\n\n901 S Mud Springs Rd. 10am - 1pm",
+   "hours": "10am - 1pm",
+   "kind": "Moving Sale",
+   "link": "https://facebook.com/groups/188254348028032/permalink/3521138011406299/?sale_post_id=3521138011406299",
+   "link_label": "Facebook group listing",
+   "notes": "Posted in the Facebook group \"Payson, AZ Online yardsale\" on 2026-12-15. The second sale mentioned (Jan 2) is outside the two-week window and is not listed separately.",
+   "title": "Moving Sale 12/19",
+   "section": "today"
+  },
   {
    "kind": "Yard Sale",
    "title": "Huge Yard Sale",
@@ -14,20 +28,6 @@
    "link": "https://facebook.com/groups/188254348028032/permalink/3524017301118370/?sale_post_id=3524017301118370",
    "link_label": "Facebook group listing",
    "section": "today"
-  },
-  {
-   "address": "901 S Mud Springs Rd, Payson, AZ",
-   "date_end": "2026-12-19",
-   "date_start": "2026-12-19",
-   "dates": "Sat, Dec 19, 2026 · 10:00 AM – 1:00 PM",
-   "details": "Moving Sale 12/19\n$1 - Payson, AZ\n\n1st of 2 moving sales. Mostly kitchen stuff this week. Next sale will be Jan 2nd.\n\n901 S Mud Springs Rd. 10am - 1pm",
-   "hours": "10am - 1pm",
-   "kind": "Moving Sale",
-   "link": "https://facebook.com/groups/188254348028032/permalink/3521138011406299/?sale_post_id=3521138011406299",
-   "link_label": "Facebook group listing",
-   "notes": "Posted in the Facebook group \"Payson, AZ Online yardsale\" on 2026-12-15. The second sale mentioned (Jan 2) is outside the two-week window and is not listed separately.",
-   "title": "Moving Sale 12/19",
-   "section": "upcoming"
   }
  ]
 }
