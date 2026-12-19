@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="83" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-18" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="83" step="1" value="83" data-min-date="2026-09-24" data-max-date="2026-12-18" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="84" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-19" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="84" step="1" value="84" data-min-date="2026-09-24" data-max-date="2026-12-19" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -899,11 +899,36 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-19" hidden aria-labelledby="edition-title-2026-12-19">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 19</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Saturday, December 19, 2026</p>
+              <h1 id="edition-title-2026-12-19">Wreaths at Dawn, Old Stones at Ten, and Lights at Dusk</h1>
+              <p class="edition-greeting">“Hail, guest, and a bright Loredas morning to you — the sun stands clear over the pines, the air runs cool to a high of 63, and no rain rides the road, by the Nine. Wreaths are laid for the fallen at 11 in Payson, old rock art gets its hearing at the library at 10, and at dusk luminarias glow in Sedona and at Fort Verde. Flu is climbing fast across Arizona too, so read that word inside before the holiday gatherings, traveler.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-19-page-1-r1-952b230f.png" alt="Page 1 of the Saturday, December 19, 2026 edition">
+          <img src="scroll-2026-12-19-page-2-r1-ec6722e7.png" alt="Page 2 of the Saturday, December 19, 2026 edition">
+          <img src="scroll-2026-12-19-page-3-r1-bee25cfa.png" alt="Page 3 of the Saturday, December 19, 2026 edition">
+          <img src="scroll-2026-12-19-page-4-r1-8b6f5657.png" alt="Page 4 of the Saturday, December 19, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-18" hidden aria-labelledby="edition-title-2026-12-18">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 18</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3723,6 +3748,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-19': {
+            element: document.getElementById('edition-2026-12-19'),
+            title: 'December 19, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-18': {
             element: document.getElementById('edition-2026-12-18'),
             title: 'December 18, 2026 — The Morning Scroll'
