@@ -121,11 +121,19 @@
  ],
  "featured": {
   "kicker": "Word from the Hold",
-  "title": "Rock Art Conservation Talk Today at the Payson Library, 10 AM — and Flu Climbing Fast Across Arizona",
+  "title": "Rock Art Conservation Talk Today at the Payson Library, 10 AM",
   "author": "muggy",
-  "text": "PAYSON — Chris Loendorf speaks today, Saturday, December 19, at 10 AM on Rock Art Conservation Efforts in the Gila River Indian Community.\n\nThe talk stands at the Rim Country Chapter meeting of the Arizona Archaeological Society, at the Payson Public Library in the Rumsey Park complex, 328 North McLane Road, Payson. The chapter page says the library door opens at 9 AM, and to turn right in the foyer and go to the last door on the left at the end of the hall.\n\nThe chapter holds its meetings at 10 AM on the third Saturday of each month, except in summer, and its meetings include a guest speaker on an archaeology subject, with refreshments served. Times can change, so check before you go.\n\nPAYSON — Flu is climbing fast in Arizona. The state health department’s figures, released Tuesday, December 15, show laboratory-confirmed flu cases jumped 44 percent in a single week, with new confirmed cases now approaching 3,000 a week.\n\nJoel Terriquez, medical director of the department’s Bureau of Infectious Disease Services, says this year’s flu season started earlier and hit harder, with cases showing no letup since Thanksgiving and growth running above the five-year average. The count has not yet reached the 2024-25 season, when weekly new cases hit 8,000 in late December.\n\nWith holiday travel and gatherings increasing, health officials remind residents to watch for symptoms such as fever and cough, and note that antiviral drugs work best when taken within 48 hours of onset.",
-  "details": "Arizona Archaeological Society, Rim Country Chapter page, and Arizona Department of Health Services figures released December 15, 2026, as reported that day. Times can change, so check with the organizer before you go.",
-  "why": "A talk a reader can still reach this morning in Payson, and flu word a Rim Country reader can use before holiday gatherings — the 48-hour window in which antiviral drugs work best."
+  "text": "PAYSON — Chris Loendorf speaks today, Saturday, December 19, at 10 AM on Rock Art Conservation Efforts in the Gila River Indian Community.\n\nThe talk stands at the Rim Country Chapter meeting of the Arizona Archaeological Society, at the Payson Public Library in the Rumsey Park complex, 328 North McLane Road, Payson. The chapter page says the library door opens at 9 AM, and to turn right in the foyer and go to the last door on the left at the end of the hall.\n\nThe chapter holds its meetings at 10 AM on the third Saturday of each month, except in summer, and its meetings include a guest speaker on an archaeology subject, with refreshments served. Times can change, so check before you go.",
+  "details": "Arizona Archaeological Society, Rim Country Chapter page. Times can change, so check with the organizer before you go.",
+  "why": "A talk a reader can still reach this morning in Payson."
+ },
+ "featured2": {
+  "kicker": "Word from the Hold",
+  "title": "Flu Cases in Arizona Jump 44 Percent in One Week, Near 3,000 New Cases a Week",
+  "author": "muggy",
+  "text": "PAYSON — Flu is climbing fast in Arizona. The state health department’s figures, released Tuesday, December 15, show laboratory-confirmed flu cases jumped 44 percent in a single week, with new confirmed cases now approaching 3,000 a week.\n\nJoel Terriquez, medical director of the department’s Bureau of Infectious Disease Services, says this year’s flu season started earlier and hit harder, with cases showing no letup since Thanksgiving and growth running above the five-year average. The count has not yet reached the 2024-25 season, when weekly new cases hit 8,000 in late December.\n\nWith holiday travel and gatherings increasing, health officials remind residents to watch for symptoms such as fever and cough, and note that antiviral drugs work best when taken within 48 hours of onset.",
+  "details": "Arizona Department of Health Services figures released December 15, 2026, as reported that day.",
+  "why": "Word a Rim Country reader can use before holiday gatherings — the 48-hour window in which antiviral drugs work best."
  },
  "merchant": {
   "name": "Barn Door Books",
