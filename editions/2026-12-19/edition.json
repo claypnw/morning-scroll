@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-19",
+ "dateline": "Saturday, December 19, 2026",
+ "weather": {
+  "high": 63,
+  "low": 42,
+  "conditions": "Sunny",
+  "rain": "0%",
+  "sunrise": "7:26 AM",
+  "sunset": "5:18 PM",
+  "tomorrow": "Sunny, 61/42",
+  "wind": "5 mph",
+  "feels": 58,
+  "uv": "4 (Moderate)",
+  "call": "A bright, cool day — sunny skies, light winds, and no rain in it."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 45,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 126,
+   "sock": "limp"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 58,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 1,
+   "wind_direction": 171,
+   "sock": "limp"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 57,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 4,
+   "wind_direction": 281,
+   "sock": "limp"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 49,
+   "condition": "Clear",
+   "art": "sunny",
+   "wind_speed": 2,
+   "wind_direction": 28,
+   "sock": "limp"
+  }
+ ],
+ "headline": "Wreaths at Dawn, Old Stones at Ten, and Lights at Dusk",
+ "lead": "Hail, guest, and a bright Loredas morning to you — the sun stands clear over the pines, the air runs cool to a high of 63, and no rain rides the road, by the Nine. Wreaths are laid for the fallen at 11 in Payson, old rock art gets its hearing at the library at 10, and at dusk luminarias glow in Sedona and at Fort Verde. Flu is climbing fast across Arizona too, so read that word inside before the holiday gatherings, traveler.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-19/hero.jpg",
+ "hero_caption": "Neighbors gather under bright pines for wreaths, old stones, and a day full of doings.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-19/weather.jpg",
+ "weather_caption": "Gandy basks half-asleep in the sun while Maevy hunts a butterfly across the deck.",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<a href=\"https://rimcountryinsider.com/rim-country-christmas-events/\"><b>Wreaths Across America</b></a> — Saturday, Dec. 19, 11:00 AM, at the Veterans Memorial in Green Valley Park, Payson. Neighbors gather to lay wreaths and name the fallen, a quiet and proud hour in the middle of the season’s cheer. Ceremonies stand the same morning in Pine, Gisela and Tonto Basin as well. Come a little early, stand with the Hold, and give the morning its due respect. Check the organizer before you go, as times can change.",
+    "<a href=\"https://rimcountryinsider.com/christmas-eve-services-payson/\"><b>Christmas Carol Service</b></a> — Saturday, Dec. 19, 2:00 PM, at Holy Nativity Catholic Church, 1414 N. Easy St., Payson. An afternoon of carols before Christmas week begins in earnest, in a warm church on the north side of town. Singers and listeners alike are welcome to fill the benches. It pairs well with a slow Loredas and an early supper after. Check with the church before you go, as times can change.",
+    "<b>Holiday Crafts</b> — Saturday, Dec. 19, 11:00 AM, Payson Public Library, 328 N. McLane Rd., Payson (final day; full write-up ran Dec. 18)."
+   ]
+  },
+  {
+   "town": "Pine-Strawberry",
+   "items": [
+    "<b>Christmas Parade</b> — Saturday, Dec. 19, 11:00 AM, from 5079 Hwy. 87, Strawberry. The twin villages turn out for a small-town Christmas parade under the Rim, the kind where every float knows half the crowd by name. Bundle the young ones, find a spot along the highway early, and cheer every rider past. Valley Dwellers up for the day will find parking tight, so arrive ahead of the hour. Check before you go, as times can change."
+   ]
+  },
+  {
+   "town": "Camp Verde",
+   "items": [
+    "<a href=\"https://azstateparks.com/fort-verde/events\"><b>A Victorian Christmas at Fort Verde</b></a> — Saturday, Dec. 19, 10:00 AM to 8:00 PM, Fort Verde State Historic Park, 125 E. Hollamon St., Camp Verde. The old fort dresses for a frontier Christmas, with living history, old-time ornament and craft making, and a guest from the North Pole. At dusk carolers sing for the tree lighting, and luminarias light the buildings for tours until 8. Regular admission stands at $10 for adults and $5 for ages 7–13, with no extra fee for the day. A full day out for history lovers and families alike."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://luxlistingaz.com/blog/sedonas-luminaria-night-returns-december-19-at-tlaquepaque\"><b>Holiday Sweet Stroll</b></a> — Saturday, Dec. 19, 3:00 PM to 7:00 PM, at Tlaquepaque Arts & Shopping Village, 336 State Route 179, Sedona. Santa, Dickens-era carolers and the Grinch wander the courtyards while galleries and shops stay open late, and admission is free. At 5:00 PM the guests themselves help light the luminarias lining the walkways. Go for the lighting hour if you go for one thing — the village glows all at once. Check before you go, as times can change."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<b>Frost Fest</b> — Saturday, Dec. 19, 3:00 PM to 9:00 PM, Ken Lindley Field, 702 E. Gurley St., Prescott (full write-up ran Dec. 18; nothing has changed)."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Sun, Dec. 20",
+   "items": [
+    "<a href=\"https://northernarizonaproperties.com/blog/sedonas-longest-nights-from-luminarias-to-an-orchard-walk\"><b>The Longest Night: Music at the Turning Year</b></a> — Sunday, Dec. 20, 4:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. Fiddler Arvel Bird joins Kate Rose and guitarist Armand Ramirez of the Wild West Fiddle Project, playing historic music of Arizona and the Colorado Plateau on the eve of the solstice. Tickets are $20 ahead and $25 at the door, with a meet-and-greet in the lobby after. A fine, warm way to mark the year’s longest night. Check the theatre before you go.",
+    "<a href=\"https://rimcountryinsider.com/christmas-eve-services-payson/\"><b>CCV Payson Christmas Services</b></a> — Sunday, Dec. 20, 8:30 AM and 10:00 AM, at the Sawmill Theatres, 201 W. Main St., Payson. Christ’s Church of the Valley’s Payson watch site holds its Christmas service at both Sunday hours, with Christmas songs and a kids program at 10. Each service runs about 45 minutes in family form. Guests in town for the weekend can walk in and find a seat. Check with the church before you go."
+   ]
+  },
+  {
+   "dat": "Mon, Dec. 21",
+   "items": [
+    "<b>Christmas Star Carolers</b> — Monday, Dec. 21, 5:00 PM, at the Payson Public Library, 328 N. McLane Rd., Payson. The library’s Christmas concerts close with carolers singing the season in, a gentle Monday evening in Rumsey Park. Families on winter break, which starts today for Payson schools, can make an outing of it. Arrive early for a good seat near the singers. Check with the library before you go, as times can change.",
+    "<b>Holiday Giveback</b> — Monday, Dec. 21, 1:00 PM, Main Street, Payson (full write-up ran in brief Dec. 18; nothing has changed)."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 24",
+   "items": [
+    "<b>Tonto Natural Bridge on Christmas Eve</b> — Thursday, Dec. 24, 9:00 AM to 2:00 PM, Tonto Natural Bridge State Park, near Pine (full write-up ran Dec. 18; nothing has changed).",
+    "<a href=\"https://rimcountryinsider.com/christmas-eve-services-payson/\"><b>Christmas Eve Family Service</b></a> — Thursday, Dec. 24, 5:30 PM, at the Sawmill Theatres, 201 W. Main St., Payson. CCV Payson holds a 45-minute family service with Christmas songs, hot cocoa and photos by the Christmas tree. It is built for families with young ones who cannot stay out late. Other Payson churches hold evening services the same night, Holy Nativity among them at 6:00 PM. Check with the church before you go, as times can change."
+   ]
+  }
+ ],
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Rock Art Conservation Talk Today at the Payson Library, 10 AM — and Flu Climbing Fast Across Arizona",
+  "author": "muggy",
+  "text": "PAYSON — Chris Loendorf speaks today, Saturday, December 19, at 10 AM on Rock Art Conservation Efforts in the Gila River Indian Community.\n\nThe talk stands at the Rim Country Chapter meeting of the Arizona Archaeological Society, at the Payson Public Library in the Rumsey Park complex, 328 North McLane Road, Payson. The chapter page says the library door opens at 9 AM, and to turn right in the foyer and go to the last door on the left at the end of the hall.\n\nThe chapter holds its meetings at 10 AM on the third Saturday of each month, except in summer, and its meetings include a guest speaker on an archaeology subject, with refreshments served. Times can change, so check before you go.\n\nPAYSON — Flu is climbing fast in Arizona. The state health department’s figures, released Tuesday, December 15, show laboratory-confirmed flu cases jumped 44 percent in a single week, with new confirmed cases now approaching 3,000 a week.\n\nJoel Terriquez, medical director of the department’s Bureau of Infectious Disease Services, says this year’s flu season started earlier and hit harder, with cases showing no letup since Thanksgiving and growth running above the five-year average. The count has not yet reached the 2024-25 season, when weekly new cases hit 8,000 in late December.\n\nWith holiday travel and gatherings increasing, health officials remind residents to watch for symptoms such as fever and cough, and note that antiviral drugs work best when taken within 48 hours of onset.",
+  "details": "Arizona Archaeological Society, Rim Country Chapter page, and Arizona Department of Health Services figures released December 15, 2026, as reported that day. Times can change, so check with the organizer before you go.",
+  "why": "A talk a reader can still reach this morning in Payson, and flu word a Rim Country reader can use before holiday gatherings — the 48-hour window in which antiviral drugs work best."
+ },
+ "merchant": {
+  "name": "Barn Door Books",
+  "town": "Payson",
+  "blurb": "A Payson antique and book hall on the Beeline Highway where used books, collectibles and old treasures share the shelves — a little shelf-magic keeps every corner stocked with something you did not know you were hunting. Browse the book rows first, then the collectibles, and let the keeper point you to the good shelves. A slow hour here is an hour well spent.",
+  "review": "Shoppers praise the browsing and the finds among the books and collectibles — paraphrased from online listings, not a direct quote.",
+  "review_src": "Online listings, paraphrased",
+  "review_url": "https://meta.ai?place_id=365307162454448",
+  "website": "",
+  "visit": "1104 S. Beeline Hwy., Suite B, Payson, AZ. Open daily 10:00 AM–5:00 PM. Phone (928) 474-3431. Prices run from a few dollars for a used book to collectible prices for rare finds. Good to know: the same hours stand every day, so any day is a browsing day.",
+  "why": "Books and old treasures under one roof, minutes from the Hearth — a fine rainy-day or bright-day hunt for guests who love a shelf.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-19/merchant-barn-door-books.jpg",
+  "image_alt": "Engraving of a timber-and-stone antique and book shop with guests in medieval dress browsing shelves of books, lamps and treasures",
+  "image_cap": "Barn Door Books in Payson, as our court engraver imagines its crowded shelves."
+ },
+ "tale": {
+  "title": "The Wreath That Would Not Stay on the Door",
+  "text": "Jethro (the Mogollon Monster) made a pine-bough wreath big enough for the Hearth’s front door, and meant to hang it before the first guests came down the lane. Henny (the Hearth’s plump chicken) took charge of the road, marching callers to one side with great seriousness.\n\nEarl (an elk) was not asked to help, which is exactly how he got involved. He stood close to watch, Jethro stepped back to admire the wreath, and the two of them backed into each other until wreath, ribbon and one very surprised monster sat down together in the pine needles. Flurry (a young ice-breathing dragon) frosted the ribbon stiff trying to help, and only made it stand up like a flag.\n\nMabel (a wood elf) hung the wreath herself in under a minute, the way she does. Earl kept the one stray ribbon that landed on his antler tip, worn at a proud angle. He calls it his door medal. Nobody has the heart to tell him doors do not give medals.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-19/tale.jpg",
+  "image_alt": "Engraving of Jethro hanging a pine wreath by the lodge door, with Earl the elk, Henny the chicken, Flurry the dragon and Mabel the elf",
+  "image_cap": "Mabel hangs the wreath in a minute, and Earl keeps his door medal."
+ }
+}
