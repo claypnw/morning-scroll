@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="84" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-19" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="84" step="1" value="84" data-min-date="2026-09-24" data-max-date="2026-12-19" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="85" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-20" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="85" step="1" value="85" data-min-date="2026-09-24" data-max-date="2026-12-20" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -900,11 +900,37 @@ body { font-family: Arial, sans-serif; }
                                 
 
                                 
+                                <section class="edition-view" id="edition-2026-12-20" hidden aria-labelledby="edition-title-2026-12-20">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 20</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Sunday, December 20, 2026</p>
+              <h1 id="edition-title-2026-12-20">Landfill Land, a Faster Trail to Fossil Creek, and the Longest Night</h1>
+              <p class="edition-greeting">“Hail, wayfarer, and a clear Sundas to you — the sun stands bright over the Rim, the air runs cool to a high of 61, and no rain rides any road in the Hold, by the Nine. Inside: Gila County weighs a $20 million widening of the Buckhead Mesa landfill, trail work that could cut Fossil Creek rescues from hours to 90 minutes, carols and services across Payson this morning, and music in Sedona tonight for the longest night of the year.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-20-page-1-r1-f5d748ac.png" alt="Page 1 of the Sunday, December 20, 2026 edition">
+          <img src="scroll-2026-12-20-page-2-r1-c48658de.png" alt="Page 2 of the Sunday, December 20, 2026 edition">
+          <img src="scroll-2026-12-20-page-3-r1-cb58211a.png" alt="Page 3 of the Sunday, December 20, 2026 edition">
+          <img src="scroll-2026-12-20-page-4-r1-65f4e93e.png" alt="Page 4 of the Sunday, December 20, 2026 edition">
+          <img src="scroll-2026-12-20-page-5-r1-c8663561.png" alt="Page 5 of the Sunday, December 20, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-19" hidden aria-labelledby="edition-title-2026-12-19">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 19</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3750,6 +3776,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-20': {
+            element: document.getElementById('edition-2026-12-20'),
+            title: 'December 20, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-19': {
             element: document.getElementById('edition-2026-12-19'),
             title: 'December 19, 2026 — The Morning Scroll'
