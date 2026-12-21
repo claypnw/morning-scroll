@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-21",
+ "dateline": "Monday, December 21, 2026",
+ "weather": {
+  "high": 55,
+  "low": 28,
+  "conditions": "Showers",
+  "rain": "66%",
+  "sunrise": "7:27 AM",
+  "sunset": "5:19 PM",
+  "tomorrow": "Snow, 40/16",
+  "wind": "14 mph",
+  "feels": 55,
+  "uv": "3 (Moderate)",
+  "call": "A wet, cool day — showers passing through, a steady breeze, and rain likely."
+ },
+ "weather_blocks": [
+  {
+   "label": "Morning",
+   "hour": 9,
+   "temp": 44,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 5,
+   "wind_direction": 135,
+   "sock": "half"
+  },
+  {
+   "label": "Noon",
+   "hour": 12,
+   "temp": 54,
+   "condition": "Sunny",
+   "art": "sunny",
+   "wind_speed": 12,
+   "wind_direction": 180,
+   "sock": "half"
+  },
+  {
+   "label": "Late Afternoon",
+   "hour": 17,
+   "temp": 50,
+   "condition": "Showers",
+   "art": "lightrain",
+   "wind_speed": 13,
+   "wind_direction": 225,
+   "sock": "straight"
+  },
+  {
+   "label": "Evening",
+   "hour": 21,
+   "temp": 39,
+   "condition": "Showers",
+   "art": "lightrain",
+   "wind_speed": 12,
+   "wind_direction": 225,
+   "sock": "half"
+  }
+ ],
+ "weather_credit": "Data from MET Norway",
+ "headline": "A Rodeo Vet Honored, a Course for Payson’s Own Projects, and the Shortest Day",
+ "lead": "Hail, guest of the Hearth, and a wet Morndas to you — showers ride in over the Rim this afternoon on a steady breeze, the high holds at 55, and tonight is the longest night of the year, by the Nine. Inside: Payson’s own rodeo veterinarian, Dr. James Justice, is named PRCA Veterinarian of the Year; a $65,000 town-backed course will work on Payson’s own projects in 2027; carolers sing at the Payson Public Library at 5 PM; and Sedona marks the solstice with sound and song.",
+ "hero_image": "/home/hatch/workspace/morning-post/editions/2026-12-21/hero.jpg",
+ "hero_caption": "The Hold raises its wreath in the rain while the rodeo vet takes his honors and the carolers tune up.",
+ "weather_image": "/home/hatch/workspace/morning-post/editions/2026-12-21/weather.jpg",
+ "weather_caption": "Gandy keeps the dry eaves like a lord while Maevy bats the rain into line.",
+ "events_today": [
+  {
+   "town": "Payson",
+   "items": [
+    "<b>Christmas Star Carolers</b> — Monday, Dec. 21, 5:00 PM, at the Payson Public Library, 328 N. McLane Rd., Payson. The library’s December Christmas concerts close with the Christmas Star Carolers, an evening of carols sung in the warm indoors while the rain comes down outside. Families, winter-break children, and anyone who loves a good chorus are welcome. It is free, friendly, and an easy walk from the Rumsey Park side of town. Check with the library before you go, as holiday times can change.",
+    "<b>Holiday Giveback</b> — Monday, Dec. 21, 1:00 PM, on Main Street, Payson. A midday holiday giveback gathering on Main Street, in the spirit of the season — neighbors helping neighbors in the heart of the Hold. Stop by on a Main Street errand run and lend the day a little cheer. Details stand with the organizers on Main Street. Check before you go, as times can change.",
+    "<b>Payson Ice Rink</b> — Monday, Dec. 21, open through the season (Dec. 13 to Jan. 10), near W. Main St., Payson. The town ice rink is in full swing for winter break, with skating sessions for ages 5 and up at $10 per 50-minute session. School is out from today through Jan. 4, so the rink is a fine first-day-of-break outing for young ones and their grown-ups. Dress warm and bring your balance. Check the town’s rink times before you go, as holiday hours can change."
+   ]
+  },
+  {
+   "town": "Sedona",
+   "items": [
+    "<a href=\"https://thesedonascene.com/events-in-sedona-12-18-26/\"><b>Mondays at the Museum: Goat Milk Lotion Making Workshop</b></a> — Monday, Dec. 21, 11:00 AM to 1:00 PM, at the Sedona Heritage Museum, 735 Jordan Rd., Sedona. Nancy Sheffert of Goat Milk Etc. teaches guests to make their own natural lotion — a perfect last-minute stocking stuffer, made by your own hands. The cost is $12, and an RSVP goes to the museum at 928-282-7038. A gentle, useful way to spend the solstice morning among the red rocks. Check with the museum before you go, as times can change.",
+    "<a href=\"https://thesedonascene.com/events-in-sedona-12-18-26/\"><b>Winter Solstice Sound Healing and Light Language Journey</b></a> — Monday, Dec. 21, 6:00 PM to 7:30 PM, at Shine Sedona, 162 Coffee Pot Dr., Sedona. Mark the longest night of the year with crystal bowls, ceremonial voice work, and music from Sasha Starseed’s debut album The Rainbow Bridge. Bring a mat or blanket and arrive a few minutes early to settle in. A quiet, warm close to the shortest day. Check with Shine Sedona before you go, as times can change.",
+    "<a href=\"https://thesedonascene.com/events-in-sedona-12-18-26/\"><b>In the Living Room Music Series: DJ Pinktastic</b></a> — Monday, Dec. 21, 7:00 PM to 8:30 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. Host Shondra Jepperson talks with DJ Michelle Grimm, then the evening turns into a holiday dance party — and guests are encouraged to wear pink. Tickets are $20. A merry, dancing way to end the solstice. Check the theatre before you go, as times can change."
+   ]
+  },
+  {
+   "town": "Prescott",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-this-month/\"><b>Wonder at Nightfall: Winter Solstice Hike</b></a> — Monday, Dec. 21, 5:23 PM, at the Highlands Center for Natural History, 1375 S. Walker Rd., Prescott. A guided hike out into the dusk on the shortest day of the year, timed to nightfall itself. Walkers watch the light go down over the pines and welcome the longest night on the trail. Dress for cold evening air and bring a steady pair of boots. Check with the Highlands Center before you go, as times can change.",
+    "<a href=\"https://www.prescottinsider.com/prescott-events-this-month/\"><b>Kids Week Free at the Zoo</b></a> — Monday, Dec. 21 through Friday, Dec. 25, at Heritage Park Zoological Sanctuary, Prescott. The zoo’s Free Kids Week gives children 12 and under free admission all week — a fine winter-break gift for families. The zoo is open daily from 10 AM to 4 PM in winter. Some of the zoo’s own pages show slightly different dates, so check its events page or call (928) 778-4242 before you go."
+   ]
+  }
+ ],
+ "events_week": [
+  {
+   "dat": "Tue, Dec. 22",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-this-month/\"><b>Christmas Education Night: Scrooge’s Redemption</b></a> — Tuesday, Dec. 22, 5:00 PM to 7:00 PM, at The Betsy Wine Bar, Prescott. An evening lesson in Dickens’ famous tale — how Scrooge found his way back to Christmas — told over a warm room and good company. A thoughtful, story-lover’s night out two days before Christmas Eve. Seats in a wine bar are few, so go early. Check with the bar before you go, as times can change."
+   ]
+  },
+  {
+   "dat": "Wed, Dec. 23",
+   "items": [
+    "<b>Free Visits With Santa at Pine Ridge Marketplace</b> — Wednesday, Dec. 23, noon to 7:00 PM, at Pine Ridge Marketplace, 3250 Gateway Blvd., Prescott. Santa holds his longest hours of the season on the last two days before Christmas, and visits are free — bring your own camera for the picture. Young ones get their word in before the sleigh flies, and grown-ups get a keepsake photo. Expect a line at the busy hours; the early afternoon is the calmest bet. Check with the marketplace before you go, as times can change."
+   ]
+  },
+  {
+   "dat": "Thu, Dec. 24",
+   "items": [
+    "<b>Tonto Natural Bridge State Park on Christmas Eve</b> — Thursday, Dec. 24, 9:00 AM to 2:00 PM, near Pine (one-line listing; the full write-up ran Dec. 18).",
+    "<b>Christmas Eve Family Service</b> — Thursday, Dec. 24, 5:30 PM, at the Sawmill Theatres, 201 W. Main St., Payson (one-line listing; the full write-up ran Dec. 19)."
+   ]
+  },
+  {
+   "dat": "Fri, Dec. 25",
+   "items": [
+    "<a href=\"https://www.prescottinsider.com/prescott-events-this-month/\"><b>Don’t Spend Christmas Alone</b></a> — Friday, Dec. 25, 11:00 AM to 2:00 PM, at St. Luke’s Episcopal Church, 2000 Shepherds Lane, Prescott. A free community Christmas dinner with entertainment, open to everyone — no one in the Hold need sit alone at Christmas. The table is set, the welcome is warm, and the meal costs nothing but the trip. A kind piece of work by the parish and its helpers. Check with the church before you go, as times can change."
+   ]
+  },
+  {
+   "dat": "Sat, Dec. 26",
+   "items": [
+    "<b>Doors of Deception with Paul Vigil</b> — Saturday, Dec. 26, 6:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona (one-line listing; the full write-up ran Dec. 20).",
+    "<b>Cars and Coffee at Outlaw Donuts</b> — Saturday, Dec. 26, 6:00 AM to 9:00 AM, at Outlaw Donuts on Goodwin Street, Prescott (one-line listing; the full write-up ran Dec. 20)."
+   ]
+  }
+ ],
+ "featured": {
+  "kicker": "Word from the Hold",
+  "title": "Payson Rodeo Vet Dr. James Justice Named PRCA Veterinarian of the Year",
+  "author": "muggy",
+  "text": "PAYSON — Dr. James A. Justice, who has volunteered as a veterinarian at Payson’s World’s Oldest Continuous Rodeo since 1996, has been named the recipient of the 2026 PRCA Veterinarian of the Year Award.\n\nJustice got his start in rodeo at that Payson rodeo in 1996 and has served as the exclusive on-site veterinarian on the grounds since 2001. He has also been involved with the Gary Hardt Memorial Rodeo in Payson since 1997, and has been the exclusive on-site vet there since 2002.\n\nBorn and raised in Hobbs, New Mexico, Justice earned his Doctor of Veterinary Medicine degree from Colorado State University in 1996. On graduation he worked at Star Valley Veterinary Clinic in Payson under Dr. H. Alan Hallman from 1996 to 2001, then founded Diamond J Veterinary Services in Payson in 2001 — his own mobile large animal practice serving livestock producers, horse owners, ranchers and rodeo organizations. He has lived in Payson for the last 30 years.\n\n“I worked hard every day for every person I interacted with, but I never dreamed of being the PRCA Vet of the Year,” Justice said. “It’s an incredible honor that I never dreamed I’d have by any means.”",
+  "details": "PRCA (prorodeo.com), Dr. James A. Justice named PRCA Vet of the Year. The Payson Roundup reported the award on December 18, 2026.",
+  "why": "A Payson man honored by his own national body for 30 years of work that started at Payson’s own rodeo."
+ },
+ "featured2": {
+  "kicker": "Word from the Hold",
+  "title": "A $65,000 Town-Backed Course Will Work on Payson Projects in 2027",
+  "author": "muggy",
+  "text": "PAYSON — A college course that works on Payson’s own projects is set to run again in 2027. Arizona State University’s Designing Sustainable Solutions with Communities course, part of the Rim Country Learning Landscape work, moves in its next phase from ideas toward workable designs, community testing, pilot projects and plans to carry them out.\n\nThe Town of Payson’s own agreement papers describe the phase in detail. The Town stands as local sponsor and funding partner, with a $65,000 contribution covering community liaison and course strategy support, student recruitment, logistics, student gatherings and Payson-based research. ASU provides the course, its teachers and its learning framework. The course is expected to run about sixteen weeks, with a course-begin date of January 7, 2027 in the payment schedule.\n\nThe work aims at a Payson that visitors stop for, not just drive through: a low-cost community project residents and visitors can see, a plan connecting trails, parks and other town assets, and a final presentation to the town. More than six million people a year drive through the corner of State Routes 87 and 260, ASU reports — the course’s aim is to give more of them a reason to stay a while.",
+  "details": "Town of Payson Professional Services Agreement, Exhibit A (payson.granicus.com), and ASU News, Why Payson is the perfect home for an outdoor education hub (news.asu.edu).",
+  "why": "Town money and a university course aimed at Payson’s own projects in the new year — what the $65,000 covers, when the course runs, and what it is meant to leave behind."
+ },
+ "merchant": {
+  "name": "HB’s Place",
+  "town": "Pine",
+  "blurb": "A small, family-run diner on Highway 87 in Pine serving honest American home cooking — French toast and Mickey Mouse pancakes at breakfast, cheeseburgers and a French dip at lunch, and the Friday fish fry that regulars plan their week around. The signature bite is the sweet potato fries, the side reviewers keep naming first. Come hungry; the plates are generous and the prices are kind.",
+  "review": "“HB’s offers good basic food (we recommend their sweet potato fries), reasonable prices and friendly service.”",
+  "review_src": "TripAdvisor review of HB’s Place, Pine",
+  "review_url": "https://www.TripAdvisor.co.uk/Restaurant_Review-g31313-d1957074-Reviews-or45-HB_s_Place-Pine_Arizona.html",
+  "website": "",
+  "visit": "3854 N. Highway 87, Pine, AZ. Hours as listed: Mon, Tue, Thu, Sat and Sun 7:00 AM–1:00 PM, Fri 7:00 AM–7:30 PM, closed Wed — older reviews list different hours, so check before you go. Phone (928) 476-4475. Prices are inexpensive ($). Good to know: cash only — no debit or credit cards, so bring septims in coin form.",
+  "why": "A cash-only, family-run diner under the pines with a Friday fish fry worth the drive — the Hearth sends guests up the Beeline for a true small-town table.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-21/merchant-hbs-place.jpg",
+  "image_alt": "Engraving of a cook carrying a platter of fried fish and golden fries to guests in medieval dress at a timber-and-stone diner in Pine",
+  "image_cap": "HB’s Place in Pine, as our court engraver imagines the Friday fish fry coming out."
+ },
+ "tale": {
+  "title": "The Umbrella That Covered Everyone but Jethro",
+  "text": "Jethro (the Mogollon Monster) found a leaf as wide as a wagon cover on the morning the rain came in, and declared himself the Hold’s umbrella-keeper. He held it high over Earl (an elk), whose antlers were already hung with dripping paper lanterns from the night before, and marched him dry across the clearing like a king under a canopy.\n\nHenny (the Hearth’s plump chicken) refused the umbrella entirely. She stepped into one of Gus’s pie tins, stood tall in the middle of a puddle, and sailed two whole feet on the rainwater, unbothered as any admiral. Flurry (a young ice-breathing dragon) breathed frost at the raindrops over Mabel’s (a wood elf) herb basket and turned them to sparkling ice beads, which Mabel allowed was pretty, and also cold.\n\nBy the end of the shower, Earl was dry, Henny was launched, and the basket shone like a jewel box. Jethro alone was soaked clean through — the leaf, it turns out, had a hole in the middle the whole time. He wrung out his fur on the deck and said a keeper’s job was never about the keeper.",
+  "image": "/home/hatch/workspace/morning-post/editions/2026-12-21/tale.jpg",
+  "image_alt": "Engraving of Jethro holding a huge leaf umbrella over Earl the elk, Henny the chicken sailing in a pie tin, Flurry the dragon frosting raindrops, and Mabel the elf",
+  "image_cap": "Everyone dry but the umbrella-keeper — and Henny launched besides."
+ }
+}
