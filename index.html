@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="85" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-20" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="85" step="1" value="85" data-min-date="2026-09-24" data-max-date="2026-12-20" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="86" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-21" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="86" step="1" value="86" data-min-date="2026-09-24" data-max-date="2026-12-21" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -900,11 +900,38 @@ body { font-family: Arial, sans-serif; }
                                 
 
                                 
+                                <section class="edition-view" id="edition-2026-12-21" hidden aria-labelledby="edition-title-2026-12-21">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 21</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Monday, December 21, 2026</p>
+              <h1 id="edition-title-2026-12-21">A Rodeo Vet Honored, a Course for Payson’s Own Projects, and the Shortest Day</h1>
+              <p class="edition-greeting">“Hail, guest of the Hearth, and a wet Morndas to you — showers ride in over the Rim this afternoon on a steady breeze, the high holds at 55, and tonight is the longest night of the year, by the Nine. Inside: Payson’s own rodeo veterinarian, Dr. James Justice, is named PRCA Veterinarian of the Year; a $65,000 town-backed course will work on Payson’s own projects in 2027; carolers sing at the Payson Public Library at 5 PM; and Sedona marks the solstice with sound and song.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-21-page-1-r1-4fdbc157.png" alt="Page 1 of the Monday, December 21, 2026 edition">
+          <img src="scroll-2026-12-21-page-2-r1-b77708ee.png" alt="Page 2 of the Monday, December 21, 2026 edition">
+          <img src="scroll-2026-12-21-page-3-r1-a54f10ec.png" alt="Page 3 of the Monday, December 21, 2026 edition">
+          <img src="scroll-2026-12-21-page-4-r1-9add419d.png" alt="Page 4 of the Monday, December 21, 2026 edition">
+          <img src="scroll-2026-12-21-page-5-r1-6cc3694b.png" alt="Page 5 of the Monday, December 21, 2026 edition">
+          <img src="scroll-2026-12-21-page-6-r1-ff23ab14.png" alt="Page 6 of the Monday, December 21, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-20" hidden aria-labelledby="edition-title-2026-12-20">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 20</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3776,6 +3803,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-21': {
+            element: document.getElementById('edition-2026-12-21'),
+            title: 'December 21, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-20': {
             element: document.getElementById('edition-2026-12-20'),
             title: 'December 20, 2026 — The Morning Scroll'
