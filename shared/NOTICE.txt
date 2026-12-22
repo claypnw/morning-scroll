@@ -1,0 +1,21 @@
+Hearth on-device narration, an isolated prototype prepared for Clay Montano and Muse.
+No hosted speech API, custom Mesm PDN runtime, PLX2 phonemizer WASM, eSpeak, or telemetry is included in this package.
+
+Voice graphs: Mesm-TTS by mesmertech, Apache-2.0; release revision 40a3b2aa25ac9f1eea64b7ecb1da39891590820e.
+https://huggingface.co/mesmertech/mesm-tts
+Hugh, Edwin, Bryony, Maeve, Miles, Hadley and Heart: fixed ONNX files from the release; see original upstream voice manifest in licenses/upstream-voices.json and pinned byte lengths/hashes in voices.mjs. The pinned upstream manifest attributes Hugh, Edwin, Bryony, Maeve, Miles and Hadley to Gradium Phonon-derived weights (Apache-2.0); Heart is Kokoro-derived.
+https://huggingface.co/gradium/phonon-31m-en
+https://huggingface.co/gradium/phonon-voices
+https://huggingface.co/hexgrad/Kokoro-82M Consult the upstream manifest/README for each model's attribution. British narrator timbre is not a guarantee of British pronunciation because the verified frontend uses US dictionaries.
+
+English phonemization and tokenizer: source-readable Chickadee-derived Paradee G2P and Misaki frontend (Apache-2.0), revision 7e32f5ba21c0efe3b7712f23b41fb30ebda559f3. Original project by Sahil Mahendrakar:
+https://github.com/sahilmahendrakar/chickadee
+https://github.com/sahilmahendrakar/paradee
+Misaki by hexgrad, Apache-2.0: https://github.com/hexgrad/misaki
+Kokoro by hexgrad, Apache-2.0: https://github.com/hexgrad/kokoro
+The copied source retains original comments where present. The ONNX models are prebuilt graphs. The only WebAssembly in the shared package is pinned ONNX Runtime Web.
+
+ONNX Runtime Web v1.23.2 by Microsoft, MIT. Uses published distribution, not built from source here. See vendor/ORT-LICENSE.txt and ORT-ThirdPartyNotices.txt.
+Source: https://github.com/microsoft/onnxruntime/tree/v1.23.2
+
+Local copies of available Apache-2.0 license texts and upstream voice manifest are included in licenses/. This is not a complete security audit, license opinion or approval to deploy. Muse should review model and voice-license provenance, dependency code, compiled ORT distribution and all production configuration before publication.
