@@ -98,17 +98,17 @@
     color:#4a2a0e;white-space:nowrap;
   }
 </style>
-</head>
+<link rel="stylesheet" href="./shared/narration.css"></head>
 <body>
-  <a class="mh-help-tab" href="help-yardsales.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="mh-help-tab" href="help-yardsales.html" aria-label="help" data-hearth-exclude=""><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
 
-  <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">← Back</a>
+  <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html" data-hearth-exclude="">← Back</a>
   <div class="wrap">
     <h1>Yard &amp; Estate Sales</h1>
     <p class="sub">Garage sales, yard sales, and estate sales around the Holds — the list is read fresh each time this page opens.</p>
     <p class="sheet-count" id="sheet-count" aria-live="polite">Reading the list…</p>
     <main id="sheet-main"></main>
-    <footer>Made for the Hearth · opens in your browser, no apps needed</footer>
+    <footer data-hearth-exclude="">Made for the Hearth · opens in your browser, no apps needed</footer>
   </div>
 <script>
 // The sheet reader (Clay's change, 2026-12-09): this page is standing
@@ -301,5 +301,5 @@ fetch('https://raw.githubusercontent.com/claypnw/morning-scroll/data/yard-sales-
   }
 })();
 </script>
-</body>
+<script>(()=>{const root=document.getElementById('sheet-main');const apply=()=>{root.querySelectorAll('article.card').forEach((e,i)=>{e.dataset.hearthNarrate='sale-'+(i+1);e.dataset.hearthTitle=e.querySelector('.title')?.textContent.trim()||'Sale';e.querySelectorAll('.link').forEach(x=>x.dataset.hearthExclude='')});root.querySelectorAll('.empty-line').forEach((e,i)=>{e.dataset.hearthNarrate='sales-note-'+(i+1);e.dataset.hearthTitle='Sale availability'});};new MutationObserver(apply).observe(root,{childList:true,subtree:true});apply()})();</script><script type="module" src="./shared/narration.mjs"></script></body>
 </html>

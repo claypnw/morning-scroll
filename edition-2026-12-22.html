@@ -282,11 +282,11 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   }
   @media print { .mh-help-tab { display: none; } }
 </style>
-</head>
+<link rel="stylesheet" href="./shared/narration.css"></head>
 <body>
-<a class="mh-help-tab" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
-<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
-<nav aria-label="Newspaper layout"><span>Columns</span><button data-mode="1" aria-pressed="false" aria-label="1 column layout">1</button><button data-mode="2" aria-pressed="false" aria-label="2 column layout">2</button><button data-mode="3" aria-pressed="false" aria-label="3 column layout">3</button><button data-mode="4" aria-pressed="false" aria-label="4 column layout">4</button><button data-mode="Auto" aria-pressed="true" aria-label="Auto column layout">Auto</button><button id="print">Print / Save PDF</button>
+<a class="mh-help-tab" href="help-scroll.html" aria-label="help" data-hearth-exclude=""><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
+<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html" data-hearth-exclude="">&larr; Back</a>
+<nav aria-label="Newspaper layout" data-hearth-exclude=""><span>Columns</span><button data-mode="1" aria-pressed="false" aria-label="1 column layout">1</button><button data-mode="2" aria-pressed="false" aria-label="2 column layout">2</button><button data-mode="3" aria-pressed="false" aria-label="3 column layout">3</button><button data-mode="4" aria-pressed="false" aria-label="4 column layout">4</button><button data-mode="Auto" aria-pressed="true" aria-label="Auto column layout">Auto</button><button id="print">Print / Save PDF</button>
 <div id="read-controls" role="group" aria-label="Paper size controls">
   <span class="rc-word">Zoom</span>
   <button id="zoom-out" type="button" aria-label="Make the paper smaller">&minus;</button>
@@ -305,6 +305,7 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   <p class="publisher">The Greybeards of High Hrothgar &mdash; Publisher &amp; Proprietor</p>
 </div>
 <div class="dateline"><span class="sec">Payson, Arizona</span> &middot; <span class="sec">Morning Edition &mdash; Vol. 2612, No. 22</span> &middot; <span class="sec">Price: One Septim</span></div>
+<div data-hearth-player=""></div><!-- Muse whole-edition MP3 player and TRACKS preserved, disabled
 <div class="listen whole-player" id="scroll-player">
     <div class="wp-bar">
     <button class="wp-btn" id="btn-begin" type="button"><span class="sym"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="11" width="5" height="26" fill="#fff"/><polygon points="25,11 10,24 25,37" fill="#fff"/><polygon points="41,11 26,24 41,37" fill="#fff"/></svg></span><span class="word">Start of story or story before</span></button>
@@ -461,6 +462,7 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
 })();
 </script>
   </div>
+ -->
 <div class="weather">
  <div class="wxrow1">
   <div class="wimg">
@@ -496,22 +498,25 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <h1 class="headline">Snow Over the Rim, a Veterans’ Retreat One Step Closer, and Help Weighed for Flood-Cut Homes</h1>
   </div>
 <section class="flow">
-<p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson, Ariz.</p>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-lead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+<div data-hearth-narrate="scroll-lead" data-hearth-title="Snow Over the Rim, a Veterans’ Retreat One Step Closer, and Help Weighed for Flood-Cut Homes"><p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson, Ariz.</p>
   <figure class="frontpic">
     <img src="images/scroll-img-4cff787ecf.jpg" alt="Front page engraving">
     <figcaption>Skaters take the frozen pond under the Rim while the Hold’s banner goes up in the falling snow.</figcaption>
   </figure>
   <p class="lead">Hail, wayfarer, and a snowy Tirdas to you — snow rides in over the Rim this morning, the high holds at 40, and the Hold wakes white and merry, by the Nine. Inside: Gila County asks Washington to hand over the Pleasant Valley Veterans Retreat land, the supervisors look for a way to reach homes cut off by flood water, skaters take the ice in Payson, and Prescott’s bird shop stands ready for winter watchers.</p>
-  <h3 class="evhead">Happening in the Holds Today</h3>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-today.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+  </div><!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-lead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
+  <div data-hearth-narrate="scroll-today" data-hearth-title="Happening in the Holds Today"><h3 class="evhead">Happening in the Holds Today</h3>
   <ul class="eventlist">
     <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e4a707d8b9.jpg">Payson</b><span class="subev">&mdash; <b>Payson Ice Rink</b> — Tuesday, Dec. 22, open today, on West Main Street, Payson. The Town’s outdoor rink stands open for the season, Dec. 13 to Jan. 10, at $10 for a 50-minute session, ages 5 and up. With snow in the air it is a true winter morning: skates, cold cheeks, and hot drinks after. Dress warm, and check at the rink before you go, as weather can change the hours.</span><span class="subev">&mdash; <b>Cut Your Own Christmas Tree</b> — through Dec. 31, Tonto National Forest, permits at the Payson Ranger Station, 1009 E. Highway 260, Payson. A $15 permit lets a household cut one Christmas tree in the forest, and fourth graders cut free with the Every Kid Outdoors pass. A fine snowy-day errand for families still wanting a fresh tree. Buy the permit before you head out, and carry a saw and rope.</span></li>
   <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e733864f69.jpg">Sedona</b><span class="subev">&mdash; <b>Full Moon Meditation and Sound Bath</b> — Tuesday, Dec. 22, 4:00 PM to 5:00 PM, at The Lodge at Sedona, 125 Kallof Pl., Sedona. A guided meditation and sound bath held outdoors under the moon on the lodge grounds. Bundle up in a warm coat, hat, and blanket, since temperatures drop into the 30s after sunset. A calm, quiet hour for guests who like their winter evenings still. Price was not listed, so ask the lodge before you go.</span><span class="subev">&mdash; <a href="https://sedonafilmfestival.com/event/bitter-christmas/"><b>Bitter Christmas</b></a> — Tuesday, Dec. 22, 4:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. The Sedona International Film Festival shows Pedro Almodóvar’s new film, two tales woven into one, at $12, or $9 for members. A warm theater is a grand place to sit out a snowy afternoon. The run ends Wednesday, Dec. 23, so tonight and tomorrow are the last chances.</span></li>
   <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-af9299f669.jpg">Prescott</b><span class="subev">&mdash; <b>Christmas Education Night: Scrooge’s Redemption</b> — Tuesday, Dec. 22, 5:00 PM to 7:00 PM, at The Betsy Wine Bar, Prescott. (One line, as its full telling ran yesterday: name, day, hour, place — the Dickens evening stands tonight as listed; seats are few, so go early.)</span><span class="subev">&mdash; <b>Sky Daddy at the Jersey Lilly</b> — Tuesday, Dec. 22, 6:00 PM, at the Jersey Lilly Saloon, Whiskey Row, Prescott. Live music in the second-floor saloon with the granite-columned balcony, a warm room over the Row on a cold night. Music lovers and Valley Dwellers up for the lights will find good company. It is a 21-and-over room, so plan the evening that way.</span></li>
   </ul>
-  <h3 class="evhead">The Days Ahead</h3>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-ahead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+  </div><!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-today.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
+  <div data-hearth-narrate="scroll-ahead" data-hearth-title="The Days Ahead"><h3 class="evhead">The Days Ahead</h3>
   
   <ul class="eventlist">
     <li><b class="dat">Wed, Dec. 23</b><span class="subev">&mdash; <b>Photos with Santa at Pine Ridge Marketplace</b> — Wednesday, Dec. 23, at Pine Ridge Marketplace, Prescott. Free Santa photos for children in the marketplace, two days before Christmas, in Prescott. Bring the little ones, a camera for your own extra pictures, and patience for the line. The marketplace stands in Prescott — the Pine in its name is the shop’s name, not the town. Check the marketplace for the day’s hours before you go.</span><span class="subev">&mdash; <b>Kids Week Free at Heritage Park Zoo</b> — Wednesday, Dec. 23 through Sunday, Dec. 27, at Heritage Park Zoological Sanctuary, 1403 Heritage Park Rd., Prescott. The zoo’s holiday gift to families: a free week for young visitors among the animals, with the WildLights standing on Friday and Saturday nights. A grand winter-break outing for grandchildren and Valley Dwellers alike. Dress for cold air, and check the zoo for each day’s hours.</span></li>
@@ -519,10 +524,15 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   <li><b class="dat">Fri, Dec. 25</b><span class="subev">&mdash; <b>Free Christmas Lunch at St. Germaine Parish</b> — Friday, Dec. 25, at St. Germaine Parish, Prescott. A free Christmas lunch shared with neighbors, for anyone who would rather not spend the day alone. All are welcome at the table, and no one need bring a thing. A kind, warm heart to Christmas Day in Prescott. Check the parish for the serving hour before you go.</span></li>
   <li><b class="dat">Sat, Dec. 26</b><span class="subev">&mdash; <b>Oak Creek Arts and Crafts Show</b> — Saturday, Dec. 26 through Monday, Dec. 28, 10:00 AM to 5:00 PM daily, at Tres Amigos, 1655 W. State Route 89A, Sedona. A free open-air market of pottery, jewelry, and art from local makers, the day after Christmas. A fine place to spend a gift septim or two and meet the hands that made the goods. Makers and gift-hunters alike will linger. Parking is at the lot; go early for the best pick.</span><span class="subev">&mdash; <b>Pat Beary at The Crescent Bar</b> — Saturday, Dec. 26, 7:00 PM to 10:00 PM, at The Crescent Bar, Fairweather Social Club, 224 N. Cortez St., Prescott. Free live music the night after Christmas, wrapping paper in the bin and gift cards in the wallet. A merry, easy night out for music lovers, 21 and over. The room is small, so come early for a seat. Check the bar before you go, as times can change.</span></li>
   </ul>
+  </div><!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-ahead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-veterans" data-hearth-title="Gila County Asks Washington to Hand Over the Pleasant Valley Veterans Retreat Land">
 <h3>Word from the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-featured.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">Gila County Asks Washington to Hand Over the Pleasant Valley Veterans Retreat Land</p>
     <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
     <p>PAYSON — Gila County has taken the next step toward owning the Pleasant Valley Veterans Retreat land near Young. The Board of Supervisors voted to approve the chairman’s signature on a letter to U.S. Secretary of Agriculture Brooke Rollins asking the federal government to transfer the property to the county.</p><p>The land is officially the Pleasant Valley Ranger District Administrative Site, about 232.9 acres in the Tonto National Forest. A law signed in October directs the Secretary of Agriculture, through the Forest Service, to convey the site to Gila County, and the county had 180 days from that law to submit its written request. The county has run the land under a 20-year special use permit since 2021 and has been developing it into a retreat for veterans and their families.</p><p>The transfer is not finished. The county still has to confirm the expected waivers of federal environmental and historic preservation review, and arrange legal permanent access over a privately owned section of road. Chairman Humphrey voted no, saying the county should first settle who will operate the retreat and what the county’s responsibilities will be. Work toward a lease arrangement is continuing.</p>
@@ -530,9 +540,11 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> A county-owned home ground for the nearly 5,500 veterans in Gila County moved one step closer.</p>
     <div class="clear"></div>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-flood" data-hearth-title="Supervisors Look for a Way to Reach Homes Cut Off by Flood Water">
 <h3>Word from the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-featured2.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">Supervisors Look for a Way to Reach Homes Cut Off by Flood Water</p>
     <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
     <p>PAYSON — Gila County’s supervisors want a way for county crews to restore access to homes left cut off by flooding, even when the work would fall on private property.</p><p>Supervisor Cline raised the matter at the board’s December 15 meeting. Flooding in Young in November left residents stranded on the other side of a creek, on Election Day. County crews were able to repair some washed-out crossings because those crossings were covered by primitive road agreements, and they were unable to help residents at other crossings.</p><p>Cline said he is seeking emergency help to restore access, not routine care of private driveways. Deputy County Manager Joshua Beck told the board that an emergency declaration does not by itself give the county general authority to enter private land or rebuild private roads. The board discussed having property owners sign agreements allowing temporary access for emergency work and waiving the county’s liability, and the County Attorney’s Office is researching how Coconino County’s flood control district has handled like cases, and whether Gila County could take a like road. No plan was adopted at the meeting.</p>
@@ -540,9 +552,11 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> Why county crews could fix some washed-out crossings in Young and not others, and the agreement road the board is now weighing.</p>
     <div class="clear"></div>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-merchant" data-hearth-title="The Lookout · Prescott">
 <h3>Merchant of the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-merchant.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">The Lookout <span class="mtown">&middot; Prescott</span></p>
     <figure style="margin:0 0 8px 0"><img src="images/scroll-img-727d5348b3.jpg" alt="Engraving of a medieval birding shop, spyglasses and seed on the counter"><figcaption>At The Lookout, every bright bird at the window gets its name — and its seed.</figcaption></figure>
 Prescott’s birding shop — formerly Jay’s Bird Barn, serving the Hold for more than 20 years — blends bird seed to your own yard and birds, sells fine field optics from Swarovski and Vortex, and keeps a Hallmark card-and-gift side for good measure. The signature try: let the staff name the bright bird at your feeder and blend the seed it loves — reviewers say no shop in the state gives better bird counsel, by the Nine.
@@ -550,9 +564,11 @@ Prescott’s birding shop — formerly Jay’s Bird Barn, serving the Hold for m
 <p class="mvisit">1230 Willow Creek Rd., Prescott, AZ 86301. Hours: Monday–Saturday 8:30 AM–5:30 PM, closed Sundays. Phone (928) 443-5900. Price range: moderate. Good to know: the driveway turns off Black Drive, the side street — well worth the small hunt. &middot; <a href="https://www.thelookoutaz.com/">their scrying-mirror page (other travelers call it a ‘website’)</a></p>
         <p class="mwhy"><b>Why the Hearth sends you:</b> Winter birds crowd Rim Country feeders in the snow — The Lookout sends Hearth guests home with the right seed, the right glass, and a new bird named.</p>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-tales" data-hearth-title="The Snowball Tower Henny Rode to Glory">
 <h3>Tales from the Treeline</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-22-tale.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="taletitle">The Snowball Tower Henny Rode to Glory</p>
     <figure style="margin:0"><img src="images/scroll-img-0b9e4a8e46.jpg" alt="Engraving of Jethro carrying a tower of snowballs with Henny on top"><figcaption>Henny takes the summit while Flurry frosts the tower — and Jethro’s eyebrows.</figcaption></figure>
 <p>Jethro (the Mogollon Monster) woke to falling snow and declared a contest: who could stack snowballs highest before noon? He packed six great snowballs, stacked them on Gus’s widest tray, and lifted the whole tower over his head like a waiter in a mead hall, grinning fit to split.</p><p>Henny (the Hearth’s plump chicken) took one look at the top snowball, fluttered up the stack one ball at a time, and stood on the summit like a queen on a tower, unbothered as ever. Earl (an elk) stood very still nearby, taking himself seriously as the contest judge, while Flurry (a young ice-breathing dragon) breathed frost on each joint of the tower so it would hold — and frosted Jethro’s eyebrows for good measure.</p><p>Mabel (a wood elf) scored it all on a bark card and gave the tower full marks, Henny the crown, and Jethro a towel. That dang ol’ Jethro bowed so low the tower swayed — but it never fell, and Henny rode it the whole way to the porch.</p>
@@ -574,7 +590,7 @@ Prescott’s birding shop — formerly Jay’s Bird Barn, serving the Hold for m
 </div>
 </div>
 </div>
-<footer><div class="notebox">
+<footer data-hearth-exclude=""><div class="notebox">
 <p class="notehead">Ask the Hearth</p>
 <p class="notetext">Wouldst thou send a note to the publisher? Write it here on the page — no mail program need stand open. Muggy reads every note, answers it, or carries it to the Admin.</p>
 <button type="button" class="notebtn" id="note-open">Write a note to the Hearth</button>
@@ -855,5 +871,5 @@ window.addEventListener('afterprint',()=>{printing=false;apply()});
 document.getElementById('print').onclick=()=>window.print();
 apply();
 </script>
-</body>
+<script type="module" src="./shared/narration.mjs"></script></body>
 </html>
