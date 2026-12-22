@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -99,15 +99,15 @@
     color:#4a2a0e;white-space:nowrap;
   }
 </style>
-</head>
+<link rel="stylesheet" href="./shared/narration.css"></head>
 <body>
-  <a class="menu-back" href="https://morning-scroll-53x.pages.dev/">&larr; Back</a>
-  <a class="mh-help-tab" href="#parts" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="menu-back" href="https://morning-scroll-53x.pages.dev/" data-hearth-exclude="">← Back</a>
+  <a class="mh-help-tab" href="#parts" aria-label="help" data-hearth-exclude=""><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
 
   <h1>Help</h1>
-  <p class="sub">Stuck, or need a hand? The answers stand here.</p>
+  <div data-hearth-player=""></div><p class="sub">Stuck, or need a hand? The answers stand here.</p>
 
-  <div class="indexbox" id="parts">
+  <div class="indexbox" id="parts" data-hearth-exclude="">
     <p><b>The parts of this help:</b></p>
     <p><a href="#road">The paper, day by day</a></p>
     <p><a href="#reading">Reading the paper</a></p>
@@ -125,21 +125,21 @@
     <p><a href="#q-finding-loading">The list of papers will not stand.</a></p>
   </div>
 
-  <h2 id="road">The Paper, Day by Day</h2>
+  <section data-hearth-narrate="help-scroll-help-road" data-hearth-title="The Paper, Day by Day"><h2 id="road">The Paper, Day by Day</h2>
   <p>One new paper stands here each morning. The first page you meet is the list of all the papers, newest first. Today's paper stands at the head of the list. Tap it, and the paper opens.</p>
   <div class="flowbox"><div class="fname">The List of Papers</div><div class="fwhat">Every paper stands here, newest first, each with its date.</div></div>
-  <div class="flowarrow">&#8595;</div>
+  <div class="flowarrow">↓</div>
   <div class="flowbox"><div class="fname">Today's Paper</div><div class="fwhat">Tap the first paper in the list, and it opens.</div></div>
-  <div class="flowarrow">&#8595;</div>
+  <div class="flowarrow">↓</div>
   <div class="flowbox"><div class="fname">The Paper's Parts</div><div class="fwhat">The weather, the day's big story, what is on, one shop, and a tale.</div></div>
-  <p class="flowback">&#8617; The foot of the paper leads back to the list, and to the Hearth's menu.</p>
+  <p class="flowback">↩ The foot of the paper leads back to the list, and to the Hearth's menu.</p>
   <p>Each paper keeps its own date. A paper from last week reads just as it stood that morning. Nothing in an old paper changes.</p>
   <div class="stuck">
     <h3>If you are stuck — The Paper, Day by Day</h3>
     <p id="q-road-today"><b>Today's paper is not here yet.</b> A new paper stands each morning, and making it takes time. If the head of the list is yesterday's paper, today's is still being made. Look again later in the morning.</p>
   </div>
 
-  <h2 id="reading">Reading the Paper</h2>
+  </section><section data-hearth-narrate="help-scroll-help-reading" data-hearth-title="Reading the Paper"><h2 id="reading">Reading the Paper</h2>
   <p>At the top stands the paper's name and its date, told two ways. The dressed way names the day and the month in the old style. The plain date stands beside it, so you never have to work the dressed one out.</p>
   <p>Under the date stands the <b>weather box</b>, for Payson. It tells the day's high and low, the sun's rising and setting, and the day in four parts. A picture stands in the box: the house cats, Gandy and Maevy. The words under the picture tell what the cats are doing in it.</p>
   <p>Then the paper's parts stand in this order:</p>
@@ -160,22 +160,44 @@
     <p id="q-reading-picture"><b>A picture is too small to see well.</b> Tap the picture. It opens big, with its words under it. Tap anywhere on the screen, and you are back on the paper, where you were.</p>
   </div>
 
-  <h2 id="listening">Listening to the Paper</h2>
-  <p>You do not have to read the paper. You can hear it.</p>
-  <ul>
+  </section><section id="hearth-narration-scroll-help" class="hearth-narration-help" data-hearth-narrate="help-scroll-help-listening" data-hearth-title="Hear the Morning Scroll">
+  <h2 id="listening">Hear the Morning Scroll</h2>
+  <p>Let the Hearth's narrator read the paper aloud. Choose a narrator, then select a story or the whole edition.</p>
+  <ol>
+    <li><strong>Choose narrator:</strong> Pick a voice from the list. The first selection may take a little time while the voice loads onto your device.</li>
+    <li><strong>Listen to this section:</strong> Hear only that article, the day's events, the days ahead, the merchant feature, or the tale you selected.</li>
+    <li><strong>Listen to the whole page:</strong> Hear the current text edition from beginning to end, in the same order it appears on the paper.</li>
+    <li>Use <strong>Pause</strong>, <strong>Play</strong>, <strong>Start of section or section before</strong>, <strong>Next section</strong>, or <strong>Stop</strong> in the player. The <strong>Back 10 seconds</strong> and <strong>Forward 10 seconds</strong> controls move within the audio already generated. A different narrator starts the current part again in that voice.</li>
+  </ol>
+  <h3>Past Morning Scrolls</h3>
+  <p>Open an archived edition to hear the text available for that selected date. Some old editions are pictures of printed pages, rather than readable webpage text. For those editions the narrator reads only the available headline and summary. Open a full text edition when one is available. It will not read other hidden editions.</p>
+  <h3>When the narrator does not start</h3>
+  <p>Give the device a moment to prepare the voice. If the page says narration is unavailable, reload the page, choose a narrator, and try again. The story is not uploaded to an outside speech service; the voice is generated on your device. A secure webpage and a supported browser are required.</p>
+  <p>For assistance, report the version number shown at the bottom-right of the page, along with the page name and what happened.</p>
+<div class="stuck"><h3>If you are stuck — Hear the Morning Scroll</h3><p id="q-listening-sound"><b>I tapped Listen and hear nothing.</b> Check your device’s sound and volume. Wait for the selected voice to load. If narration is unavailable, reload the secure page and try again.</p><p id="q-listening-panel"><b>The listening panel has closed.</b> Stop closes the player. Select the same section to hear it again, or select Listen to the whole page.</p></div></section><!-- Original legacy listening help retained, now superseded.
+<h2 id="listening">Listening to the Paper</h2>
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<p>You do not have to read the paper. You can hear it.</p>
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<ul>
     <li>Each part of the paper carries its own <b>Listen</b> link, at its head. Tap it, and that part is read aloud.</li>
     <li>When the reading starts, a <b>panel</b> opens at the top right of the screen. The panel names the part you are hearing.</li>
     <li>The panel's buttons pause the reading, start it again, and stop it. One button goes back to the part before. One goes on to the part after.</li>
     <li>Left alone, the reading goes on by itself, part by part, in the paper's order. At the last part's end, the panel closes.</li>
     <li>The <b>Stop</b> button ends the reading and closes the panel at once.</li>
   </ul>
-  <div class="stuck">
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<div class="stuck">
     <h3>If you are stuck — Listening to the Paper</h3>
     <p id="q-listening-sound"><b>I tapped Listen and hear nothing.</b> First check the tablet's own sound: it must be on, and turned up. Then tap Listen once more. If the room is loud, hold the tablet closer.</p>
     <p id="q-listening-panel"><b>The listening panel has closed.</b> The panel closes when the reading ends, or when Stop is tapped. Nothing is lost. Tap any part's Listen link, and the reading starts again from that part.</p>
   </div>
+ -->
 
-  <h2 id="finding">Finding an Older Paper</h2>
+  <section data-hearth-narrate="help-scroll-help-finding" data-hearth-title="Finding an Older Paper"><h2 id="finding">Finding an Older Paper</h2>
   <p>The Scroll's first page is the list of all the papers. They stand newest first, each with its date. Scroll down the list to the day you want, and tap that paper.</p>
   <p>At the top of the list stands a <b>search box</b>. Type one word, or a few words, and the list shows the papers that hold those words. A place name works well. So does a shop's name, or a word from a tale.</p>
   <p>Clear the box, and the whole list stands again.</p>
@@ -185,7 +207,7 @@
     <p id="q-finding-loading"><b>The list of papers will not stand.</b> The list is a long one, and it takes a moment to be brought in. Wait a little. If it still does not stand, the tablet may have lost the internet — tell your host.</p>
   </div>
 
-  <h2 id="words">Words We Use</h2>
+  </section><section data-hearth-narrate="help-scroll-help-words" data-hearth-title="Words We Use"><h2 id="words">Words We Use</h2>
   <ul>
     <li><b>The dressed date</b> — the paper names its days and months in the old style. Sundas is Sunday, and Evening Star is December. The plain date always stands beside it. You never have to work the dressed one out.</li>
     <li><b>Hold</b> — in the paper's voice, a town and the country round it. Payson is a hold. So is Tonto Basin. The first line of a story names the hold it comes from.</li>
@@ -193,10 +215,10 @@
     <li><b>The Greybeards</b> — the line at the paper's foot names its makers in the house's dressed style. It reads: <i>The Greybeards of High Hrothgar — Publisher &amp; Proprietor</i>. It is the paper's own credit line.</li>
   </ul>
 
-  <h2 id="host">Still Stuck? Ask Thy Host</h2>
+  </section><section data-hearth-narrate="help-scroll-help-host" data-hearth-title="Still Stuck? Ask Thy Host"><h2 id="host">Still Stuck? Ask Thy Host</h2>
   <p>If this help does not hold your answer, ask your host at the Hearth, face to face. He can put any paper on the screen for you.</p>
   <p>The foot of each paper also carries a letter road: a link that writes to the Hearth by email. A note about the paper is welcome there.</p>
 
-  <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
-</body>
+  </section><p class="foot" data-hearth-exclude="">Mogollon's Hearth — where the Rim touches the sky.</p>
+<script type="module" src="./shared/narration.mjs"></script></body>
 </html>
