@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html data-hearth-secondary="ledger" lang="en">
 <head>
 <meta charset="utf-8" />
 <link rel="icon" type="image/png" sizes="32x32" href="ledger-icon-32.png">
@@ -161,6 +161,7 @@
   mark.term-hit.now { background:#ff9f1c; outline:2px solid #8a6a2a; outline-offset:1px; font-weight:700; }
   @media print { .termbar { display:none; } }
 </style>
+<link rel="stylesheet" href="shared/narration.css">
 </head>
 <body>
   <a class="mh-help-tab" href="help-ledger.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
@@ -697,5 +698,6 @@
   }).catch(showReadError);
 })();
 </script>
+<script type="module" src="secondary-adapter.mjs"></script>
 </body>
 </html>
