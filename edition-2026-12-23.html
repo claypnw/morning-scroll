@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" data-n="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="daypage-icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="daypage-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="daypage-icon-512.png">
+<link rel="apple-touch-icon" href="daypage-icon-180.png">
+<title>The Morning Scroll — Middas, the 23rd of Evening Star (This part of the paper could not be got for today - The day's starting notes is missing (the piece did not read: Expecting value: line 1 column 1 (char 0)). It will be filled in when it can.)</title>
+<style>
+*{box-sizing:border-box}
+:root{--n:2;--ink:#1a1a1a;--rule:#999;--gap:16px}
+html{background:#a08c62}
+body{margin:0;padding:0.32in 0.5in 0.55in;background:#f2e6c2;
+  box-shadow:0 2px 18px rgba(40,28,8,.5);
+  color:var(--ink);font:16px/1.14 Arial,Helvetica,sans-serif;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{max-width:100%}
+a{color:#1a1a1a;text-underline-offset:2px}
+h1,h2,h3,.kicker,.headline,.wtitle,.wmhead,.wxlabel,.mname,.taletitle,
+.fadhead,.dateline,.masthead{font-family:Georgia,'Times New Roman',serif}
+nav{position:sticky;top:0;z-index:4;background:#251c13;color:#ffefd1;display:flex;justify-content:center;align-items:center;gap:5px;padding:1px 2px;font:600 14px Arial,Helvetica,sans-serif;flex-wrap:wrap;row-gap:2px}
+nav .ctl-cols{display:flex;align-items:center;gap:5px;flex-wrap:nowrap;flex:0 0 auto}
+nav button{cursor:pointer;background:transparent;font:inherit;color:inherit;border:1px solid #998971;border-radius:4px;min-width:38px;min-height:18px;padding:1px 9px;touch-action:manipulation}
+nav button:hover,nav button[aria-pressed=true]{background:#f5db9a;color:#251c13}
+#print{margin-left:10px;background:#faf5e6;color:#251c13}
+nav button:focus-visible{outline:3px solid #dd942e;outline-offset:1px}
+main{padding:6px 0;max-width:1780px;margin:auto;overflow-wrap:anywhere}
+[data-n="1"] main{max-width:820px}
+p,h1,h2,h3,figure,ul{margin:0;padding:0}
+/* the masthead, in the published Scroll's own form */
+.masthead{text-align:center;border-bottom:4px double #1a1a1a;padding-bottom:3px}
+.masthead .nameplate{font-weight:900;font-size:36pt;letter-spacing:1.5px;margin:0;line-height:1.0;font-variant:small-caps;white-space:nowrap}
+.masthead .dedication{font-variant:small-caps;letter-spacing:2px;font-size:10pt;margin:2px 0 0 0}
+.masthead .motto{font-style:italic;font-size:9.5pt;margin:1px 0 0 0}
+.masthead .publisher{font-variant:small-caps;letter-spacing:2px;font-size:9.5pt;font-weight:bold;margin:2px 0 0 0}
+.dateline{font-size:8.5pt;font-variant:small-caps;letter-spacing:0.5px;border-bottom:1px solid #1a1a1a;padding:3px 2px;margin-bottom:6px;text-align:center;word-spacing:6px}
+.dateline .sec{white-space:nowrap}
+/* the weather: one open strip across the whole width */
+.weather,.wxrow1,.wxrow2,.wmoonrow{display:flex;align-items:center;justify-content:space-evenly}
+.weather{border-bottom:3px double #1a1a1a;padding:3px 0;font-size:13px}
+.wxrow1{flex:1;gap:6px}.wxrow2{width:34%}.wxbox{width:25%;border-left:1px solid var(--rule)}
+.wimg{width:22%;max-width:155px}.wimg img{width:82%;border:1px solid #1a1a1a}.wcap,.wmcap,.wmtrend{font-style:italic;font-size:12px;line-height:1.07}
+.wtitle,.wxtemp,.wmhead,.wxlabel{font-weight:bold}.wtitle{font-size:17px}
+.wmoons{width:24%;max-width:184px}.wmoon{width:30%}.wmoon img{width:100%;max-width:42px}.wxpics img{width:47%;max-width:49px;border:1px solid #1a1a1a}
+.kicker{font-size:13px;text-align:center;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.headline{text-align:center;font-size:clamp(22px,2.55vw,42px);line-height:1.02;margin:2px 0 5px}
+.flow{column-count:var(--n);column-gap:var(--gap);column-rule:1px solid var(--rule);text-align:justify;hyphens:auto}
+.flow+.flow{margin-top:5px}
+.flow p,.subev{margin:0 0 3px;orphans:2;widows:2}
+.flow figure{float:left;width:34%;max-width:228px;margin:2px 8px 2px 0;break-inside:avoid}
+.flow figure img{width:100%;display:block;border:1px solid #1a1a1a}
+figcaption{font-size:.8em;line-height:1.05;font-style:italic;text-align:left;padding-top:2px;color:#444}
+.writermark,.holdbanner{height:1.35em;vertical-align:middle;margin-right:4px}
+h3,.byline{border-top:2px solid #1a1a1a;padding:2px 0;line-height:1.05;font-weight:700;clear:both;break-after:avoid;break-inside:avoid;text-align:left;font-size:1.13em;font-variant:small-caps}
+.byline{font-size:.93em;font-style:italic}
+.listen{margin:6px 0 0 0;text-align:right}
+.listen.top{margin:0 0 6px 0;break-inside:avoid}
+.listen a{display:inline-block;padding:3px 12px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;text-decoration:none;font-style:normal;font-size:9pt;font-family:Georgia,'Times New Roman',serif}
+.mname,.taletitle{font-weight:bold;font-size:1.11em;text-align:left;line-height:1.07;break-after:avoid}
+ul{list-style:none}.dat{display:block;border-top:1px solid var(--rule);padding:2px 0;break-after:avoid;text-align:left}.subev{display:block}
+.mvisit,.msrc{font-size:.91em}.mquote{font-style:italic}
+.clear{clear:both}
+.fillerad{border:3px double #7c2d1a;background:#f5e0d3;padding:4px 7px;margin:5px 0 3px;display:flow-root;text-align:center;break-inside:avoid;font-size:.94em}
+.fadart{float:left;width:16%;max-width:170px;margin-right:9px}.fadhead,.fadsub,.fadtag{display:inline;margin-right:6px;font-weight:bold}.fadhead{font-size:1.23em;color:#7c2d1a}.fadfoot,.fadtag{font-size:.88em;font-style:italic}
+footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0 4px}
+.colophon{margin-top:4px;border-top:4px double #1a1a1a;padding-top:4px;font-size:8.5pt;font-style:italic;text-align:center;color:#444}
+.contact-btn{display:inline-block;margin-top:6px;padding:4px 18px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;text-decoration:none;font-style:normal;font-size:9.5pt}
+.contact-addr{display:inline-block;margin-top:3px;font-style:normal;font-size:7.5pt;color:#5a4a2e}
+@media screen and (max-width:1040px){.weather{display:block}.wxrow2{width:100%;border-top:1px solid var(--rule);margin-top:3px;padding-top:2px}.wxbox:first-child{border:0}.wxpics img{max-width:34px}.wxmain,.wxpics{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}.wxmph{margin-left:3px}}
+@media screen and (max-width:700px){body{padding:10px 12px 22px}.masthead .nameplate{font-size:20pt;letter-spacing:1px}}
+@media screen and (max-width:650px){:root{--gap:10px}main{padding:5px 0}.wimg,.wmoons{width:45%;max-width:none}.wimg img{width:90px}.wbody{order:-1;width:100%}.wxrow1{flex-wrap:wrap}.wxpics{max-width:75px}.dateline{font-size:12px}nav{gap:3px;font-size:12px}nav button{min-width:30px;padding:4px 6px}#print{margin:0}.weather{font-size:12px}.headline{font-size:23px}nav .ctl-cols{gap:3px}nav #read-controls{gap:4px}nav #read-controls button{font-size:14px;padding:0 5px}nav #read-controls .rc-word{font-size:11px}nav #read-controls #zoom-level{width:3.2em}a.menu-back{top:6px;left:6px;padding:5px 9px;font-size:10pt}}
+@media screen and (max-width:379px){nav .ctl-cols>span,nav #read-controls .rc-word{display:none}}
+@media screen{.narrow .flow{font-size:15px;text-align:left}.narrow .flow figure{width:100%;max-width:none;float:none;margin:2px auto 4px}.narrow .listen{font-size:12px}.tiny .flow{font-size:14px}.tiny .listen{float:none;display:block;margin:0}.tiny .flow figure{width:100%}}
+@page{size:letter;margin:.34in}
+@media print{nav,footer .more{display:none!important}body,main,[data-n] main{background:white;color:black;padding:0;max-width:none;box-shadow:none}body{font-size:10pt;--gap:10pt}.flow{font-size:10pt;line-height:1.12}h1{font-size:29pt}.headline{font-size:20pt}.dateline,.weather,.wcap,.wmcap,.wmtrend,.wxbox,footer{font-size:8pt}.wtitle{font-size:10pt}.wxrow2{width:36%}.listen{font-size:8pt}.flow figure{width:39%}[data-n="4"] .flow,[data-n="3"] .flow{text-align:left;font-size:9.5pt}[data-n="4"] .flow figure,[data-n="3"] .flow figure{float:none;width:82%;margin:2px auto 4px}a{color:black}.fillerad{font-size:9pt}}
+
+/* Truth or Troll — today's card in the weather strip, yesterday's at the foot */
+/* The Admin's order, 2026-12-21: the background picture stands well faded with its colors reduced (opacity .3, saturate .35), the way the faded background pictures stand in Brews of the Hearth, and every letter in the card stands in rust #7c2d1a — the Scroll's own rust — so the words read clear over the picture. The date bar keeps its cream letters on its own solid dark bar; it does not stand over the picture. */
+/* The Admin's pick, 2026-12-21: Example 2, the open ledger — no boxes anywhere in the card; sections stand open, separated by bold green lines across and by space. A smaller, wide-spaced head with the green line under it; the most air above the claim; the verdict and — by the Nine. on one baseline; the fun line closes after its own line and a long gap. The example's measures are scaled to the card's standing places in the strip and the bottom band. */
+.tot{border:2px solid #33502a;position:relative;overflow:hidden;background:#e7efdb;text-align:center}
+.totbg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3;filter:saturate(.35)}
+.totin{position:relative;display:flex;flex-direction:column;height:100%}
+.totdate{background:#243618;color:#ffefd1;font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;letter-spacing:1px;font-size:13px;line-height:1.2;padding:4px 6px}
+.totdate .totreg{display:block;font-size:11.5px;letter-spacing:.3px}
+.totname{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-variant:small-caps;letter-spacing:2.5px;font-size:20px;line-height:1.05;margin:10px 4px 0;color:#7c2d1a}
+.totsub{font-variant:small-caps;font-weight:700;letter-spacing:1.2px;font-size:10.5px;color:#7c2d1a;margin:2px 6px 0}
+.totrule{border-top:3px solid #33502a;margin:7px 0 0}
+.totrule2{border-top:3px solid #33502a;margin:16px 0 0}
+.totclaim{margin:18px 8px 0;padding:0 4px;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:15.5px;line-height:1.2;color:#7c2d1a}
+.totask{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:20px;line-height:1.1;margin:auto 4px 0;padding:6px 0 7px;color:#7c2d1a}
+.totverdictline{margin:4px 4px 0}
+.totverdict{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:29px;letter-spacing:1px;line-height:1.05;color:#7c2d1a}
+.totby{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:14px;color:#7c2d1a}
+.totfun{font-size:13.5px;font-weight:700;line-height:1.2;margin:14px 8px 7px;padding:0 4px;color:#7c2d1a}
+.tottoday{flex:0 0 23.5%;margin-left:8px;align-self:stretch}
+.bottomband{display:flex;gap:10px;align-items:stretch;margin:5px 0 3px}
+.bottomband .fillerad{flex:1;min-width:0;margin:0}
+.bottomband .totyday{flex:0 0 332px}
+[data-n="1"] .weather{flex-wrap:wrap}
+[data-n="1"] .tottoday{flex:1 1 100%;margin:6px 0 2px}
+@media screen and (max-width:1040px){.tottoday{margin:6px 0 2px}}
+@media screen and (max-width:700px){.bottomband{flex-direction:column}.bottomband .totyday{flex:none}}
+@media print{.totbg{display:none}}
+
+/* Ask the Hearth — the note box at the foot and its small window */
+.notebox{border:2px solid #7a5c2e;background:#efe0bc;padding:8px 12px;margin:2px 0 6px;text-align:center}
+.notehead{font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:15pt;margin:0 0 2px}
+.notebox .notetext{font-size:10.5pt;margin:0 0 6px}
+.notebtn{display:inline-block;padding:5px 18px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;font-family:Georgia,'Times New Roman',serif;font-size:10.5pt;cursor:pointer}
+.notebtn2{background:transparent}
+.notewin{position:fixed;inset:0;background:rgba(20,14,6,.55);display:none;align-items:center;justify-content:center;z-index:9600;padding:14px}
+.notewin.open{display:flex}
+.notecard{background:#f2e6c2;border:2px solid #7a5c2e;box-shadow:0 6px 30px rgba(0,0,0,.6);max-width:540px;width:100%;max-height:92vh;overflow:auto;padding:14px 18px;text-align:left;color:#1a1a1a}
+.notecard .notetext{font-size:10.5pt;margin:0 0 8px}
+.notelabel{display:block;font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:11pt;margin:8px 0 3px}
+.notecard textarea,.notecard input[type="email"]{width:100%;box-sizing:border-box;font:11pt Arial,Helvetica,sans-serif;padding:6px;border:1px solid #7a5c2e;background:#fdf8ea;color:#1a1a1a}
+.notetrap{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.notestatus{font-style:italic;font-size:10.5pt;min-height:1.2em;margin:8px 0 0}
+.noterow{display:flex;gap:10px;margin-top:8px}
+@media print{.notebox,.notewin{display:none!important}}
+
+/* SEGMENTED FORM (the Admin's pick, 2026-12-21; live 2026-12-22): every
+   tall or wide piece stands between the column sections, never inside
+   the flow — the sheet of the proven test copy, carried whole */
+/* the rim band: the settled size; the picture zoomed out about two
+   times — sky, the Rim, and the valley in one wide thin strip */
+.rimband{margin:3px 0 1px}
+.rimband img{width:100%;height:.42in;object-fit:fill;display:block;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+/* a band between column sections: full width, its own height, its
+   content filling it — nothing stands inside a column run */
+.segband{margin:7px 0;break-inside:avoid}
+.picband{border:2px solid #7a5c2e;background:#efe0bc;padding:6px 7px;text-align:center}
+.picband img{width:100%;height:210px;object-fit:cover;display:block;border:1px solid #1a1a1a}
+.picband .fillhead{font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:12.5pt;margin:0 0 4px;text-align:center}
+.picband .fillcap{font-style:italic;font-size:.85em;line-height:1.2;margin:4px 2px 1px;color:#333}
+.adband{border:3px double #7c2d1a;background:#f5e0d3;padding:7px 10px;display:flow-root;text-align:left}
+.adband img{float:left;width:300px;height:118px;object-fit:cover;border:1px solid #1a1a1a;display:block;margin-right:12px}
+.adband .adtext{min-width:0}
+.adband .fadtag{font-variant:small-caps;letter-spacing:1px;font-size:.78em;margin:0}
+.adband .fadhead{font-size:1.02em;color:#7c2d1a;font-weight:bold;margin:2px 0 4px}
+.adband .fadcopy{font-size:.88em;line-height:1.25;margin:0 0 3px}
+.adband .fadfoot{font-size:.82em;font-style:italic;margin:2px 0 0}
+.adband .fadfoot a{color:#7c2d1a;font-weight:bold;font-style:normal}
+/* yesterday's Truth or Troll card on its own band, at a wide measure,
+   its height its own — no band mate to stretch it */
+.totband .tot{width:min(680px,100%);margin:0 auto}
+.totband .totin{height:auto}
+/* the bottom advertisement on its own band: centered in its box and
+   tightened, its words filling it, as refined at the Admin's word */
+.botband .fillerad{text-align:center;padding:4px 6px;margin:0}
+.botband .fillerad .fadart{float:none;display:block;margin:4px auto 5px;width:225px;max-width:72%;height:auto!important}
+.botband .fillerad .fadhead,.botband .fillerad .fadsub,.botband .fillerad .fadtag{display:block;text-align:center;margin-right:0}
+.botband .fillerad .fadcopy,.botband .fillerad .fadfoot{text-align:center;max-width:48ch;margin-left:auto;margin-right:auto}
+@media screen and (max-width:700px){.adband img{float:none;width:100%;height:130px;margin-right:0;margin-bottom:5px}}
+@media print{.picband img{height:120px}.adband img{height:80px}}
+</style>
+<style>
+/* The reading controls' sheet (2026-11-28): the zoom bar's look —
+   the story player's own black rounded bar, white shapes and
+   words — and the full-screen picture view's. Layout only.
+   (2026-12-22, the Admin's pick A and D together: the bar may wrap
+   to two rows on a narrow screen, and under 480px its controls
+   shrink — see the media block at the foot of this sheet.) */
+#read-controls { position: static;
+  z-index: auto;
+  display: flex; align-items: center; flex-wrap: wrap;
+  justify-content: center; gap: 6px; width: fit-content;
+  max-width: calc(100vw - 24px); margin: 0;
+  background: transparent; border-radius: 0; padding: 0 2px;
+  box-shadow: none;
+  font-family: Arial, Helvetica, sans-serif; color: #fff; }
+/* Room for the fixed bar (2026-12-10): on screen the sheet's top
+   padding grows past the bar's height, so when the page first
+   opens the bar floats over the sheet's top edge room, clear of
+   the nameplate under it; the paper scrolls under the bar from
+   there. Print drops the bar, as it drops the Menu button, and
+   keeps the paper's own measure. */
+
+@media print { #read-controls { display: none; } }
+#read-controls .rc-word { font-size: 12px; font-weight: 700;
+  letter-spacing: .4px; }
+#read-controls button { background: transparent; border: none;
+  color: #fff; font-size: 15px; font-weight: 700; line-height: 1;
+  padding: 0 6px; border-radius: 8px; cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif; }
+#read-controls button:active { background: #333; }
+#read-controls #zoom-level { font-size: 12px; width: 3.6em;
+  text-align: right; font-variant-numeric: tabular-nums;
+  background: transparent; border: none; color: #fff;
+  font-family: Arial, Helvetica, sans-serif; font-weight: 700;
+  padding: 2px 0; cursor: text; }
+#read-controls #zoom-level:focus { outline: 2px solid #fff;
+  outline-offset: 1px; border-radius: 6px; }
+#paper-wrap img { cursor: zoom-in; }
+#pic-view { display: none; }
+#pic-view.open { display: flex; position: fixed; inset: 0;
+  z-index: 10001; background: rgba(12,9,4,.95);
+  flex-direction: column; align-items: center;
+  justify-content: center; padding: 16px; box-sizing: border-box;
+  cursor: zoom-out; }
+#pic-view img { max-width: 100%; max-height: 84vh;
+  object-fit: contain; box-shadow: 0 6px 30px rgba(0,0,0,.6); }
+#pic-view .pv-cap { color: #f2e6c2; font-style: italic;
+  font-size: 14px; margin: 12px 0 0 0; text-align: center; }
+#pic-view .pv-back { color: #ccc; font-size: 12.5px;
+  margin: 6px 0 0 0; font-family: Arial, Helvetica, sans-serif; }
+@media (max-width: 480px) {
+  #read-controls { gap: 7px; padding: 6px 10px; }
+  #read-controls button { font-size: 17px; padding: 3px 7px; }
+  #read-controls .rc-word { font-size: 12px; }
+  #read-controls #zoom-level { font-size: 12px; width: 3.2em; }
+}
+</style>
+<style>
+/* The maps corner (2026-11-11): the standing atlas link in the
+   masthead's right flank. The box is sized to stand inside the
+   masthead, beside the dedication lines and above the double
+   rule; on a narrow screen it narrows with the sheet. */
+.mapscorner { float: right; width: 1.55in; margin: 1px 0 2px 10px;
+  border: 1.5px solid #7a5c2e; border-radius: 6px; background: #e7d3a3;
+  padding: 4px 6px 5px; text-align: center; }
+.mapscorner a { display: block; color: #3a2a12; text-decoration: none;
+  font-size: 10pt; font-weight: bold; line-height: 1.25; }
+@media (max-width: 700px) {
+  .mapscorner { width: 1.3in; }
+  .mapscorner a { font-size: 9pt; }
+}
+</style>
+<style>
+/* The past-scrolls corner (2026-12-08): the standing archive
+   button in the masthead's left flank, the maps corner's twin. */
+.pastscrolls { float: left; width: 1.55in; margin: 1px 10px 2px 0;
+  border: 1.5px solid #7a5c2e; border-radius: 6px; background: #e7d3a3;
+  padding: 4px 6px 5px; text-align: center; }
+.pastscrolls a { display: block; color: #3a2a12; text-decoration: none;
+  font-size: 10pt; font-weight: bold; line-height: 1.25; }
+@media (max-width: 700px) {
+  .pastscrolls { width: 1.3in; }
+  .pastscrolls a { font-size: 9pt; }
+}
+</style>
+<style>
+/* The Menu button (Clay, 2026-12-08): top left, the same dress
+   as the Trails and archive buttons; print drops it. */
+.menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
+  display: inline-block; padding: 8px 14px; color: #e8b64c;
+  background: rgba(24,15,9,.88); border: 2px solid #8f8068;
+  border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700; font-size: 11pt; text-decoration: none; }
+@media print { .menu-back { display: none; } }
+</style>
+<style>
+  /* THE HELP TAB (the standing drawing), redrawn on this test page
+     at the Admin's word, 2026-12-18: a bandage with its cloth pad
+     in the middle — the pad's edges and inset shading show — the
+     dotted sticky ends at either side, and the word help written
+     on the pad. The whole bandage is the button. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:60px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:flex;align-items:stretch;width:54px;height:21px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:10px;background-color:#d9a05f;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+    overflow:hidden;
+  }
+  .mh-help-end{
+    flex:1 1 auto;
+    background-image:radial-gradient(circle,#b57e3e 1.2px,rgba(0,0,0,0) 1.4px);
+    background-size:6px 6px;background-position:center;
+  }
+  .mh-help-pad{
+    flex:0 0 23px;background-color:#f2e3ba;
+    border-left:2px solid #8a5a28;border-right:2px solid #8a5a28;
+    box-shadow:inset 0 2px 3px rgba(90,55,15,.6),inset 0 -1px 2px rgba(90,55,15,.4);
+    display:flex;align-items:center;justify-content:center;
+    font-size:9px;font-weight:bold;letter-spacing:.2px;line-height:1;
+    color:#4a2a0e;white-space:nowrap;
+  }
+  @media print { .mh-help-tab { display: none; } }
+</style>
+<link rel="stylesheet" href="./shared/narration.css">
+</head>
+<body>
+<a class="mh-help-tab" data-hearth-exclude="" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
+<a class="menu-back" data-hearth-exclude="" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
+<nav aria-label="Newspaper layout" data-hearth-exclude=""><span class="ctl-cols"><span>Columns</span><button data-mode="1" aria-pressed="false" aria-label="1 column layout">1</button><button data-mode="2" aria-pressed="false" aria-label="2 column layout">2</button><button data-mode="3" aria-pressed="false" aria-label="3 column layout">3</button><button data-mode="4" aria-pressed="false" aria-label="4 column layout">4</button><button data-mode="Auto" aria-pressed="true" aria-label="Auto column layout">Auto</button></span><button id="print">Print / Save PDF</button>
+<div id="read-controls" role="group" aria-label="Paper size controls">
+  <span class="rc-word">Zoom</span>
+  <button id="zoom-out" type="button" aria-label="Make the paper smaller">&minus;</button>
+  <button id="zoom-in" type="button" aria-label="Make the paper bigger">+</button>
+  <input id="zoom-level" type="text" inputmode="numeric" autocomplete="off" value="100%" aria-label="Paper size, in percent. Tap and type a number to set it.">
+</div>
+</nav>
+<main>
+<div class="masthead">
+  <p class="nameplate">The Morning Scroll</p>
+  
+  <div class="pastscrolls"><a href="https://morning-scroll-53x.pages.dev/">Past Morning Scrolls</a></div>
+  <div class="mapscorner"><a href="https://claypnw.github.io/mogollon-s-hearth-build-page/maps/">World of Nirn &mdash; the maps</a></div>
+  <p class="dedication">Made Exclusively for the Mogollon&rsquo;s Hearth Guests</p>
+  <p class="motto">&ldquo;All the news worth knowing before the mead hall opens.&rdquo;</p>
+  <p class="publisher">The Greybeards of High Hrothgar &mdash; Publisher &amp; Proprietor</p>
+</div>
+<div class="rimband"><img src="images/rim-band.jpg" alt="The Mogollon Rim from Baker Butte above Payson, zoomed out: a little sky, the snowy ridge, and the valley below"></div>
+<div class="dateline"><span class="sec">Payson, Arizona</span> &middot; <span class="sec">Morning Edition &mdash; Vol. 2612, No. 23</span> &middot; <span class="sec">Price: One Septim</span></div>
+<div data-hearth-player=""></div>
+<div class="weather">
+ <div class="wxrow1">
+  <div class="wimg">
+    <img src="images/scroll-img-b3a367dcd8.jpg" alt="The Hearth's cats in today's weather">
+    <div class="wcap">This part of the paper could not be got for today - The Gandy and Maevy weather picture and its caption is missing (the piece file's checksum does not match its finish record). It will be filled in when it can.</div>
+  </div>
+  <div class="wbody">
+    <div class="wtitle">Skies O&rsquo;er the Hold &nbsp; <span class="wnow">0&deg; / 0&deg;</span> &nbsp; <span class="wcond">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</span></div>
+    <div class="wcall">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div>
+    <div class="wdet">Wind This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can. &nbsp;&middot;&nbsp; Feels like 0&deg; &nbsp;&middot;&nbsp; UV This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can. &nbsp;&middot;&nbsp; Rain This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div>
+    <div class="wdet">Sunrise This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can. &nbsp;&middot;&nbsp; Sunset This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can. &nbsp;&middot;&nbsp; Tomorrow &mdash; This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div>
+  </div>
+  
+  <div class="wmoons"><div class="wmhead">The Moon&rsquo;s Reckoning</div><div class="wmoonrow"><figure class="wmoon "><img src="images/scroll-img-889b8a988a.jpg" alt="The moon, Full Moon" /></figure><figure class="wmoon tonight"><img src="images/scroll-img-ae659f3add.jpg" alt="The moon, Full Moon" /></figure><figure class="wmoon "><img src="images/scroll-img-85a851dddd.jpg" alt="The moon, Full Moon" /></figure></div><div class="wmcap">Yesterday &middot; Tonight (Full Moon) &middot; Tomorrow</div><div class="wmtrend">waning toward the new moon</div></div>
+ </div>
+ <div class="wxdiv"></div>
+ <div class="wxrow2"><div class="wxbox"><div class="wxlabel">Morning</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">0&deg;</div><div class="wxcond">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div></div><div class="wxpics"><img src="images/scroll-img-0efa1fc163.jpg" alt="The sky at morning"><img class="wxsock" src="images/scroll-img-6e9dc3cf3d.jpg" alt="The windsock at morning"><div class="wxmph">0 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Noon</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">0&deg;</div><div class="wxcond">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div></div><div class="wxpics"><img src="images/scroll-img-399011ed38.jpg" alt="The sky at noon"><img class="wxsock" src="images/scroll-img-66895c368d.jpg" alt="The windsock at noon"><div class="wxmph">0 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Late Afternoon</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">0&deg;</div><div class="wxcond">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div></div><div class="wxpics"><img src="images/scroll-img-c88a5cecb4.jpg" alt="The sky at late afternoon"><img class="wxsock" src="images/scroll-img-1eba0c6e88.jpg" alt="The windsock at late afternoon"><div class="wxmph">0 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Evening</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">0&deg;</div><div class="wxcond">This part of the paper could not be got for today - Weather is missing (no finish record stands for this piece). It will be filled in when it can.</div></div><div class="wxpics"><img src="images/scroll-img-55bc9f17da.jpg" alt="The sky at evening"><img class="wxsock" src="images/scroll-img-6e9dc3cf3d.jpg" alt="The windsock at evening"><div class="wxmph">0 mph</div></div></div></div></div>
+
+<div class="tot tottoday">
+<img class="totbg" src="images/truth-troll-today.jpg" alt="">
+<div class="totin">
+<div class="totdate">Middas, the 23rd of Evening Star<span class="totreg">(Wednesday, December 23, 2026)</span></div>
+<div class="totname">Truth or Troll</div>
+<div class="totrule"></div>
+<p class="totclaim">The red parts of a poinsettia are leaves, not flower petals.</p>
+<div class="totrule2"></div>
+<div class="totask">What dost thou think?</div>
+</div>
+</div>
+</div>
+<div class="headtxt">
+    <p class="kicker">Around the Holds &middot; The Week Ahead</p>
+    <h1 class="headline">Recovery Help Renewed Through 2027, and One Regional SWAT Team for County and Town</h1>
+  </div>
+<section class="flow">
+<div data-hearth-narrate="scroll-lead" data-hearth-title="Recovery Help Renewed Through 2027, and One Regional SWAT Team for County and Town"><p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson, Ariz.</p>
+  
+  <figure class="frontpic">
+    <img src="images/scroll-img-b28880de45.jpg" alt="Front page engraving">
+    <figcaption>Helpers hand aid to waiting townsfolk while county and town guards shake hands as one watch beneath the Rim.</figcaption>
+  </figure>
+  <p class="lead">Well met, traveler, and a merry Middas to you — morning light stands soft on the pines, Christmas Eve is one sleep away, and the Hold settles into its quiet, glad week, by the Nine. Inside: Gila County renews its $650,000 opioid recovery contract through 2027, to cut the waitlist and reach folks at the very moment help matters most, and the county and Payson police join hands in one regional SWAT team through 2028. There is a pointer to watch as well — a new Circle K planned for the corner of the Beeline Highway and West Rumsey Drive in Payson, told in full among today’s happenings. And the days ahead run warm: storytime and skating in Payson today, the last film night in Sedona, Christmas Eve services tomorrow, and a free Christmas dinner table waiting in Prescott.</p>
+</div>
+  <div data-hearth-narrate="scroll-today" data-hearth-title="Happening in the Holds Today"><h3 class="evhead">Happening in the Holds Today</h3>
+  
+  <ul class="eventlist">
+    <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e4a707d8b9.jpg">Payson</b><span class="subev">&mdash; <a href="https://rimcountryinsider.com/winter-break-with-kids-payson/"><b>Storytime Babies at Payson Public Library</b></a> — Wednesday, Dec. 23, 10:30 AM, at Payson Public Library, 328 N. McLane Road, Payson. The library's Wednesday-morning circle for the smallest folk in the Hold, with board books, songs, and a gentle half hour among neighbors. Parents and grandparents are welcome to sit in, browse the shelves after, and warm up out of the winter air. It is free, and a kind start to a quiet Christmas week. Holiday hours can shift the schedule, so a quick check with the library before you go is wise.</span><span class="subev">&mdash; <a href="https://rimcountryinsider.com/winter-break-with-kids-payson/"><b>Payson Ice Rink</b></a> — Wednesday, Dec. 23, open today near Julia Randall Elementary on West Main Street, Payson. The Town of Payson's outdoor rink stands open for its season, Dec. 13 to Jan. 10, with 50-minute sessions for $10 and season passes for $100. Skaters of every age can take a turn, with hockey and figure-skating classes and igloo rentals on the Town's list. Bring gloves, for Payson evenings drop below freezing even when the day is mild. Book a session through Payson Parks and check its page for today's session times before you head out.</span><span class="subev">&mdash; <a href="https://www.marcusmillichap.com/news-events/press/2026/12/12-10-26-7-point-36-acres-payson-arizona"><b>Pointer for the headline bench: a new Circle K planned in Payson</b></a> — noted Wednesday, Dec. 23, for the parcel at 400 N. Beeline Highway, Payson. Circle K has bought 7.36 acres at the corner of State Route 87 and West Rumsey Drive in Payson for $2 million, and plans a gas station and convenience store there. No start date for building had been set when the sale was announced on Dec. 10, so this is a pointer to watch, not a grand opening to attend. The sale notice also reports growing developer interest in Payson, with two more land listings drawing inquiries. Every fact here was checked against the broker's own announcement before it was named.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e733864f69.jpg">Sedona</b><span class="subev">&mdash; <a href="https://sedonafilmfestival.com/event/tutu/"><b>Last Day of the Film Festival Premieres: 'Tutu'</b></a> — Wednesday, Dec. 23, 6:30 PM, at the Alice Gill-Sheldon Theatre, 2030 W. State Route 89A, Sedona. Today is the final day of the Sedona International Film Festival's four premieres, and 'Tutu' tells of Archbishop Desmond Tutu, a moral compass and champion of justice, through footage never seen before. Tickets are $12, or $9 for Film Festival members, and the box office answers at 928-282-1177. Its companions end today too: 'Ash and Crayons' at 3:30 PM, 'Bitter Christmas' at 4:00 PM, and 'November 1963' at 7:00 PM, all at 2030 W. State Route 89A, Sedona. A warm theater among the red rocks is a grand hall for the last film night before Christmas.</span><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-18-26/"><b>Sound Healing at Down Dog Sedona</b></a> — Wednesday, Dec. 23, 4:00 PM to 5:00 PM, at Down Dog Sedona, 1785 W. State Route 89A, Suite 1B, Sedona. A peaceful hour of restorative sound in a garden-level studio, with mats and blankets provided for everyone who comes. It is a calm pause before the Christmas rush, well suited to guests who want quiet rather than a crowd. Register with the studio ahead, as the listing asks guests to sign up in advance. Dress warmly for the walk back out into the Sedona evening.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-7e35597c14.jpg">Show Low</b><span class="subev">&mdash; <a href="https://itsshowlow.com/christmas-and-holiday-events/"><b>Deck the Trail Walk and Vote</b></a> — Wednesday, Dec. 23, on now through Monday, Dec. 28 at 9:00 AM, at the Meadow Trail, 769 S. White Mountain Road, Show Low. Walk the paved Meadow Trail at your own pace, take in the decorated trail, and cast a vote for the display you like best. The City of Show Low's listing gives no daily hours or price, so treat it as an early, unhurried outing rather than a late-night light show. The trail itself runs about a mile and a half, with parking and restrooms at the trailhead in Show Low. Dress in layers, for White Mountain mornings are cold.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-af9299f669.jpg">Prescott</b><span class="subev">&mdash; <a href="https://prescottplaces.com/christmas-in-prescott"><b>Kids Week Free at Heritage Park Zoo</b></a> — Wednesday, Dec. 23 through Sunday, Dec. 27, at Heritage Park Zoological Sanctuary, 1403 Heritage Park Rd., Prescott. The zoo's holiday gift to families runs through the Christmas weekend, a winter-break outing among the animals above Willow Lake in Prescott. Young visitors are the guests of honor, and grandparents bringing grandchildren will find plenty to look at together. On Friday and Saturday nights the same grounds glow with WildLights from 6:00 PM to 9:00 PM. Dress for cold air after dark, and check the zoo for each day's hours before you go.</span><span class="subev">&mdash; <b>Bingo and Music Bingo Nights</b> — Wednesday, Dec. 23, from 6:00 PM, at rooms on Cortez and Montezuma Streets, Prescott. Two easygoing game nights stand on Prescott's calendar tonight: Bingo &amp; Brews at 219 N. Cortez St., Suite D, Prescott, and '80s Music Bingo and Ladies Night at 114 N. Montezuma St., Prescott, from 7:00 PM. Both are the mead-hall kind of evening — sit down, mark your card, and sing along when an old favorite turns up. They suit neighbors who want company the night before Christmas Eve without a long drive home. Check each room's own page for tonight's start time before you set out.</span></li>
+  </ul>
+</div>
+  <div data-hearth-narrate="scroll-ahead" data-hearth-title="The Days Ahead"><h3 class="evhead">The Days Ahead</h3>
+  
+  
+  <ul class="eventlist">
+    <li><b class="dat">Thu, Dec. 24</b><span class="subev">&mdash; <a href="https://rimcountryinsider.com/christmas-eve-services-payson/"><b>CCV Payson's Special Christmas Eve Service</b></a> — Thursday, Dec. 24, 5:30 PM to 6:15 PM, at Sawmill Theatres, 201 W. Main St., Payson. A short 45-minute family service unique to Payson, with Christmas songs, hot cocoa, and photos by the Christmas tree. The heart of it is the message of Jesus' birth, told plainly for children and grown folk alike. It ends in good time for supper at home, which makes it the town's traditional start to Christmas Eve. Arrive a little early, for the theater fills on this night in Payson.</span><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-18-26/"><b>Christmas Eve Service: Candlelight, Carols, and The Christmas Story</b></a> — Thursday, Dec. 24, 4:00 PM, at 110 Indian Cliffs Rd., Sedona. A traditional candlelight service with carols and the Christmas story, in the quiet of the red rocks on Christmas Eve. No tickets are listed, and every guest is welcome to simply come and sit among neighbors. Arrive about 15 minutes early to find a seat before the candles are lit. It is an early service, so families can be home well before night is deep in Sedona.</span></li>
+  <li><b class="dat">Fri, Dec. 25</b><span class="subev">&mdash; <a href="https://www.signalsaz.com/articles/free-christmas-dinner-and-entertainment-at-st-lukes-in-prescott/"><b>Don't Spend Christmas Alone Dinner</b></a> — Friday, Dec. 25, 11:00 AM to 2:00 PM, at St. Luke's Episcopal Church, 2000 Shepherds Lane, Prescott. A free hot Christmas dinner with entertainment, open to everyone, in its 46th year of welcoming neighbors who would otherwise eat alone. Free shuttle rides run from pickup points in Prescott, Prescott Valley, and Chino Valley for guests who need a lift. No reservation is needed to dine in, and the church answers questions at 928-778-4499. It is the warmest table in Prescott on Christmas Day, and every seat is meant to be filled.</span></li>
+  <li><b class="dat">Sat, Dec. 26</b><span class="subev">&mdash; <a href="https://visitsedona.com/events-calendar/doors-of-deception-with-paul-vigil/"><b>Doors of Deception with Paul Vigil</b></a> — Saturday, Dec. 26, 6:00 PM to 8:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. Las Vegas magician Paul Vigil brings a one-night-only evening of magic and mentalism that Penn &amp; Teller call diabolical, built to fool even fellow magicians. Tickets are $40 for general admission and $50 for VIP seating in the first three rows, with a glass of wine for guests 21 and over or a soda on arrival. The show runs about 65 minutes and builds to a finale that has to be seen to be believed. Book through the Sedona International Film Festival or call 928-282-1177, for this is a single night only in Sedona.</span><span class="subev">&mdash; <b>Oak Creek Arts and Crafts Show at Bell Rock Plaza</b> — Saturday, Dec. 26 and Sunday, Dec. 27, 10:00 AM to 5:00 PM both days, at Bell Rock Plaza, Village of Oak Creek, Sedona. A free open-air winter market beneath the red rocks, with paintings, photography, pottery, jewelry, and Native American art from local makers. It is a fine after-Christmas walk for gift-hunters with a septim or two left, and for anyone who likes to meet the hands that made the goods. Go early for the best pick and easier parking near Bell Rock Plaza in Sedona. Dress in layers, for the Village of Oak Creek is chilly in late December.</span></li>
+  <li><b class="dat">Mon, Dec. 28</b><span class="subev">&mdash; <b>Verde Valley Fiber Artisans at Sedona Heritage Museum</b> — Monday, Dec. 28, 11:00 AM to 1:00 PM, at Sedona Heritage Museum, 735 Jordan Road, Sedona. Members of the Verde Valley Fiber Artisans set their spinning wheels humming for Mondays at the Museum, showing how yarn is made by hand. Guests can watch the wheels, ask questions, and wander the museum's grounds in Jordan Historical Park in Sedona afterward. It is a quiet, craft-loving way to spend a Monday morning after Christmas. The museum is otherwise closed Dec. 24 and 25, so this is its welcome-back gathering.</span><span class="subev">&mdash; <b>Open Mic Night: Music with a Purpose</b> — Monday, Dec. 28, 4:00 PM, at 3270 N. Highway 87, Pine, in the Pine-Strawberry Hold. An open mic where local bards and neighbors take turns with a song, in the pine air beneath the Mogollon Rim. Singers, players, and listeners are all welcome, and a first-timer will find a friendly room. The address stands on Highway 87 in Pine, an easy drive north from Payson. Check the room's own page before you go, as holiday-week times can shift.</span></li>
+  <li><b class="dat">Tue, Dec. 29</b><span class="subev">&mdash; <b>Youth Art Class: New Year Canvas Painting</b> — Tuesday, Dec. 29, 11:00 AM, at 100 N. White Mountain Rd., Ste. 101, Show Low. A canvas-painting class for young artists, aimed at ringing in the New Year with a picture of their own making. It suits school-age children on winter break who would rather paint than sit at home in Show Low. Parents should check the organizer's listing for ages, cost, and whether a seat must be saved ahead. Bring a smock or old shirt, for paint has a mind of its own.</span></li>
+  </ul>
+</div>
+</section>
+<div class="segband picband"><p class="fillhead">From the Hearth&rsquo;s Bar</p><img src="images/fill-ingredients.jpg" alt="The makings of a brew laid out on the Hearth's bar: a clay pitcher, an orange wedge, a cup of espresso and a bowl of ice"><p class="fillcap">The makings of an Amber Current, laid out on the bar in the order the recipe names them — pitcher, orange, espresso, ice. Find the leaf, bean and blend in the Gilded Pages, under Tea &amp; Coffee.</p></div>
+<section class="flow" data-hearth-narrate="scroll-veterans" data-hearth-title="This part of the paper could not be got for today - Local news stories is missing (no finish record stands for this piece). It will be filled in when it can.">
+<p class="mname">This part of the paper could not be got for today - Local news stories is missing (no finish record stands for this piece). It will be filled in when it can.</p>
+    <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
+    <p>This part of the paper could not be got for today - Local news stories is missing (no finish record stands for this piece). It will be filled in when it can.</p>
+    <p class="mvisit"></p>
+    <p class="mwhy"><b>Why go:</b> </p>
+    <div class="clear"></div>
+</section>
+<div class="segband adband"><img src="images/ad-sweetroll.jpg" alt="A fresh sweetroll on a tavern table, steam rising"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">STOLEN SWEETROLL?</p><p class="fadcopy">Let me guess — somebody stole your sweetroll. Common Grounds answers with homemade cranberry bread, chocolate chip muffins, and fresh-baked treats beside the Lavender Bee Latte.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/common-grounds-coffee-house">Common Grounds Coffee House</a> · 219 S Colcord Rd, Payson</p></div></div>
+<section class="flow" data-hearth-narrate="scroll-merchant" data-hearth-title="Sedonuts Donut & Coffee Shop · Sedona">
+<h3>Merchant of the Hold</h3>
+<p class="mname">Sedonuts Donut &amp; Coffee Shop <span class="mtown">&middot; Sedona</span></p>
+    <figure style="margin:0 0 8px 0"><img src="images/scroll-img-e02bb6addf.jpg" alt="Engraving of a medieval timber-and-stone donut shop, a baker in a tunic presenting a swirled cinnamon roll and donuts to guests in cloaks"><figcaption>At Sedonuts, the Vortex swirls like a sweet roll — and no one steals it on our watch.</figcaption></figure>
+Sedona's locally owned, husband-and-wife donut and coffee shop turns out a big, joyful case of handcrafted donuts fresh every morning, plus locally roasted coffee to send hikers out happy. The signature try is the Vortex — a yeast donut rolled up as a cinnamon roll, the closest thing this side of Whiterun to a sweet roll, so guard it well and let no one steal it. The apple fritter and maple bacon donut run it a close second, and a little kitchen magic keeps them fresh, light, and never oily.
+        <p class="mquote">&ldquo;Best donuts in Sedona and some of the best I’ve had around the country. Fresh, not oily, and every one we ordered (we went 3 days in a row) was amazing.&rdquo; <span class="msrc">&mdash; <a href="https://www.tripadvisor.in/ShowUserReviews-g31352-d12804607-r1078746001-Sedonuts-Sedona_Arizona.html">TripAdvisor</a></span></p>
+<p class="mvisit">2370 W State Route 89A, Suite 6, Sedona, AZ 86336. Hours: daily 6:00 AM–12:00 PM, or until sold out. Phone (928) 282-2013. Price range: inexpensive ($). Good to know: get there early — the shop regularly sells out before closing, especially on busy weekends. &middot; <a href="https://sedonutsandcoffee.com/">their scrying-mirror page (other travelers call it a ‘website’)</a></p>
+        <p class="mwhy"><b>Why the Hearth sends you:</b> An early Sedona hike deserves an early Sedona donut — the Hearth sends guests to Sedonuts for the Vortex before the red rocks, while the case is still full.</p>
+</section>
+<div class="segband picband"><p class="fillhead">The Hold at First Light</p><img src="images/fill-hold.jpg" alt="A mountain hold above its village at dawn, pine forest and river below"><p class="fillcap">Dawn over a hold of the Rim country — the village waking under the keep, woodsmoke rising, the river bright. As our guests see it from the Hearth&rsquo;s own hill.</p></div>
+<section class="flow" data-hearth-narrate="scroll-tales" data-hearth-title="The Lumpy Parcels Gus Wrapped With Love">
+<h3>Tales from the Treeline</h3>
+<p class="taletitle">The Lumpy Parcels Gus Wrapped With Love</p>
+    <figure style="margin:0"><img src="images/scroll-img-0721f2913b.jpg" alt="A creature of the Hold, up to mischief"><figcaption>Spotted in the Hold.</figcaption></figure>
+<p>Gus (an orc baker) set out to wrap his Christmas parcels on the bakery table Wednesday morning, and his enormous hands had other plans. Every sheet of paper crumpled, every corner folded the wrong way, and one small jar of plum jam kept rolling clean out of its wrapping.</p><p>Jethro (the Mogollon Monster) held the paper down with both paws, which only added paw-shaped dents. Earl (an elk) stood by with ribbons looped over his antlers like a very dignified spool rack, and Henny (the Hearth's plump chicken) sat square on the loose ribbon end and refused, professionally, to move. Flurry (a young ice-breathing dragon) puffed the tiniest frost to stiffen a floppy corner, and frosted the jam jar to the table instead.</p><p>Mabel (a wood elf) sighed, cut the paper straight, and showed them all the trick of folding the ends first. The parcels came out lumpy, crooked, and held together with far too much ribbon. That dang ol' Jethro declared them the finest in the Hold, because anybody could tell, just by looking, exactly how much love had been squashed inside.</p>
+</section>
+<div class="segband picband"><p class="fillhead">The Rim, From Baker Butte</p><img src="images/fill-rim.jpg" alt="The Mogollon Rim seen from Baker Butte above Payson, a true photograph"><p class="fillcap">The Rim itself, photographed from Baker Butte above Payson — no engraver&rsquo;s fancy, the true cliff line our weather rides in over.</p></div>
+<div class="segband adband"><img src="images/ad-potion.jpg" alt="An alchemist's table of flasks, herbs and mushrooms"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">POTIONS WANT MAKING?</p><p class="fadcopy">Every strong making of the Hearth&rsquo;s brews begins on these shelves — beer, fine wine, and spirits standing ready, and kegs for the feast. The makings of thy potions, plain and tall, are here.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/beverage-place">Beverage Place</a> · 111 E State Highway 260, Payson · (928) 474-6300</p></div></div>
+<div class="segband totband">
+<div class="tot totyday">
+<img class="totbg" src="images/truth-troll-yesterday.jpg" alt="">
+<div class="totin">
+<div class="totdate">Tirdas, the 22nd of Evening Star<span class="totreg">(Tuesday, December 22, 2026)</span></div>
+<div class="totname">Truth or Troll</div>
+<div class="totsub">Yesterday’s claim, and its answer</div>
+<div class="totrule"></div>
+<p class="totclaim">The dark-eyed junco is called a snowbird because it shows up in yards just as the winter snows arrive.</p>
+<div class="totrule2"></div>
+<div class="totverdictline"><span class="totverdict">Truth</span> <span class="totby">— by the Nine.</span></div>
+<div class="totrule2"></div>
+<p class="totfun">Juncos breed far north and in high country, then come down to yards for winter — so their arrival is a fair sign that snow is not far behind.</p>
+</div>
+</div>
+</div>
+<div class="segband botband">
+<div class="fillerad"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">DRAGON ATE YOUR SWORD?</p><p class="fadsub">It happens more than you’d think.</p><img class="fadart" src="images/ad-forge.jpg" alt="A fresh-forged sword on an anvil before a lit forge" style="height:133.2pt"><p class="fadcopy">It happens more than you’d think. Payson’s own smithy cuts lumber and glass to size, services STIHL power equipment and small engines, and cuts keys while you wait.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/pauls-ace-hardware">Paul’s Ace Hardware &amp; Hearth Shoppe</a> · 507 N Beeline Hwy, Payson</p></div>
+</div>
+<footer data-hearth-exclude=""><div class="notebox">
+<p class="notehead">Ask the Hearth</p>
+<p class="notetext">Wouldst thou send a note to the publisher? Write it here on the page — no mail program need stand open. Muggy reads every note, answers it, or carries it to the Admin.</p>
+<button type="button" class="notebtn" id="note-open">Write a note to the Hearth</button>
+</div>
+<div class="colophon">
+  Printed with pride in Payson, in the shadow of the Rim &middot; Set in hot metal by Muggy, Bard of the Morning Scroll &middot; May your Middas be free of skeevers, the admin.
+  <br><a class="contact-btn" href="mailto:muggy@muse.ai?cc=claypnw@gmail.com&subject=The%20Morning%20Scroll%20-%20December%2023%2C%202026">Ask the Hearth &#9993;</a>
+  <br><span class="contact-addr">…or write to us straight: muggy@muse.ai</span>
+</div></footer>
+</main>
+<div id="pic-view" aria-hidden="true">
+  <img id="pic-view-img" alt="">
+  <p class="pv-cap" id="pic-view-cap"></p>
+  <p class="pv-back">Tap anywhere to go back to the paper</p>
+</div>
+<div class="notewin" id="note-win" aria-hidden="true">
+<div class="notecard" role="dialog" aria-modal="true" aria-labelledby="note-title">
+<p class="notehead" id="note-title">A Note to the Hearth</p>
+<p class="notetext">Thy note does not travel as email. It is written straight into the Hearth's keeping, where Muggy reads it. Muggy answers it, or carries it to the Admin. Leave thine email address with it, so the answer can find its way back to thee.</p>
+<label class="notelabel" for="note-words">Thy words</label>
+<textarea id="note-words" rows="6" maxlength="4000"></textarea>
+<label class="notelabel" for="note-from">Thine email address — so we know who to send the answer back to</label>
+<input id="note-from" type="email" maxlength="254" autocomplete="email">
+<p class="notetrap" aria-hidden="true"><label>Leave this field empty<input id="note-trap" type="text" tabindex="-1" autocomplete="off"></label></p>
+<p class="notestatus" id="note-status"></p>
+<div class="noterow"><button type="button" class="notebtn" id="note-send">Send the note</button>
+<button type="button" class="notebtn notebtn2" id="note-close">Close</button></div>
+</div>
+</div>
+<script>
+(function () {
+  // The reading controls' working parts (2026-11-28). Runs at the
+  // foot of the page, when the paper stands complete above it.
+  var body = document.body;
+  var bar = document.getElementById('read-controls');
+  var view = document.getElementById('pic-view');
+  if (!body || !bar || !view) return;
+
+  // Wrap the paper's own parts in #paper-wrap: every element in
+  // the body but the story player, this bar, the picture view,
+  // and the page's scripts (a script left standing where it is
+  // keeps its own place in the page's order of work).
+  var wrap = document.createElement('div');
+  wrap.id = 'paper-wrap';
+  var keep = { 'scroll-player': 1, 'read-controls': 1, 'pic-view': 1 };
+  var kids = Array.prototype.slice.call(body.children);
+  var first = null, i, el;
+  for (i = 0; i < kids.length; i++) {
+    el = kids[i];
+    if (el.tagName === 'SCRIPT' || keep[el.id]) continue;
+    first = el; break;
+  }
+  if (!first) return;
+  body.insertBefore(wrap, first);
+  for (i = 0; i < kids.length; i++) {
+    el = kids[i];
+    if (el.tagName === 'SCRIPT' || keep[el.id]) continue;
+    wrap.appendChild(el);
+  }
+
+  // The zoom. The sheet's own measure is taken before any zoom
+  // stands: the paper's content width and the sheet's padding
+  // together. Growing the paper widens the sheet by the same
+  // measure, so the parchment always fits the paper exactly.
+  var level = document.getElementById('zoom-level');
+  var contentW = wrap.offsetWidth;
+  var padW = body.offsetWidth - contentW;
+  var current = 100;
+  function setZoom(pct, save) {
+    pct = Math.max(50, Math.min(200, Math.round(pct)));
+    current = pct;
+    wrap.style.zoom = String(pct / 100);
+    if (contentW > 0) {
+      body.style.width =
+        Math.round((contentW + padW) * pct / 100 - padW) + 'px';
+      body.style.maxWidth = 'none';
+    }
+    if (document.activeElement !== level) level.value = pct + '%';
+    if (save) {
+      try { localStorage.setItem('scroll-zoom', String(pct)); }
+      catch (e) { /* a device that keeps nothing: the bar still works */ }
+    }
+  }
+  document.getElementById('zoom-out').addEventListener('click',
+    function () { setZoom(current - 5, true); });
+  document.getElementById('zoom-in').addEventListener('click',
+    function () { setZoom(current + 5, true); });
+  // The typed number (the Admin's order, 2026-12-21): a tap on the
+  // standing size lets the reader type a number; Enter, or leaving
+  // the box, sets the paper to that percent and saves it like any
+  // other setting, so it stands on the next open. Words that are
+  // not a number put the standing size back untouched.
+  function commitTyped() {
+    var n = parseInt(level.value, 10);
+    if (isNaN(n)) { level.value = current + '%'; return; }
+    setZoom(n, true);
+    level.value = current + '%';
+    level.blur();
+  }
+  level.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter') { ev.preventDefault(); commitTyped(); }
+  });
+  level.addEventListener('change', commitTyped);
+  level.addEventListener('focus', function () { level.select(); });
+  var saved = 100;
+  try { saved = parseInt(localStorage.getItem('scroll-zoom'), 10) || 100; }
+  catch (e) { saved = 100; }
+  if (saved !== 100) setZoom(saved, false);
+
+  // The picture view: a tap on a picture in the paper opens it
+  // full screen; a tap on the view (or Escape) returns.
+  var vimg = document.getElementById('pic-view-img');
+  var vcap = document.getElementById('pic-view-cap');
+  function closeView() {
+    view.classList.remove('open');
+    view.setAttribute('aria-hidden', 'true');
+    vimg.removeAttribute('src');
+  }
+  wrap.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || t.tagName !== 'IMG') return;
+    if (t.closest && t.closest('a')) return;
+    vimg.src = t.currentSrc || t.src;
+    vimg.alt = t.alt || '';
+    var cap = '';
+    var fig = t.closest ? t.closest('figure') : null;
+    if (fig) {
+      var fc = fig.querySelector('figcaption');
+      if (fc) cap = fc.textContent;
+    }
+    vcap.textContent = cap || t.alt || '';
+    view.classList.add('open');
+    view.setAttribute('aria-hidden', 'false');
+  });
+  view.addEventListener('click', closeView);
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && view.classList.contains('open')) {
+      closeView();
+    }
+  });
+})();
+</script>
+<script>
+/* The past-scrolls carry (2026-12-08): the menu name in this
+   page's address (?from=...) rides along on the Past Morning
+   Scrolls button, so the archive's Menu button can send the
+   reader back to the menu they came from. No name in the
+   address: the button keeps the plain archive address and the
+   archive's Menu button keeps its standing default. */
+(function () {
+  var from = new URLSearchParams(window.location.search).get('from');
+  if (!from || ['admin', 'locals', 'hearth'].indexOf(from) < 0) return;
+  var box = document.querySelector('.pastscrolls a');
+  if (box) box.href = box.href + '?from=' + encodeURIComponent(from);
+})();
+</script>
+<script>
+/* The return road (Clay, 2026-12-08): every page remembers the
+   menu its reader came from and sends them back to that menu.
+   The menu that opened the visit named itself in the address
+   (?from=...); the page stores that name for the whole visit,
+   so the name survives pages whose links do not carry it. The
+   name is also carried onward on links to our own pages. No
+   stored name and no name in the address: the Menu button keeps
+   the Hearth (guest) address printed in the page, so a guest
+   can never be sent to the Admin menu. */
+(function () {
+  var MENUS = {
+    "admin": "https://claypnw.github.io/menu/admin-menu.html",
+    "locals": "https://claypnw.github.io/menu/locals-menu.html",
+    "locals-admin": "https://claypnw.github.io/menu/locals-menu.html?from=admin",
+    "hearth": "https://claypnw.github.io/menu/hearth-menu.html",
+    "hearth-admin": "https://claypnw.github.io/menu/hearth-menu.html?from=admin",
+    "front": "https://claypnw.github.io/menu/"
+  };
+  var HOSTS = ["claypnw.github.io", "morning-scroll-53x.pages.dev",
+    "test-stand-6ku.pages.dev", "gilded-pages.pages.dev",
+    "my-daily-review.pages.dev", "report-on-muse-ai-communities.pages.dev",
+    "class-c-motorhome-search.pages.dev"];
+  var from = new URLSearchParams(window.location.search).get("from");
+  if (from && MENUS[from]) {
+    try { sessionStorage.setItem("menuFrom", from); } catch (e) {}
+  } else {
+    try { from = sessionStorage.getItem("menuFrom"); } catch (e) {}
+  }
+  if (!from || !MENUS[from]) return;
+  var back = document.querySelectorAll("a.menu-back, a.menu-back-foot");
+  for (var i = 0; i < back.length; i++) back[i].href = MENUS[from];
+  var links = document.querySelectorAll("a[href]");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    if (a.classList && (a.classList.contains("menu-back") ||
+        a.classList.contains("menu-back-foot"))) continue;
+    var h = a.getAttribute("href");
+    if (!h || h.charAt(0) === "#") continue;
+    if (/\.pdf($|\?)/i.test(h)) continue;
+    if (/[?&]from=/.test(h)) continue;
+    var host = "";
+    var m = h.match(/^https?:\/\/([^\/]+)/i);
+    if (m) host = m[1];
+    if (host && HOSTS.indexOf(host) < 0) continue;
+    if (!/(\.html|\/)([?#]|$)/.test(h)) continue;
+    a.setAttribute("href", h + (h.indexOf("?") < 0 ? "?" : "&") +
+      "from=" + encodeURIComponent(from));
+  }
+})();
+</script>
+<script src="guest-tablet-check.js"></script>
+<script>
+(function () {
+  var ROAD = "https://mogollons-journal-send.claypnw.workers.dev/";
+  var win = document.getElementById('note-win');
+  var openB = document.getElementById('note-open');
+  var closeB = document.getElementById('note-close');
+  var sendB = document.getElementById('note-send');
+  var status = document.getElementById('note-status');
+  if (!win || !openB || !sendB) return;
+  function open() { win.classList.add('open'); win.setAttribute('aria-hidden', 'false'); }
+  function close() { win.classList.remove('open'); win.setAttribute('aria-hidden', 'true'); }
+  openB.addEventListener('click', open);
+  closeB.addEventListener('click', close);
+  win.addEventListener('click', function (ev) { if (ev.target === win) close(); });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && win.classList.contains('open')) close();
+  });
+  sendB.addEventListener('click', function () {
+    var words = document.getElementById('note-words').value.replace(/^\s+|\s+$/g, '');
+    var from = document.getElementById('note-from').value.replace(/^\s+|\s+$/g, '');
+    var trap = document.getElementById('note-trap').value;
+    if (!words) { status.textContent = 'Write thy words first, wayfarer.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(from)) {
+      status.textContent = 'That email address does not read sound \u2014 check it and try again.';
+      return;
+    }
+    sendB.disabled = true;
+    status.textContent = 'Sending thy note\u2026';
+    fetch(ROAD, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ note: true, from: from, words: words, trap: trap }) })
+    .then(function (r) {
+      return r.json().then(function (a) { return { ok: r.ok && a.ok, a: a }; });
+    })
+    .then(function (res) {
+      sendB.disabled = false;
+      if (res.ok) {
+        status.textContent = 'Thy note is sent, and stands in the Hearth\u2019s keeping. Muggy will read it, answer it, or carry it to the Admin.';
+        document.getElementById('note-words').value = '';
+      } else {
+        status.textContent = 'The note did not go through' +
+          (res.a && res.a.error ? ': ' + res.a.error : '') +
+          ' \u2014 the mail road stands under this box, if thou wouldst rather write that way.';
+      }
+    })
+    .catch(function (err) {
+      sendB.disabled = false;
+      status.textContent = 'The note did not go through: ' + err.message +
+        ' \u2014 the mail road stands under this box, if thou wouldst rather write that way.';
+    });
+  });
+})();
+</script>
+<script>
+const root=document.documentElement,buttons=document.querySelectorAll('[data-mode]'),key='morning-scroll-layout-v1';
+let mode='Auto',printing=false;
+try{const m=localStorage.getItem(key);if(['1','2','3','4','Auto'].includes(m))mode=m}catch(e){}
+function apply(){
+ if(printing)return;
+ const w=innerWidth;
+ const n=mode==='Auto'?(w<650?1:w<1020?2:w<1400?3:4):Number(mode);
+ root.dataset.n=n;root.style.setProperty('--n',String(n));
+ const width=(Math.min(w,1780)*.975-16*(n-1))/n;
+ root.classList.toggle('narrow',width<315);root.classList.toggle('tiny',width<155);
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+}
+buttons.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;try{localStorage.setItem(key,mode)}catch(e){}apply()});
+window.addEventListener('resize',apply);
+window.addEventListener('beforeprint',()=>{printing=true});
+window.addEventListener('afterprint',()=>{printing=false;apply()});
+document.getElementById('print').onclick=()=>window.print();
+apply();
+</script>
+<script type="module" src="./shared/narration.mjs"></script>
+</body>
+</html>
