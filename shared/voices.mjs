@@ -57,17 +57,25 @@ export const VOICES = Object.freeze({
   }
 });
 
-// CHARACTER NARRATOR MAPPING (fix E, 2026-12-22): the settled guest design
-// picks the reading voice from the character's sex and age band, and that
-// voice follows the character for the whole visit. The seven models carry
-// no age metadata, so the band first maps to the same age feel the guest
-// pages already use (young / middle / older / eldest), the feel maps to a
+// CHARACTER NARRATOR MAPPING (fix E, 2026-12-22; accent rule added the
+// same day at Clay's word): the settled guest design picks the reading
+// voice from the character's sex and age band, and that voice follows
+// the character for the whole visit. The seven models carry no age
+// metadata, so the band first maps to the same age feel the guest pages
+// already use (young / middle / older / eldest), the feel maps to a
 // voice of the character's sex, and the feel also sets a small speed
 // step in the worker (the model graph takes a speed input): young a
-// little faster, eldest a little slower. Four feels but only three men's
-// voices stand in the set, so a man's older and eldest share Edwin and
-// differ by speed alone. The voice assignment within a sex is a judgment
-// call, recorded here; no model in the set is an age-graded recording.
+// little faster, eldest a little slower. Clay's accent order for the
+// default is Irish first, British second; no Irish voice stands in
+// this engine (fix E, gap 3), so every default below is a British voice
+// of the character's sex. Two British voices stand per sex — women:
+// Bryony (middle feel) and Maeve (older); men: Hugh (middle) and Edwin
+// (older) — so young takes the middle voice and eldest the older voice,
+// each split from its neighbour by the speed step alone. The American
+// voices (Miles, Hadley, Heart) stand in the player's list for any
+// listener to pick by hand; they are never a character default. The
+// voice assignment within a sex is a judgment call, recorded here; no
+// model in the set is an age-graded recording.
 export const AGE_BANDS = Object.freeze(["under-18","18-29","30-39","40-49","50-59","60-69","70-79","80-89","90+"]);
 export const BAND_FEEL = Object.freeze({
   "under-18":"young", "18-29":"young",
@@ -77,8 +85,8 @@ export const BAND_FEEL = Object.freeze({
 });
 export const FEEL_SPEED = Object.freeze({young:1.05, middle:1, older:0.95, eldest:0.9});
 export const CHARACTER_VOICES = Object.freeze({
-  female: Object.freeze({young:"heart", middle:"bryony", older:"maeve", eldest:"hadley"}),
-  male: Object.freeze({young:"miles", middle:"hugh", older:"edwin", eldest:"edwin"})
+  female: Object.freeze({young:"bryony", middle:"bryony", older:"maeve", eldest:"maeve"}),
+  male: Object.freeze({young:"hugh", middle:"hugh", older:"edwin", eldest:"edwin"})
 });
 // narratorFor(sex, band) -> {voice, feel, speed} for a character record.
 // Unknown sex reads as female and an unknown band as 30-39, the same
