@@ -257,14 +257,24 @@ function boot(){
   }
   refreshStatus();
  }
- // Standing narrator at first boot: a character announced by the page
- // (window.hearthCharacterVoice, set before this module ran) stands first;
- // then the character kept from an earlier page of this visit; then a
- // narrator picked by hand on an earlier page; then the Hugh default.
+ // Standing narrator at first boot on a page tied to a character, and
+ // the random default on every other page (Clay's design, 2026-12-22).
+ // A character page — marked by window.hearthCharacterPage, set by the
+ // Character Page itself and by the hearth adapter for its 'before'
+ // family — follows the character rule: a character announced by the
+ // page (window.hearthCharacterVoice, set before this module ran)
+ // stands first; then the character kept from an earlier page of this
+ // visit; then a narrator picked by hand on an earlier page; then the
+ // Hugh default. Every page not tied to a character rolls its default
+ // voice fresh at each load, picked at random from the whole voice
+ // list: neither kept narrator is read there, the roll is never
+ // stored, and a voice picked by hand on that page stands over the
+ // roll while the page is read — the next load rolls again.
  const announced=window.hearthCharacterVoice;
  if(announced&&(announced.voice||announced.sex||announced.ageGroup))setCharacter(announced);
- else{const kept=storedCharacter();if(kept){characterVoice=kept.voice;voice=kept.voice;speed=kept.speed;voices.value=voice;panelVoices.value=voice;}
+ else if(window.hearthCharacterPage===true){const kept=storedCharacter();if(kept){characterVoice=kept.voice;voice=kept.voice;speed=kept.speed;voices.value=voice;panelVoices.value=voice;}
  else{const pick=store.get('hearth-narrator');if(pick&&Object.hasOwn(VOICES,pick)){voice=pick;voices.value=pick;panelVoices.value=pick;}}}
+ else{const keys=Object.keys(VOICES);voice=keys[Math.floor(Math.random()*keys.length)];speed=1;voices.value=voice;panelVoices.value=voice;}
  refresh();
  let pending=false;
  const observer=new MutationObserver(records=>{
