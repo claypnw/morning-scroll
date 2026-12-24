@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="88" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-23" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="88" step="1" value="88" data-min-date="2026-09-24" data-max-date="2026-12-23" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="89" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-24" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="89" step="1" value="89" data-min-date="2026-09-24" data-max-date="2026-12-24" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,40 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-24" hidden aria-labelledby="edition-title-2026-12-24">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 24</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Thursday, December 24, 2026</p>
+              <h1 id="edition-title-2026-12-24">Event Center Cover Goes First, Taylor Pool Held at $5 to $6 Million, and Payson Named Among Arizona’s Friendliest</h1>
+              <p class="edition-greeting">“Hail and well met, wayfarer — Christmas Eve comes in clear and cold over the Rim, the road through the pines lies quiet, and the hearth is lit early for all who reach the Hold today. Inside: Payson’s Town Council puts the Event Center cover first and keeps Taylor Pool in line behind it, with a $5 million to $6 million budget guide for the pool. Payson also stands among Arizona’s eight friendliest towns to retire, on the strength of its rock club, its fiddlers, its farmers market, and its parks volunteers. There is a pointer to watch, too — a Minicube charging station for electric planes coming to Payson, named among today’s happenings — and Christmas Eve brings candlelight services, a last skate at the Payson Ice Rink before Christmas Day, and a short morning at Tonto Natural Bridge.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-24-page-1-r1-856f72a7.png" alt="Page 1 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-2-r1-a2f51820.png" alt="Page 2 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-3-r1-04d64077.png" alt="Page 3 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-4-r1-8f74c51e.png" alt="Page 4 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-5-r1-f09fc903.png" alt="Page 5 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-6-r1-2856122c.png" alt="Page 6 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-7-r1-5765bc48.png" alt="Page 7 of the Thursday, December 24, 2026 edition">
+          <img src="scroll-2026-12-24-page-8-r1-b5071235.png" alt="Page 8 of the Thursday, December 24, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-23" hidden aria-labelledby="edition-title-2026-12-23">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 23</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3956,6 +3985,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-24': {
+            element: document.getElementById('edition-2026-12-24'),
+            title: 'December 24, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-23': {
             element: document.getElementById('edition-2026-12-23'),
             title: 'December 23, 2026 — The Morning Scroll'

@@ -1,0 +1,9 @@
+Shop: Paul's Ace Hardware & Hearth Shoppe
+Town: Payson
+Tag: - Advertisement -
+Headline: A THOUSAND REPAIRS AND ONE TINY DRAGON
+Sub: Ask the smith before the hinges fall off.
+Copy: Payson’s locally owned hardware and Hearth Shoppe serves the practical traveler: keys, locks, screens, cut-to-size glass and lumber, paint matching, and small-engine repair. Find seasonal nursery goods and equipment service as well.
+Wares: Small-engine and equipment service | Key cutting and lock servicing | Glass and lumber cut to size | Paint matching
+Foot: Paul's Ace Hardware & Hearth Shoppe · 507 N Beeline Hwy, Payson · (928) 474-5238 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/pauls-ace-hardware

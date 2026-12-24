@@ -1,0 +1,9 @@
+Shop: Fossil Creek Farm
+Town: Strawberry
+Tag: - Advertisement -
+Headline: A FEAST BENEATH THE GOATS’ GAZE
+Sub: Breakfast and lunch in a Strawberry farm setting.
+Copy: The farm stand serves chorizo breakfast burritos, baked French toast, lemon ricotta pancakes and coffee cake. Choose a cinnamon roll for the sweet part of the journey, with outdoor tables right beside the goats.
+Wares: Chorizo breakfast burritos | Baked French toast | Lemon ricotta pancakes | Cinnamon rolls
+Foot: Fossil Creek Farm · 8327 Fossil Creek Rd, Strawberry, AZ 85544 · 480-776-7666 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/fossil-creek-farm

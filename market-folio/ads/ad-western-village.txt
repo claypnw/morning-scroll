@@ -1,0 +1,9 @@
+Shop: Western Village
+Town: Payson
+Tag: - Advertisement -
+Headline: TREASURES FROM THE DRAGON’S HOARD
+Sub: Curiosities, crystals and handsome antiques.
+Copy: Wander among antiques, fine art, high-end jewelry and vintage books. Linger in the glittering wing of gems, rocks and minerals: one might imagine the dragon who guarded them forgot to come back.
+Wares: Gems, rocks and minerals | Antique furniture | High-end jewelry | Vintage books
+Foot: Western Village · 1104 S Beeline Hwy, Payson · (928) 474-3431 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/western-village

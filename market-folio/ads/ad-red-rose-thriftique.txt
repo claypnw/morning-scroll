@@ -1,0 +1,9 @@
+Shop: Red Rose Thriftique
+Town: Sedona
+Tag: - Advertisement -
+Headline: FIND A TREASURE, HELP A HOUND
+Sub: A red-rock curiosity shop with a kind heart.
+Copy: Search for gently used clothing, footwear, jewelry, books, homeware or local artists’ new pieces. The shop’s profits support Red Rose Inspiration For Animals, so a secondhand treasure does some good beyond the market stall.
+Wares: Secondhand clothing and footwear | Accessories and jewelry | Homeware | New local artists’ items
+Foot: Red Rose Thriftique · 41 Bell Rock Plaza, Sedona (Village of Oak Creek) · (928) 282-5278 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/red-rose-thriftique
