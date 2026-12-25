@@ -1,0 +1,9 @@
+Shop: Fancy Finds
+Town: Pine
+Tag: - Advertisement -
+Headline: OLD THINGS, NEW TALES
+Sub: A restored house of finds.
+Copy: This marketplace in a restored historic house has furniture, home furnishings, gifts and repurposed pieces from dealers and consignors. Call ahead for current hours.
+Wares: Furniture | Home furnishings | Gifts | Repurposed items
+Foot: Fancy Finds · 3923 AZ-87, Pine, AZ 85544 · (928) 476-3220 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-fancy-finds-pine

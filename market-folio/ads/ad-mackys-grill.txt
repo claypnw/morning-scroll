@@ -1,0 +1,9 @@
+Shop: Macky’s Grill
+Town: Payson
+Tag: - Advertisement -
+Headline: A BURGER WORTH A BARD'S SONG
+Sub: Let the hungry adventurer rejoice.
+Copy: The classic Macky’s Burger and AZ Chili Bomber lead a menu of grilled sandwiches, wings and other pub favorites. Finish with butterscotch pie, if thy quest has left room for dessert.
+Wares: Macky’s Burger | Grilled sandwiches | Chicken wings | Butterscotch pie
+Foot: Macky’s Grill · 201 W Main St, Suite J, Payson · (928) 474-7411 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/mackys-grill

@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="89" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-24" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="89" step="1" value="89" data-min-date="2026-09-24" data-max-date="2026-12-24" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="90" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-25" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="90" step="1" value="90" data-min-date="2026-09-24" data-max-date="2026-12-25" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,41 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-25" hidden aria-labelledby="edition-title-2026-12-25">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 25</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Friday, December 25, 2026</p>
+              <h1 id="edition-title-2026-12-25">A New Mayor Takes the Gavel for Christmas, and a Beginner Martial Arts Class Waits for Spring in Payson</h1>
+              <p class="edition-greeting">“Good morrow, friend of the Hearth — Christmas morning breaks bright over the Rim, light spills through the pines, and the mead hall stands warm for every guest who finds the road to the Hold today. Inside: Payson says goodbye to Mayor Otto, Vice Mayor Tubbs, and Council Member Ferris, and swears in Brett Flaherty as Mayor, with Bobby Lowery and Brooke Meyers joining the council. Gila Community College adds a beginner martial arts class for spring at the Rim Country Campus in Payson — Escrima and Korean Bahng Mahng Ee stick arts, with no experience and no prerequisites needed. Christmas Day also brings Mass and worship in Payson, a gift stop at The Rusty Pine Cone in Pine, and a pointer to watch — Circle K’s planned store on Beeline Highway land, told in full among today’s happenings.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-25-page-1-r1-aec4c395.png" alt="Page 1 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-2-r1-09d8a8a0.png" alt="Page 2 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-3-r1-73d2f6ad.png" alt="Page 3 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-4-r1-aec35cf0.png" alt="Page 4 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-5-r1-8e20ecb8.png" alt="Page 5 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-6-r1-6084e67b.png" alt="Page 6 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-7-r1-d0fa495e.png" alt="Page 7 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-8-r1-5cd8791f.png" alt="Page 8 of the Friday, December 25, 2026 edition">
+          <img src="scroll-2026-12-25-page-9-r1-d84ba970.png" alt="Page 9 of the Friday, December 25, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-24" hidden aria-labelledby="edition-title-2026-12-24">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 24</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -3985,6 +4015,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-25': {
+            element: document.getElementById('edition-2026-12-25'),
+            title: 'December 25, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-24': {
             element: document.getElementById('edition-2026-12-24'),
             title: 'December 24, 2026 — The Morning Scroll'

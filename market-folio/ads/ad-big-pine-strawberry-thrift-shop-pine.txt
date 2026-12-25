@@ -1,0 +1,9 @@
+Shop: Pine Strawberry Thrift Shop
+Town: Pine
+Tag: - Advertisement -
+Headline: GOOD FINDS, GOOD NEIGHBORS
+Sub: A second life for useful things.
+Copy: Donated clothing, furniture, books and toys find new homes at the Pine Mall. Its proceeds support the Senior Dining Room and the folk of Pine and Strawberry. A fine way to let useful belongings continue their journeys.
+Wares: Donated clothing | Furniture | Books | Toys
+Foot: Pine Strawberry Thrift Shop · 3916 N Highway 87, Pine, AZ 85544 · (928) 476-6465 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-pine-strawberry-thrift-shop-pine

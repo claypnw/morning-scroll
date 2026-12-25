@@ -1,0 +1,9 @@
+Shop: Gingerbread House
+Town: Pine
+Tag: - Advertisement -
+Headline: A SCOOP AND A CURIOSITY
+Sub: An 1882 cabin with two very different pleasures.
+Copy: An old-fashioned ice cream parlour meets an antique shop in a historic log cabin. Enjoy the idea of a scoop while browsing art pottery, bric-a-brac and vintage jewelry. The tiny dragon is merely our illustrator's impatient customer. Call ahead; hours differ.
+Wares: Ice cream | Art pottery | Bric-a-brac | Vintage jewelry
+Foot: Gingerbread House · 3936 AZ-87, Pine, AZ 85544 · (928) 476-3703 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-gingerbread-house-pine
