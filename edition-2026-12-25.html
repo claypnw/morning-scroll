@@ -288,6 +288,86 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   @media print { .mh-help-tab { display: none; } }
 </style>
 <link rel="stylesheet" href="./shared/narration.css">
+
+<style>
+/* market-folio/horoscope.css — inlined whole under FINAL v1.17 section 12 (the page-05 fragment carries no head of its own) */
+#hearth-horoscope,#hearth-horoscope *{box-sizing:border-box}
+#hearth-horoscope{--paper:#f2e6c2;--ink:#2e2019;--rust:#713c2b;--gold:#8b6637;--rule:#b49964;color:var(--ink);font-family:Georgia,"Times New Roman",serif;position:relative;max-width:1300px;margin:16px auto;padding:26px 34px 18px;background:radial-gradient(ellipse at 4% 2%,#a36a3940,transparent 26%),radial-gradient(ellipse at 100% 95%,#8b542838,transparent 24%),radial-gradient(ellipse at 50% 35%,#fff9dd98,transparent 74%),repeating-linear-gradient(104deg,#ae84560b 0px,#ae845603 2px,transparent 5px,transparent 10px),var(--paper);box-shadow:0 3px 24px #3b281f66;outline:3px double #997342;outline-offset:-13px;overflow:hidden}
+#hearth-horoscope .hs-topline{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:bold;letter-spacing:.19em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:8px;gap:8px}
+#hearth-horoscope .hs-mast{display:grid;grid-template-columns:130px minmax(0,1fr) 130px;align-items:center;text-align:center;margin:12px 0 8px;gap:15px}
+#hearth-horoscope .hs-wheel{width:100%;color:#78552d;opacity:.89}
+#hearth-horoscope .hs-night{display:grid;place-content:center;color:var(--gold);text-align:center;font-size:12px;font-style:italic}
+#hearth-horoscope .hs-night svg{width:120px;margin:auto}
+#hearth-horoscope .hs-eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.25em;color:var(--rust);font-weight:bold}
+#hearth-horoscope h1{font-size:clamp(34px,5.2vw,70px);font-variant:small-caps;font-weight:700;line-height:.94;letter-spacing:-.025em;margin:5px 0 10px;color:#57301f}
+#hearth-horoscope .hs-subtitle{font-size:16px;font-style:italic;line-height:1.22;margin:0 auto;max-width:650px}
+#hearth-horoscope .hs-date{font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:13px auto 0;font-weight:bold}
+#hearth-horoscope .hs-omen{border-top:3px double var(--gold);border-bottom:3px double var(--gold);text-align:center;padding:9px 12px;font-size:14px;font-style:italic;margin:12px 0 3px}
+#hearth-horoscope .hs-omen b{font-style:normal;color:var(--rust);font-variant:small-caps}
+#hearth-horoscope .hs-fortunes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin:0 0 6px}
+#hearth-horoscope .hs-fortune{min-width:0;padding:13px 0 11px;break-inside:avoid;position:relative;border-bottom:1px solid var(--rule);display:flex;flex-direction:column}
+#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{content:"";position:absolute;right:-11px;top:12px;bottom:10px;width:1px;background:#9b7a4544}
+#hearth-horoscope .hs-signhead{display:flex;gap:9px;align-items:center}
+#hearth-horoscope .hs-emblem{color:#80552f;width:58px;height:58px;flex:none}
+#hearth-horoscope .hs-signtext{min-width:0}
+#hearth-horoscope h2{font-size:26px;font-variant:small-caps;line-height:1;margin:0;color:var(--rust)}
+#hearth-horoscope h2 span{color:var(--gold);font:400 .7em/1 "DejaVu Sans",serif}
+#hearth-horoscope .hs-signmeta{font-size:11.5px;color:#735835;margin:4px 0 0;letter-spacing:.015em}
+#hearth-horoscope .hs-reading{font-size:17px;line-height:1.36;margin:7px 0 10px}
+#hearth-horoscope .hs-reading::first-letter{font-size:1.25em;font-weight:bold;color:#71442a}
+#hearth-horoscope .hs-charms{font-size:11px;line-height:1.32;color:#563c26;border-top:1px dotted #a8885a;padding-top:7px;margin-top:auto;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#hearth-horoscope .hs-charms b{display:block;color:#713c2b;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+#hearth-horoscope .hs-ending{font-size:13px;text-align:center;font-style:italic;margin-top:12px;color:#6a4d32}
+#hearth-horoscope .hs-foot{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#765b3c;margin-top:9px;gap:8px}
+@media(max-width:950px){#hearth-horoscope{margin:8px;padding:22px}#hearth-horoscope .hs-fortunes{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{display:none}#hearth-horoscope .hs-fortune:nth-child(odd):after{content:"";display:block;position:absolute;right:-9px;top:12px;bottom:10px;width:1px;background:#9b7a4544;}#hearth-horoscope .hs-mast{grid-template-columns:100px 1fr 100px}#hearth-horoscope .hs-night svg{width:90px}}
+@media(max-width:580px){#hearth-horoscope{margin:0;padding:18px;outline-offset:-8px}#hearth-horoscope .hs-topline{font-size:9px;letter-spacing:.12em}#hearth-horoscope .hs-mast{grid-template-columns:1fr;gap:3px}#hearth-horoscope .hs-wheel{width:85px;justify-self:center}#hearth-horoscope .hs-night{display:none}#hearth-horoscope .hs-fortunes{grid-template-columns:1fr}#hearth-horoscope .hs-fortune:nth-child(odd):after{display:none}#hearth-horoscope .hs-reading{font-size:16px}#hearth-horoscope .hs-charms{font-size:12px}#hearth-horoscope .hs-title{min-width:0}}
+
+@media print{#hearth-horoscope{width:100%;max-width:none;margin:0;padding:14px 21px 10px;outline-offset:-7px;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}#hearth-horoscope .hs-topline{font-size:9px;padding-bottom:4px}#hearth-horoscope .hs-mast{grid-template-columns:95px 1fr 95px;gap:9px;margin:5px 0 3px}#hearth-horoscope .hs-night{display:grid;font-size:9px}#hearth-horoscope .hs-night svg{width:84px}#hearth-horoscope .hs-wheel{width:100%;}#hearth-horoscope .hs-eyebrow{font-size:9px}#hearth-horoscope h1{font-size:36px;margin:4px 0 5px}#hearth-horoscope .hs-subtitle{font-size:12px}#hearth-horoscope .hs-date{margin-top:6px;font-size:9px}#hearth-horoscope .hs-omen{font-size:11px;margin:5px 0 0;padding:4px 6px}#hearth-horoscope .hs-fortunes{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;margin:0}#hearth-horoscope .hs-fortune{padding:6px 0 5px}#hearth-horoscope .hs-fortune:after{display:none!important}#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{display:block!important;right:-7px;top:6px;bottom:5px}#hearth-horoscope .hs-signhead{gap:5px}#hearth-horoscope .hs-emblem{width:34px;height:34px}#hearth-horoscope h2{font-size:19px}#hearth-horoscope .hs-signmeta{font-size:8.5px;margin:2px 0 0}#hearth-horoscope .hs-reading{font-size:12.5px;line-height:1.19;margin:3px 0 4px}#hearth-horoscope .hs-charms{font-size:8.5px;line-height:1.15;padding-top:3px;gap:3px 6px}#hearth-horoscope .hs-charms b{font-size:7px}#hearth-horoscope .hs-ending{font-size:10px;margin-top:6px}#hearth-horoscope .hs-foot{font-size:8px;margin-top:5px}}
+#hearth-horoscope .hs-bonus{border:3px double var(--gold);background:#ead7a78c;display:flex;gap:14px;align-items:center;padding:10px 14px;margin-top:8px;color:var(--rust)}
+#hearth-horoscope .hs-bonus svg{width:77px;flex:none}
+#hearth-horoscope .hs-bonus h2{font-size:22px}
+#hearth-horoscope .hs-bonus p{font-size:14px;line-height:1.35;margin:4px 0 0;color:var(--ink)}
+@media(max-width:580px){#hearth-horoscope .hs-bonus{gap:8px;padding:8px}#hearth-horoscope .hs-bonus svg{width:45px}#hearth-horoscope .hs-bonus h2{font-size:17px}}
+@media print{#hearth-horoscope .hs-bonus{padding:4px 8px;margin-top:3px;gap:6px}#hearth-horoscope .hs-bonus svg{width:37px}#hearth-horoscope .hs-bonus h2{font-size:14px}#hearth-horoscope .hs-bonus p{font-size:9px;margin:1px 0}}
+#hearth-horoscope .hs-seer{margin:7px 0 8px;position:relative;border:3px double var(--gold);background:#d4bd87}
+#hearth-horoscope .hs-seer img{width:100%;height:clamp(170px,26vw,310px);object-fit:cover;object-position:center 48%;display:block}
+#hearth-horoscope .hs-seer figcaption{text-align:center;color:#4e3425;font-size:12px;font-style:italic;padding:5px;background:#efdfb5}
+@media(max-width:580px){#hearth-horoscope .hs-seer img{height:auto;aspect-ratio:1.75;object-fit:cover}}
+@media print{#hearth-horoscope .hs-seer{margin:3px 0}#hearth-horoscope .hs-seer img{height:115px}#hearth-horoscope .hs-seer figcaption{font-size:8px;padding:2px}#hearth-horoscope .hs-reading{font-size:11.3px}}
+
+#page-5.hs-page{padding:0;border:0;background:none;gap:0;box-shadow:none;}
+#page-5.hs-page #hearth-horoscope{margin:0;max-width:none;width:100%;line-height:1.25;}
+@media print{
+ #page-5.hs-page{padding:0;margin:0;border:0;width:10.5in;height:auto;min-height:16.5in;break-before:page;break-after:auto;}
+ #page-5.hs-page #hearth-horoscope{padding:18px 21px 14px;min-height:16.5in;box-shadow:none;outline-offset:-7px}
+ #hearth-horoscope .hs-seer img{height:215px}
+ #hearth-horoscope .hs-fortunes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #hearth-horoscope .hs-reading{font-size:14px;line-height:1.27;margin:6px 0}
+ #hearth-horoscope .hs-fortune{padding:12px 0}
+ #hearth-horoscope .hs-charms{font-size:10px}
+ #hearth-horoscope .hs-signmeta{font-size:10px}
+ #hearth-horoscope .hs-emblem{width:45px;height:45px}
+ #hearth-horoscope .hs-bonus p{font-size:12px}
+}
+
+/* Local narration controls, scoped to the final folio page. */
+#hearth-horoscope .hs-listenbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--gold);padding:9px 0 6px;margin:0 0 2px;color:var(--rust);font-family:Georgia,serif}
+#hearth-horoscope .hs-readall{font-weight:bold;min-height:44px}
+#hearth-horoscope .hs-voice-note{font-size:12px;text-align:left;line-height:1.25}
+#hearth-horoscope .hs-voice-note small{font-size:10px;color:#6c563b}
+#hearth-horoscope .hs-control{margin:4px 0 0;display:flex;justify-content:flex-end}
+#hearth-horoscope .hs-control .hn-section-control{margin:0}
+#hearth-horoscope .hs-control .hn-section-button{font-family:Georgia,serif;min-height:38px;padding:5px 8px;background:#543c20;color:#fff4d9}
+#hearth-horoscope .hs-bonus{flex-wrap:wrap}
+#hearth-horoscope .hs-bonus .hs-bonus-control{margin-left:auto}
+#hearth-horoscope .hs-charms>div{padding:0}
+@media(max-width:580px){#hearth-horoscope .hs-control .hn-section-button{min-height:44px}#hearth-horoscope .hs-voice-note{text-align:center}}
+@media print{#hearth-horoscope .hs-listenbar,#hearth-horoscope .hs-control{display:none!important}}
+
+/* Screen-only hero preserves the complete seer artwork at wide widths. */
+@media screen and (min-width:581px){#hearth-horoscope .hs-seer img{height:auto;aspect-ratio:3/1;object-fit:contain}}
+
+</style>
 </head>
 <body>
 <a class="mh-help-tab" data-hearth-exclude="" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
