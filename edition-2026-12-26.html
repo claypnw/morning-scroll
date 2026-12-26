@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en" data-n="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="daypage-icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="daypage-icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="daypage-icon-512.png">
+<link rel="apple-touch-icon" href="daypage-icon-180.png">
+<title>The Morning Scroll — Loredas, the 26th of Evening Star (This part of the paper could not be got for today - The day's starting notes is missing (no finish record stands for this piece). It will be filled in when it can.)</title>
+<style>
+*{box-sizing:border-box}
+:root{--n:2;--ink:#1a1a1a;--rule:#999;--gap:16px}
+html{background:#a08c62}
+body{margin:0;padding:0.32in 0.5in 0.55in;background:#f2e6c2;
+  box-shadow:0 2px 18px rgba(40,28,8,.5);
+  color:var(--ink);font:16px/1.14 Arial,Helvetica,sans-serif;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{max-width:100%}
+a{color:#1a1a1a;text-underline-offset:2px}
+h1,h2,h3,.kicker,.headline,.wtitle,.wmhead,.wxlabel,.mname,.taletitle,
+.fadhead,.dateline,.masthead{font-family:Georgia,'Times New Roman',serif}
+nav{position:sticky;top:0;z-index:4;background:#251c13;color:#ffefd1;display:flex;justify-content:center;align-items:center;gap:5px;padding:1px 2px;font:600 14px Arial,Helvetica,sans-serif;flex-wrap:wrap;row-gap:2px}
+nav .ctl-cols{display:flex;align-items:center;gap:5px;flex-wrap:nowrap;flex:0 0 auto}
+nav button{cursor:pointer;background:transparent;font:inherit;color:inherit;border:1px solid #998971;border-radius:4px;min-width:38px;min-height:18px;padding:1px 9px;touch-action:manipulation}
+nav button:hover,nav button[aria-pressed=true]{background:#f5db9a;color:#251c13}
+#print{margin-left:10px;background:#faf5e6;color:#251c13}
+nav button:focus-visible{outline:3px solid #dd942e;outline-offset:1px}
+main{padding:6px 0;max-width:1780px;margin:auto;overflow-wrap:anywhere}
+[data-n="1"] main{max-width:820px}
+p,h1,h2,h3,figure,ul{margin:0;padding:0}
+/* the masthead, in the published Scroll's own form */
+.masthead{text-align:center;border-bottom:4px double #1a1a1a;padding-bottom:3px}
+.masthead .nameplate{font-weight:900;font-size:36pt;letter-spacing:1.5px;margin:0;line-height:1.0;font-variant:small-caps;white-space:nowrap}
+.masthead .dedication{font-variant:small-caps;letter-spacing:2px;font-size:10pt;margin:2px 0 0 0}
+.masthead .motto{font-style:italic;font-size:9.5pt;margin:1px 0 0 0}
+.masthead .publisher{font-variant:small-caps;letter-spacing:2px;font-size:9.5pt;font-weight:bold;margin:2px 0 0 0}
+.dateline{font-size:8.5pt;font-variant:small-caps;letter-spacing:0.5px;border-bottom:1px solid #1a1a1a;padding:3px 2px;margin-bottom:6px;text-align:center;word-spacing:6px}
+.dateline .sec{white-space:nowrap}
+/* the weather: one open strip across the whole width */
+.weather,.wxrow1,.wxrow2,.wmoonrow{display:flex;align-items:center;justify-content:space-evenly}
+.weather{border-bottom:3px double #1a1a1a;padding:3px 0;font-size:13px}
+.wxrow1{flex:1;gap:6px}.wxrow2{width:34%}.wxbox{width:25%;border-left:1px solid var(--rule)}
+.wimg{width:22%;max-width:155px}.wimg img{width:82%;border:1px solid #1a1a1a}.wcap,.wmcap,.wmtrend{font-style:italic;font-size:12px;line-height:1.07}
+.wtitle,.wxtemp,.wmhead,.wxlabel{font-weight:bold}.wtitle{font-size:17px}
+.wmoons{width:24%;max-width:184px}.wmoon{width:30%}.wmoon img{width:100%;max-width:42px}.wxpics img{width:47%;max-width:49px;border:1px solid #1a1a1a}
+.kicker{font-size:13px;text-align:center;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.headline{text-align:center;font-size:clamp(22px,2.55vw,42px);line-height:1.02;margin:2px 0 5px}
+.flow{column-count:var(--n);column-gap:var(--gap);column-rule:1px solid var(--rule);text-align:justify;hyphens:auto}
+.flow+.flow{margin-top:5px}
+.flow p,.subev{margin:0 0 3px;orphans:2;widows:2}
+.flow figure{float:left;width:34%;max-width:228px;margin:2px 8px 2px 0;break-inside:avoid}
+.flow figure img{width:100%;display:block;border:1px solid #1a1a1a}
+figcaption{font-size:.8em;line-height:1.05;font-style:italic;text-align:left;padding-top:2px;color:#444}
+.writermark,.holdbanner{height:1.35em;vertical-align:middle;margin-right:4px}
+h3,.byline{border-top:2px solid #1a1a1a;padding:2px 0;line-height:1.05;font-weight:700;clear:both;break-after:avoid;break-inside:avoid;text-align:left;font-size:1.13em;font-variant:small-caps}
+.byline{font-size:.93em;font-style:italic}
+.listen{margin:6px 0 0 0;text-align:right}
+.listen.top{margin:0 0 6px 0;break-inside:avoid}
+.listen a{display:inline-block;padding:3px 12px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;text-decoration:none;font-style:normal;font-size:9pt;font-family:Georgia,'Times New Roman',serif}
+.mname,.taletitle{font-weight:bold;font-size:1.11em;text-align:left;line-height:1.07;break-after:avoid}
+ul{list-style:none}.dat{display:block;border-top:1px solid var(--rule);padding:2px 0;break-after:avoid;text-align:left}.subev{display:block}
+.mvisit,.msrc{font-size:.91em}.mquote{font-style:italic}
+.clear{clear:both}
+.fillerad{border:3px double #7c2d1a;background:#f5e0d3;padding:4px 7px;margin:5px 0 3px;display:flow-root;text-align:center;break-inside:avoid;font-size:.94em}
+.fadart{float:left;width:16%;max-width:170px;margin-right:9px}.fadhead,.fadsub,.fadtag{display:inline;margin-right:6px;font-weight:bold}.fadhead{font-size:1.23em;color:#7c2d1a}.fadfoot,.fadtag{font-size:.88em;font-style:italic}
+footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0 4px}
+.colophon{margin-top:4px;border-top:4px double #1a1a1a;padding-top:4px;font-size:8.5pt;font-style:italic;text-align:center;color:#444}
+.contact-btn{display:inline-block;margin-top:6px;padding:4px 18px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;text-decoration:none;font-style:normal;font-size:9.5pt}
+.contact-addr{display:inline-block;margin-top:3px;font-style:normal;font-size:7.5pt;color:#5a4a2e}
+@media screen and (max-width:1040px){.weather{display:block}.wxrow2{width:100%;border-top:1px solid var(--rule);margin-top:3px;padding-top:2px}.wxbox:first-child{border:0}.wxpics img{max-width:34px}.wxmain,.wxpics{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}.wxmph{margin-left:3px}}
+@media screen and (max-width:700px){body{padding:10px 12px 22px}.masthead .nameplate{font-size:20pt;letter-spacing:1px}}
+@media screen and (max-width:650px){:root{--gap:10px}main{padding:5px 0}.wimg,.wmoons{width:45%;max-width:none}.wimg img{width:90px}.wbody{order:-1;width:100%}.wxrow1{flex-wrap:wrap}.wxpics{max-width:75px}.dateline{font-size:12px}nav{gap:3px;font-size:12px}nav button{min-width:30px;padding:4px 6px}#print{margin:0}.weather{font-size:12px}.headline{font-size:23px}nav .ctl-cols{gap:3px}nav #read-controls{gap:4px}nav #read-controls button{font-size:14px;padding:0 5px}nav #read-controls .rc-word{font-size:11px}nav #read-controls #zoom-level{width:3.2em}a.menu-back{top:6px;left:6px;padding:5px 9px;font-size:10pt}}
+@media screen and (max-width:379px){nav .ctl-cols>span,nav #read-controls .rc-word{display:none}}
+@media screen{.narrow .flow{font-size:15px;text-align:left}.narrow .flow figure{width:100%;max-width:none;float:none;margin:2px auto 4px}.narrow .listen{font-size:12px}.tiny .flow{font-size:14px}.tiny .listen{float:none;display:block;margin:0}.tiny .flow figure{width:100%}}
+@page{size:letter;margin:.34in}
+@media print{nav,footer .more{display:none!important}body,main,[data-n] main{background:white;color:black;padding:0;max-width:none;box-shadow:none}body{font-size:10pt;--gap:10pt}.flow{font-size:10pt;line-height:1.12}h1{font-size:29pt}.headline{font-size:20pt}.dateline,.weather,.wcap,.wmcap,.wmtrend,.wxbox,footer{font-size:8pt}.wtitle{font-size:10pt}.wxrow2{width:36%}.listen{font-size:8pt}.flow figure{width:39%}[data-n="4"] .flow,[data-n="3"] .flow{text-align:left;font-size:9.5pt}[data-n="4"] .flow figure,[data-n="3"] .flow figure{float:none;width:82%;margin:2px auto 4px}a{color:black}.fillerad{font-size:9pt}}
+
+/* Truth or Troll — today's card in the weather strip, yesterday's at the foot */
+/* The Admin's order, 2026-12-21: the background picture stands well faded with its colors reduced (opacity .3, saturate .35), the way the faded background pictures stand in Brews of the Hearth, and every letter in the card stands in rust #7c2d1a — the Scroll's own rust — so the words read clear over the picture. The date bar keeps its cream letters on its own solid dark bar; it does not stand over the picture. */
+/* The Admin's pick, 2026-12-21: Example 2, the open ledger — no boxes anywhere in the card; sections stand open, separated by bold green lines across and by space. A smaller, wide-spaced head with the green line under it; the most air above the claim; the verdict and — by the Nine. on one baseline; the fun line closes after its own line and a long gap. The example's measures are scaled to the card's standing places in the strip and the bottom band. */
+.tot{border:2px solid #33502a;position:relative;overflow:hidden;background:#e7efdb;text-align:center}
+.totbg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3;filter:saturate(.35)}
+.totin{position:relative;display:flex;flex-direction:column;height:100%}
+.totdate{background:#243618;color:#ffefd1;font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;letter-spacing:1px;font-size:13px;line-height:1.2;padding:4px 6px}
+.totdate .totreg{display:block;font-size:11.5px;letter-spacing:.3px}
+.totname{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-variant:small-caps;letter-spacing:2.5px;font-size:20px;line-height:1.05;margin:10px 4px 0;color:#7c2d1a}
+.totsub{font-variant:small-caps;font-weight:700;letter-spacing:1.2px;font-size:10.5px;color:#7c2d1a;margin:2px 6px 0}
+.totrule{border-top:3px solid #33502a;margin:7px 0 0}
+.totrule2{border-top:3px solid #33502a;margin:16px 0 0}
+.totclaim{margin:18px 8px 0;padding:0 4px;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:15.5px;line-height:1.2;color:#7c2d1a}
+.totask{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:20px;line-height:1.1;margin:auto 4px 0;padding:6px 0 7px;color:#7c2d1a}
+.totverdictline{margin:4px 4px 0}
+.totverdict{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:29px;letter-spacing:1px;line-height:1.05;color:#7c2d1a}
+.totby{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:14px;color:#7c2d1a}
+.totfun{font-size:13.5px;font-weight:700;line-height:1.2;margin:14px 8px 7px;padding:0 4px;color:#7c2d1a}
+.tottoday{flex:0 0 23.5%;margin-left:8px;align-self:stretch}
+.bottomband{display:flex;gap:10px;align-items:stretch;margin:5px 0 3px}
+.bottomband .fillerad{flex:1;min-width:0;margin:0}
+.bottomband .totyday{flex:0 0 332px}
+[data-n="1"] .weather{flex-wrap:wrap}
+[data-n="1"] .tottoday{flex:1 1 100%;margin:6px 0 2px}
+@media screen and (max-width:1040px){.tottoday{margin:6px 0 2px}}
+@media screen and (max-width:700px){.bottomband{flex-direction:column}.bottomband .totyday{flex:none}}
+@media print{.totbg{display:none}}
+
+/* Ask the Hearth — the note box at the foot and its small window */
+.notebox{border:2px solid #7a5c2e;background:#efe0bc;padding:8px 12px;margin:2px 0 6px;text-align:center}
+.notehead{font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:15pt;margin:0 0 2px}
+.notebox .notetext{font-size:10.5pt;margin:0 0 6px}
+.notebtn{display:inline-block;padding:5px 18px;border:1.5px solid #7a5c2e;border-radius:6px;background:#e7d3a3;color:#3a2a12;font-family:Georgia,'Times New Roman',serif;font-size:10.5pt;cursor:pointer}
+.notebtn2{background:transparent}
+.notewin{position:fixed;inset:0;background:rgba(20,14,6,.55);display:none;align-items:center;justify-content:center;z-index:9600;padding:14px}
+.notewin.open{display:flex}
+.notecard{background:#f2e6c2;border:2px solid #7a5c2e;box-shadow:0 6px 30px rgba(0,0,0,.6);max-width:540px;width:100%;max-height:92vh;overflow:auto;padding:14px 18px;text-align:left;color:#1a1a1a}
+.notecard .notetext{font-size:10.5pt;margin:0 0 8px}
+.notelabel{display:block;font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:11pt;margin:8px 0 3px}
+.notecard textarea,.notecard input[type="email"]{width:100%;box-sizing:border-box;font:11pt Arial,Helvetica,sans-serif;padding:6px;border:1px solid #7a5c2e;background:#fdf8ea;color:#1a1a1a}
+.notetrap{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.notestatus{font-style:italic;font-size:10.5pt;min-height:1.2em;margin:8px 0 0}
+.noterow{display:flex;gap:10px;margin-top:8px}
+@media print{.notebox,.notewin{display:none!important}}
+
+/* SEGMENTED FORM (the Admin's pick, 2026-12-21; live 2026-12-22): every
+   tall or wide piece stands between the column sections, never inside
+   the flow — the sheet of the proven test copy, carried whole */
+/* the rim band: the settled size; the picture zoomed out about two
+   times — sky, the Rim, and the valley in one wide thin strip */
+.rimband{margin:3px 0 1px}
+.rimband img{width:100%;height:.42in;object-fit:fill;display:block;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+/* a band between column sections: full width, its own height, its
+   content filling it — nothing stands inside a column run */
+.segband{margin:3px 0;break-inside:avoid}
+.picband{border:2px solid #7a5c2e;background:#efe0bc;padding:6px 7px;text-align:center}
+.picband img{width:100%;height:210px;object-fit:cover;display:block;border:1px solid #1a1a1a}
+/* tight packing (2026-12-23) */
+.flow .adband{float:left;width:100%;max-width:100%;margin:3px 0 5px;break-inside:avoid}
+.flow .picband{float:left;width:100%;margin:3px 0 5px;break-inside:avoid}
+.flow .picband img{height:170px}
+.picband .fillhead{font-family:Georgia,'Times New Roman',serif;font-variant:small-caps;font-weight:bold;font-size:12.5pt;margin:0 0 4px;text-align:center}
+.picband .fillcap{font-style:italic;font-size:.85em;line-height:1.2;margin:4px 2px 1px;color:#333}
+.adband{border:3px double #7c2d1a;background:#f5e0d3;padding:7px 10px;display:block;text-align:center;width:fit-content;max-width:100%;margin:3px auto}
+.adband img{float:none;width:300px;height:118px;max-width:100%;object-fit:cover;border:1px solid #1a1a1a;display:block;margin:0 auto 5px}
+.adband .adtext{width:300px;max-width:100%;margin:0 auto}
+.adband .fadtag{font-variant:small-caps;letter-spacing:1px;font-size:.78em;margin:0}
+.adband .fadhead{font-size:1.02em;color:#7c2d1a;font-weight:bold;margin:2px 0 4px}
+.adband .fadcopy{font-size:.88em;line-height:1.25;margin:0 0 3px}
+.adband .fadfoot{font-size:.82em;font-style:italic;margin:2px 0 0}
+.adband .fadfoot a{color:#7c2d1a;font-weight:bold;font-style:normal}
+/* yesterday's Truth or Troll card on its own band, at a wide measure,
+   its height its own — no band mate to stretch it */
+.totband .tot{width:min(680px,100%);margin:0 auto}
+.totband .totin{height:auto}
+/* the bottom advertisement on its own band: centered in its box and
+   tightened, its words filling it, as refined at the Admin's word */
+.botband{margin-top:-4px}.botband .fillerad{text-align:center;padding:4px 6px;margin:0 auto;width:fit-content;max-width:100%}
+.botband .fillerad .fadart{float:none;display:block;margin:4px auto 5px;width:225px;max-width:72%;height:auto!important}
+.botband .fillerad .fadhead,.botband .fillerad .fadsub,.botband .fillerad .fadtag{display:block;text-align:center;margin-right:0}
+.botband .fillerad .fadcopy,.botband .fillerad .fadfoot{text-align:center;max-width:48ch;margin-left:auto;margin-right:auto}
+@media screen and (max-width:700px){.adband img{float:none;width:100%;height:130px;margin-right:0;margin-bottom:5px}}
+@media print{.picband img{height:120px}.adband img{height:80px}}
+</style>
+<style>
+/* The reading controls' sheet (2026-11-28): the zoom bar's look —
+   the story player's own black rounded bar, white shapes and
+   words — and the full-screen picture view's. Layout only.
+   (2026-12-22, the Admin's pick A and D together: the bar may wrap
+   to two rows on a narrow screen, and under 480px its controls
+   shrink — see the media block at the foot of this sheet.) */
+#read-controls { position: static;
+  z-index: auto;
+  display: flex; align-items: center; flex-wrap: wrap;
+  justify-content: center; gap: 6px; width: fit-content;
+  max-width: calc(100vw - 24px); margin: 0;
+  background: transparent; border-radius: 0; padding: 0 2px;
+  box-shadow: none;
+  font-family: Arial, Helvetica, sans-serif; color: #fff; }
+/* Room for the fixed bar (2026-12-10): on screen the sheet's top
+   padding grows past the bar's height, so when the page first
+   opens the bar floats over the sheet's top edge room, clear of
+   the nameplate under it; the paper scrolls under the bar from
+   there. Print drops the bar, as it drops the Menu button, and
+   keeps the paper's own measure. */
+
+@media print { #read-controls { display: none; } }
+#read-controls .rc-word { font-size: 12px; font-weight: 700;
+  letter-spacing: .4px; }
+#read-controls button { background: transparent; border: none;
+  color: #fff; font-size: 15px; font-weight: 700; line-height: 1;
+  padding: 0 6px; border-radius: 8px; cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif; }
+#read-controls button:active { background: #333; }
+#read-controls #zoom-level { font-size: 12px; width: 3.6em;
+  text-align: right; font-variant-numeric: tabular-nums;
+  background: transparent; border: none; color: #fff;
+  font-family: Arial, Helvetica, sans-serif; font-weight: 700;
+  padding: 2px 0; cursor: text; }
+#read-controls #zoom-level:focus { outline: 2px solid #fff;
+  outline-offset: 1px; border-radius: 6px; }
+#paper-wrap img { cursor: zoom-in; }
+#pic-view { display: none; }
+#pic-view.open { display: flex; position: fixed; inset: 0;
+  z-index: 10001; background: rgba(12,9,4,.95);
+  flex-direction: column; align-items: center;
+  justify-content: center; padding: 16px; box-sizing: border-box;
+  cursor: zoom-out; }
+#pic-view img { max-width: 100%; max-height: 84vh;
+  object-fit: contain; box-shadow: 0 6px 30px rgba(0,0,0,.6); }
+#pic-view .pv-cap { color: #f2e6c2; font-style: italic;
+  font-size: 14px; margin: 12px 0 0 0; text-align: center; }
+#pic-view .pv-back { color: #ccc; font-size: 12.5px;
+  margin: 6px 0 0 0; font-family: Arial, Helvetica, sans-serif; }
+@media (max-width: 480px) {
+  #read-controls { gap: 7px; padding: 6px 10px; }
+  #read-controls button { font-size: 17px; padding: 3px 7px; }
+  #read-controls .rc-word { font-size: 12px; }
+  #read-controls #zoom-level { font-size: 12px; width: 3.2em; }
+}
+</style>
+<style>
+/* The maps corner (2026-11-11): the standing atlas link in the
+   masthead's right flank. The box is sized to stand inside the
+   masthead, beside the dedication lines and above the double
+   rule; on a narrow screen it narrows with the sheet. */
+.mapscorner { float: right; width: 1.55in; margin: 1px 0 2px 10px;
+  border: 1.5px solid #7a5c2e; border-radius: 6px; background: #e7d3a3;
+  padding: 4px 6px 5px; text-align: center; }
+.mapscorner a { display: block; color: #3a2a12; text-decoration: none;
+  font-size: 10pt; font-weight: bold; line-height: 1.25; }
+@media (max-width: 700px) {
+  .mapscorner { width: 1.3in; }
+  .mapscorner a { font-size: 9pt; }
+}
+</style>
+<style>
+/* The past-scrolls corner (2026-12-08): the standing archive
+   button in the masthead's left flank, the maps corner's twin. */
+.pastscrolls { float: left; width: 1.55in; margin: 1px 10px 2px 0;
+  border: 1.5px solid #7a5c2e; border-radius: 6px; background: #e7d3a3;
+  padding: 4px 6px 5px; text-align: center; }
+.pastscrolls a { display: block; color: #3a2a12; text-decoration: none;
+  font-size: 10pt; font-weight: bold; line-height: 1.25; }
+@media (max-width: 700px) {
+  .pastscrolls { width: 1.3in; }
+  .pastscrolls a { font-size: 9pt; }
+}
+</style>
+<style>
+/* The Menu button (Clay, 2026-12-08): top left, the same dress
+   as the Trails and archive buttons; print drops it. */
+.menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
+  display: inline-block; padding: 8px 14px; color: #e8b64c;
+  background: rgba(24,15,9,.88); border: 2px solid #8f8068;
+  border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700; font-size: 11pt; text-decoration: none; }
+@media print { .menu-back { display: none; } }
+</style>
+<style>
+  /* THE HELP TAB (the standing drawing), redrawn on this test page
+     at the Admin's word, 2026-12-18: a bandage with its cloth pad
+     in the middle — the pad's edges and inset shading show — the
+     dotted sticky ends at either side, and the word help written
+     on the pad. The whole bandage is the button. */
+  .mh-help-tab{
+    position:fixed;right:0;top:36%;width:60px;z-index:45;
+    text-align:center;text-decoration:none;
+    font-family:Georgia,'Times New Roman',serif;
+  }
+  .mh-help-band{
+    display:flex;align-items:stretch;width:54px;height:21px;margin:0 auto;
+    border:2px solid #8a5a28;border-radius:10px;background-color:#d9a05f;
+    transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
+    overflow:hidden;
+  }
+  .mh-help-end{
+    flex:1 1 auto;
+    background-image:radial-gradient(circle,#b57e3e 1.2px,rgba(0,0,0,0) 1.4px);
+    background-size:6px 6px;background-position:center;
+  }
+  .mh-help-pad{
+    flex:0 0 23px;background-color:#f2e3ba;
+    border-left:2px solid #8a5a28;border-right:2px solid #8a5a28;
+    box-shadow:inset 0 2px 3px rgba(90,55,15,.6),inset 0 -1px 2px rgba(90,55,15,.4);
+    display:flex;align-items:center;justify-content:center;
+    font-size:9px;font-weight:bold;letter-spacing:.2px;line-height:1;
+    color:#4a2a0e;white-space:nowrap;
+  }
+  @media print { .mh-help-tab { display: none; } }
+</style>
+<link rel="stylesheet" href="./shared/narration.css">
+
+<style>
+/* market-folio/horoscope.css — inlined whole under FINAL v1.17 section 12 (the page-05 fragment carries no head of its own) */
+#hearth-horoscope,#hearth-horoscope *{box-sizing:border-box}
+#hearth-horoscope{--paper:#f2e6c2;--ink:#2e2019;--rust:#713c2b;--gold:#8b6637;--rule:#b49964;color:var(--ink);font-family:Georgia,"Times New Roman",serif;position:relative;max-width:1300px;margin:16px auto;padding:26px 34px 18px;background:radial-gradient(ellipse at 4% 2%,#a36a3940,transparent 26%),radial-gradient(ellipse at 100% 95%,#8b542838,transparent 24%),radial-gradient(ellipse at 50% 35%,#fff9dd98,transparent 74%),repeating-linear-gradient(104deg,#ae84560b 0px,#ae845603 2px,transparent 5px,transparent 10px),var(--paper);box-shadow:0 3px 24px #3b281f66;outline:3px double #997342;outline-offset:-13px;overflow:hidden}
+#hearth-horoscope .hs-topline{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:bold;letter-spacing:.19em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:8px;gap:8px}
+#hearth-horoscope .hs-mast{display:grid;grid-template-columns:130px minmax(0,1fr) 130px;align-items:center;text-align:center;margin:12px 0 8px;gap:15px}
+#hearth-horoscope .hs-wheel{width:100%;color:#78552d;opacity:.89}
+#hearth-horoscope .hs-night{display:grid;place-content:center;color:var(--gold);text-align:center;font-size:12px;font-style:italic}
+#hearth-horoscope .hs-night svg{width:120px;margin:auto}
+#hearth-horoscope .hs-eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.25em;color:var(--rust);font-weight:bold}
+#hearth-horoscope h1{font-size:clamp(34px,5.2vw,70px);font-variant:small-caps;font-weight:700;line-height:.94;letter-spacing:-.025em;margin:5px 0 10px;color:#57301f}
+#hearth-horoscope .hs-subtitle{font-size:16px;font-style:italic;line-height:1.22;margin:0 auto;max-width:650px}
+#hearth-horoscope .hs-date{font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:13px auto 0;font-weight:bold}
+#hearth-horoscope .hs-omen{border-top:3px double var(--gold);border-bottom:3px double var(--gold);text-align:center;padding:9px 12px;font-size:14px;font-style:italic;margin:12px 0 3px}
+#hearth-horoscope .hs-omen b{font-style:normal;color:var(--rust);font-variant:small-caps}
+#hearth-horoscope .hs-fortunes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin:0 0 6px}
+#hearth-horoscope .hs-fortune{min-width:0;padding:13px 0 11px;break-inside:avoid;position:relative;border-bottom:1px solid var(--rule);display:flex;flex-direction:column}
+#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{content:"";position:absolute;right:-11px;top:12px;bottom:10px;width:1px;background:#9b7a4544}
+#hearth-horoscope .hs-signhead{display:flex;gap:9px;align-items:center}
+#hearth-horoscope .hs-emblem{color:#80552f;width:58px;height:58px;flex:none}
+#hearth-horoscope .hs-signtext{min-width:0}
+#hearth-horoscope h2{font-size:26px;font-variant:small-caps;line-height:1;margin:0;color:var(--rust)}
+#hearth-horoscope h2 span{color:var(--gold);font:400 .7em/1 "DejaVu Sans",serif}
+#hearth-horoscope .hs-signmeta{font-size:11.5px;color:#735835;margin:4px 0 0;letter-spacing:.015em}
+#hearth-horoscope .hs-reading{font-size:17px;line-height:1.36;margin:7px 0 10px}
+#hearth-horoscope .hs-reading::first-letter{font-size:1.25em;font-weight:bold;color:#71442a}
+#hearth-horoscope .hs-charms{font-size:11px;line-height:1.32;color:#563c26;border-top:1px dotted #a8885a;padding-top:7px;margin-top:auto;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#hearth-horoscope .hs-charms b{display:block;color:#713c2b;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+#hearth-horoscope .hs-ending{font-size:13px;text-align:center;font-style:italic;margin-top:12px;color:#6a4d32}
+#hearth-horoscope .hs-foot{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#765b3c;margin-top:9px;gap:8px}
+@media(max-width:950px){#hearth-horoscope{margin:8px;padding:22px}#hearth-horoscope .hs-fortunes{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{display:none}#hearth-horoscope .hs-fortune:nth-child(odd):after{content:"";display:block;position:absolute;right:-9px;top:12px;bottom:10px;width:1px;background:#9b7a4544;}#hearth-horoscope .hs-mast{grid-template-columns:100px 1fr 100px}#hearth-horoscope .hs-night svg{width:90px}}
+@media(max-width:580px){#hearth-horoscope{margin:0;padding:18px;outline-offset:-8px}#hearth-horoscope .hs-topline{font-size:9px;letter-spacing:.12em}#hearth-horoscope .hs-mast{grid-template-columns:1fr;gap:3px}#hearth-horoscope .hs-wheel{width:85px;justify-self:center}#hearth-horoscope .hs-night{display:none}#hearth-horoscope .hs-fortunes{grid-template-columns:1fr}#hearth-horoscope .hs-fortune:nth-child(odd):after{display:none}#hearth-horoscope .hs-reading{font-size:16px}#hearth-horoscope .hs-charms{font-size:12px}#hearth-horoscope .hs-title{min-width:0}}
+
+@media print{#hearth-horoscope{width:100%;max-width:none;margin:0;padding:14px 21px 10px;outline-offset:-7px;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}#hearth-horoscope .hs-topline{font-size:9px;padding-bottom:4px}#hearth-horoscope .hs-mast{grid-template-columns:95px 1fr 95px;gap:9px;margin:5px 0 3px}#hearth-horoscope .hs-night{display:grid;font-size:9px}#hearth-horoscope .hs-night svg{width:84px}#hearth-horoscope .hs-wheel{width:100%;}#hearth-horoscope .hs-eyebrow{font-size:9px}#hearth-horoscope h1{font-size:36px;margin:4px 0 5px}#hearth-horoscope .hs-subtitle{font-size:12px}#hearth-horoscope .hs-date{margin-top:6px;font-size:9px}#hearth-horoscope .hs-omen{font-size:11px;margin:5px 0 0;padding:4px 6px}#hearth-horoscope .hs-fortunes{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;margin:0}#hearth-horoscope .hs-fortune{padding:6px 0 5px}#hearth-horoscope .hs-fortune:after{display:none!important}#hearth-horoscope .hs-fortune:not(:nth-child(3n)):after{display:block!important;right:-7px;top:6px;bottom:5px}#hearth-horoscope .hs-signhead{gap:5px}#hearth-horoscope .hs-emblem{width:34px;height:34px}#hearth-horoscope h2{font-size:19px}#hearth-horoscope .hs-signmeta{font-size:8.5px;margin:2px 0 0}#hearth-horoscope .hs-reading{font-size:12.5px;line-height:1.19;margin:3px 0 4px}#hearth-horoscope .hs-charms{font-size:8.5px;line-height:1.15;padding-top:3px;gap:3px 6px}#hearth-horoscope .hs-charms b{font-size:7px}#hearth-horoscope .hs-ending{font-size:10px;margin-top:6px}#hearth-horoscope .hs-foot{font-size:8px;margin-top:5px}}
+#hearth-horoscope .hs-bonus{border:3px double var(--gold);background:#ead7a78c;display:flex;gap:14px;align-items:center;padding:10px 14px;margin-top:8px;color:var(--rust)}
+#hearth-horoscope .hs-bonus svg{width:77px;flex:none}
+#hearth-horoscope .hs-bonus h2{font-size:22px}
+#hearth-horoscope .hs-bonus p{font-size:14px;line-height:1.35;margin:4px 0 0;color:var(--ink)}
+@media(max-width:580px){#hearth-horoscope .hs-bonus{gap:8px;padding:8px}#hearth-horoscope .hs-bonus svg{width:45px}#hearth-horoscope .hs-bonus h2{font-size:17px}}
+@media print{#hearth-horoscope .hs-bonus{padding:4px 8px;margin-top:3px;gap:6px}#hearth-horoscope .hs-bonus svg{width:37px}#hearth-horoscope .hs-bonus h2{font-size:14px}#hearth-horoscope .hs-bonus p{font-size:9px;margin:1px 0}}
+#hearth-horoscope .hs-seer{margin:7px 0 8px;position:relative;border:3px double var(--gold);background:#d4bd87}
+#hearth-horoscope .hs-seer img{width:100%;height:clamp(170px,26vw,310px);object-fit:cover;object-position:center 48%;display:block}
+#hearth-horoscope .hs-seer figcaption{text-align:center;color:#4e3425;font-size:12px;font-style:italic;padding:5px;background:#efdfb5}
+@media(max-width:580px){#hearth-horoscope .hs-seer img{height:auto;aspect-ratio:1.75;object-fit:cover}}
+@media print{#hearth-horoscope .hs-seer{margin:3px 0}#hearth-horoscope .hs-seer img{height:115px}#hearth-horoscope .hs-seer figcaption{font-size:8px;padding:2px}#hearth-horoscope .hs-reading{font-size:11.3px}}
+
+#page-5.hs-page{padding:0;border:0;background:none;gap:0;box-shadow:none;}
+#page-5.hs-page #hearth-horoscope{margin:0;max-width:none;width:100%;line-height:1.25;}
+@media print{
+ #page-5.hs-page{padding:0;margin:0;border:0;width:10.5in;height:auto;min-height:16.5in;break-before:page;break-after:auto;}
+ #page-5.hs-page #hearth-horoscope{padding:18px 21px 14px;min-height:16.5in;box-shadow:none;outline-offset:-7px}
+ #hearth-horoscope .hs-seer img{height:215px}
+ #hearth-horoscope .hs-fortunes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #hearth-horoscope .hs-reading{font-size:14px;line-height:1.27;margin:6px 0}
+ #hearth-horoscope .hs-fortune{padding:12px 0}
+ #hearth-horoscope .hs-charms{font-size:10px}
+ #hearth-horoscope .hs-signmeta{font-size:10px}
+ #hearth-horoscope .hs-emblem{width:45px;height:45px}
+ #hearth-horoscope .hs-bonus p{font-size:12px}
+}
+
+/* Local narration controls, scoped to the final folio page. */
+#hearth-horoscope .hs-listenbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--gold);padding:9px 0 6px;margin:0 0 2px;color:var(--rust);font-family:Georgia,serif}
+#hearth-horoscope .hs-readall{font-weight:bold;min-height:44px}
+#hearth-horoscope .hs-voice-note{font-size:12px;text-align:left;line-height:1.25}
+#hearth-horoscope .hs-voice-note small{font-size:10px;color:#6c563b}
+#hearth-horoscope .hs-control{margin:4px 0 0;display:flex;justify-content:flex-end}
+#hearth-horoscope .hs-control .hn-section-control{margin:0}
+#hearth-horoscope .hs-control .hn-section-button{font-family:Georgia,serif;min-height:38px;padding:5px 8px;background:#543c20;color:#fff4d9}
+#hearth-horoscope .hs-bonus{flex-wrap:wrap}
+#hearth-horoscope .hs-bonus .hs-bonus-control{margin-left:auto}
+#hearth-horoscope .hs-charms>div{padding:0}
+@media(max-width:580px){#hearth-horoscope .hs-control .hn-section-button{min-height:44px}#hearth-horoscope .hs-voice-note{text-align:center}}
+@media print{#hearth-horoscope .hs-listenbar,#hearth-horoscope .hs-control{display:none!important}}
+
+/* Screen-only hero preserves the complete seer artwork at wide widths. */
+@media screen and (min-width:581px){#hearth-horoscope .hs-seer img{height:auto;aspect-ratio:3/1;object-fit:contain}}
+
+/* Dec 26 realistic illustrated portraits. Physical dimensions remain constrained even when global newspaper img rules are present. */
+#hearth-horoscope .hs-emblem{display:block;width:58px;height:58px;min-width:58px;max-width:58px;max-height:58px;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:6px;border:1px solid #ad8b57;flex:0 0 58px}
+#hearth-horoscope .hs-night img{display:block;width:112px;height:92px;object-fit:cover;object-position:center;margin:0 auto 3px;border:1px solid #ad8b57;border-radius:5px}
+#hearth-horoscope .hs-bonus{display:grid;grid-template-columns:77px minmax(0,1fr);gap:9px 14px;align-items:center}
+#hearth-horoscope .hs-dragon-portrait{display:block;width:77px;height:77px;max-width:77px;aspect-ratio:1/1;object-fit:cover;border:1px solid #ad8b57;border-radius:6px}
+#hearth-horoscope .hs-bonus .hs-bonus-control{grid-column:2;justify-self:end;margin:0}
+@media screen and (max-width:950px){#hearth-horoscope .hs-night img{width:92px;height:82px}}
+@media screen and (max-width:580px){#hearth-horoscope .hs-bonus{grid-template-columns:58px minmax(0,1fr);gap:8px}#hearth-horoscope .hs-dragon-portrait{width:58px;height:58px;max-width:58px}}
+@media print{
+ #hearth-horoscope .hs-emblem{width:45px;height:45px;min-width:45px;max-width:45px;max-height:45px;flex-basis:45px}
+ #hearth-horoscope .hs-night img{width:84px;height:72px}
+ #hearth-horoscope .hs-bonus{grid-template-columns:54px minmax(0,1fr);gap:6px}
+ #hearth-horoscope .hs-dragon-portrait{width:54px;height:54px;max-width:54px}
+}
+
+/* Keep the full original panorama visible; never stretch or crop the reader's face. */
+#hearth-horoscope .hs-seer img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain}
+@media print{
+ #hearth-horoscope{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #page-5.hs-page #hearth-horoscope{height:16.5in;min-height:16.5in;display:flex;flex-direction:column}
+ #hearth-horoscope .hs-seer img{height:auto;aspect-ratio:3/1;object-fit:contain}
+ #hearth-horoscope .hs-fortunes{flex:1 1 auto;min-height:0;grid-template-rows:repeat(4,minmax(0,1fr))}
+ #hearth-horoscope .hs-bonus{flex-shrink:0}
+ #hearth-horoscope .hs-foot{flex-shrink:0}
+}
+#hearth-horoscope .hs-night img{height:112px;aspect-ratio:1/1;object-fit:contain}
+@media screen and (max-width:950px){#hearth-horoscope .hs-night img{height:92px}}
+@media print{
+ #hearth-horoscope .hs-topline{font-size:11px}
+ #hearth-horoscope .hs-eyebrow{font-size:11px}
+ #hearth-horoscope h1{font-size:51px}
+ #hearth-horoscope .hs-subtitle{font-size:14px}
+ #hearth-horoscope .hs-date{font-size:11px}
+ #hearth-horoscope .hs-night img{height:84px}
+ #hearth-horoscope .hs-omen{font-size:13px}
+ #hearth-horoscope .hs-emblem{width:52px;height:52px;min-width:52px;max-width:52px;max-height:52px;flex-basis:52px}
+ #hearth-horoscope .hs-fortune h2{font-size:25px}
+ #hearth-horoscope .hs-signmeta{font-size:12px}
+ #hearth-horoscope .hs-reading{font-size:16.7px;line-height:1.28;margin:8px 0}
+ #hearth-horoscope .hs-charms{font-size:11.2px}
+ #hearth-horoscope .hs-charms b{font-size:8.5px}
+ #hearth-horoscope .hs-bonus h2{font-size:20px}
+ #hearth-horoscope .hs-bonus p{font-size:13px;line-height:1.3}
+ #hearth-horoscope .hs-ending{font-size:11px}
+}
+
+</style>
+</head>
+<body>
+<a class="mh-help-tab" data-hearth-exclude="" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
+<a class="menu-back" data-hearth-exclude="" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
+<nav aria-label="Newspaper layout" data-hearth-exclude=""><span class="ctl-cols"><span>Columns</span><button data-mode="1" aria-pressed="false" aria-label="1 column layout">1</button><button data-mode="2" aria-pressed="false" aria-label="2 column layout">2</button><button data-mode="3" aria-pressed="false" aria-label="3 column layout">3</button><button data-mode="4" aria-pressed="false" aria-label="4 column layout">4</button><button data-mode="Auto" aria-pressed="true" aria-label="Auto column layout">Auto</button></span><button id="print">Print / Save PDF</button>
+<div id="read-controls" role="group" aria-label="Paper size controls">
+  <span class="rc-word">Zoom</span>
+  <button id="zoom-out" type="button" aria-label="Make the paper smaller">&minus;</button>
+  <button id="zoom-in" type="button" aria-label="Make the paper bigger">+</button>
+  <input id="zoom-level" type="text" inputmode="numeric" autocomplete="off" value="100%" aria-label="Paper size, in percent. Tap and type a number to set it.">
+</div>
+</nav>
+<main>
+<div class="masthead">
+  <p class="nameplate">The Morning Scroll</p>
+  
+  <div class="pastscrolls"><a href="https://morning-scroll-53x.pages.dev/">Past Morning Scrolls</a></div>
+  <div class="mapscorner"><a href="https://claypnw.github.io/mogollon-s-hearth-build-page/maps/">World of Nirn &mdash; the maps</a></div>
+  <p class="dedication">Made Exclusively for the Mogollon&rsquo;s Hearth Guests</p>
+  <p class="motto">&ldquo;All the news worth knowing before the mead hall opens.&rdquo;</p>
+  <p class="publisher">The Greybeards of High Hrothgar &mdash; Publisher &amp; Proprietor</p>
+</div>
+<div class="rimband"><img src="images/rim-band.jpg" alt="The Mogollon Rim from Baker Butte above Payson, zoomed out: a little sky, the snowy ridge, and the valley below"></div>
+<div class="dateline"><span class="sec">Payson, Arizona</span> &middot; <span class="sec">Morning Edition &mdash; Vol. 2612, No. 26</span> &middot; <span class="sec">Price: One Septim</span></div>
+<div data-hearth-player=""></div>
+<div class="weather">
+ <div class="wxrow1">
+  <div class="wimg">
+    <img src="images/cats.jpg" alt="The Hearth's cats in today's weather">
+    <div class="wcap">Gandy supervises the breakfast bench; Maevy attempts to capture every sunlit dust mote before the gentle breeze reaches the door.</div>
+  </div>
+  <div class="wbody">
+    <div class="wtitle">Skies O&rsquo;er the Hold &nbsp; <span class="wnow">57&deg; / 27&deg;</span> &nbsp; <span class="wcond">Sunny</span></div>
+    <div class="wcall">A freezing dawn gives way to bright winter sunshine and a mild afternoon; gentle easterly winds and no rain.</div>
+    <div class="wdet">Wind 6 mph E &nbsp;&middot;&nbsp; Feels like 23&deg; &nbsp;&middot;&nbsp; UV 3 (Moderate) &nbsp;&middot;&nbsp; Rain 0%</div>
+    <div class="wdet">Sunrise 7:30 AM &nbsp;&middot;&nbsp; Sunset 5:22 PM &nbsp;&middot;&nbsp; Tomorrow &mdash; Sunny, 58/30</div>
+  </div>
+  
+  <div class="wmoons"><div class="wmhead">The Moon&rsquo;s Reckoning</div><div class="wmoonrow"><figure class="wmoon "><img src="images/moon-yesterday.jpg" alt="The moon, Waning Gibbous" /></figure><figure class="wmoon tonight"><img src="images/moon-tonight.jpg" alt="The moon, Waning Gibbous" /></figure><figure class="wmoon "><img src="images/moon-tomorrow.jpg" alt="The moon, Waning Gibbous" /></figure></div><div class="wmcap">Yesterday (Waning Gibbous) &middot; Tonight (Waning Gibbous) &middot; Tomorrow (Waning Gibbous)</div><div class="wmtrend">89% illuminated at local noon</div></div>
+ </div>
+ <div class="wxdiv"></div>
+ <div class="wxrow2"><div class="wxbox"><div class="wxlabel">Morning</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">28&deg;</div><div class="wxcond">Sunny</div></div><div class="wxpics"><img src="images/morning-weather.jpg" alt="The sky at morning"><img class="wxsock" src="images/morning-wind.jpg" alt="The windsock at morning"><div class="wxmph">6 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Noon</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">52&deg;</div><div class="wxcond">Sunny</div></div><div class="wxpics"><img src="images/noon-weather.jpg" alt="The sky at noon"><img class="wxsock" src="images/noon-wind.jpg" alt="The windsock at noon"><div class="wxmph">5 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Late Afternoon</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">54&deg;</div><div class="wxcond">Sunny</div></div><div class="wxpics"><img src="images/late-afternoon-weather.jpg" alt="The sky at late afternoon"><img class="wxsock" src="images/late-afternoon-wind.jpg" alt="The windsock at late afternoon"><div class="wxmph">5 mph</div></div></div></div><div class="wxbox"><div class="wxlabel">Evening</div><div class="wxmain"><div class="wxwords"><div class="wxtemp">37&deg;</div><div class="wxcond">Clear</div></div><div class="wxpics"><img src="images/evening-weather.jpg" alt="The sky at evening"><img class="wxsock" src="images/evening-wind.jpg" alt="The windsock at evening"><div class="wxmph">3 mph</div></div></div></div></div>
+
+<div class="tot tottoday">
+<img class="totbg" src="images/quiz-background-2026-12-26.png" alt="">
+<div class="totin">
+<div class="totdate">Loredas, the 26th of Evening Star<span class="totreg">(Saturday, December 26, 2026)</span></div>
+<div class="totname">Truth or Troll</div>
+<div class="totrule"></div>
+<p class="totclaim">A playground game much loved in the 1990s took its name from a Hawaiian drink of passion fruit, orange and guava. Canst thou name it?</p>
+<div class="totrule2"></div>
+<div class="totask">What dost thou think?</div>
+</div>
+</div>
+</div>
+<div class="headtxt">
+    <p class="kicker">Around the Holds &middot; The Week Ahead</p>
+    <h1 class="headline">Star Valley’s New Water Meters Are In, and Payson Stays in 3A for 2027 and 2028</h1>
+  </div>
+<section class="flow">
+<div data-hearth-narrate="scroll-lead" data-hearth-title="Star Valley’s New Water Meters Are In, and Payson Stays in 3A for 2027 and 2028"><p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson Hold</p>
+  
+  <figure class="frontpic">
+    <img src="images/scroll-img-9634619e9b.jpg" alt="Front page engraving">
+    <figcaption>Townsfolk gather at the finished stone waterworks beneath the Rim while young players chase a leather ball on the green nearby.</figcaption>
+  </figure>
+  <p class="lead">Warm welcome, guest of the Hearth — the morning after Christmas dawns quiet under the Rim, pine boughs still hold the holiday, and the road into Payson runs clear for a slow, merry Saturday. Inside: Star Valley has finished its town-wide water meter replacement, with new meters to improve accuracy and efficiency, better reading and monitoring, leak detection, and a customer portal called My Water Advisor. Payson stays in 3A in the Arizona Interscholastic Association’s initial football alignments for 2027 and 2028, with final placements still to come on Wednesday, Jan. 20, 2027. Today also brings the Payson Ice Rink open again after Christmas, the Pine-Strawberry Farmers Market, a Morning Café on Zoom with Unity of Payson, and a pointer to watch — Noley’s adds events, vendors and new offerings for 2027, told in full among today’s happenings.</p>
+</div>
+  <div data-hearth-narrate="scroll-today" data-hearth-title="Happening in the Holds Today"><h3 class="evhead">Happening in the Holds Today</h3>
+  
+  <ul class="eventlist">
+    <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e4a707d8b9.jpg">Payson</b><span class="subev">&mdash; <a href="https://www.facebook.com/events/1629027261429007/" data-login-link><b>Morning Café on Zoom with Unity of Payson</b></a> — Saturday, Dec. 26, 9:30 AM, at 110 E. Bonita St., Payson. Start the quiet day after Christmas with an hour of talk meant to lift the spirits, held on Zoom by the Unity folk in Payson. The gathering suits anyone who would rather share a warm cup and good words at home than drive in the cold. Follow the blue Zoom link on the Unity of Payson site to join. It is a gentle first quest of the day for the Hold in Payson.</span><span class="subev">&mdash; <a href="https://rimcountryinsider.com/winter-break-with-kids-payson/"><b>Payson Ice Rink, Open Again After Christmas</b></a> — Saturday, Dec. 26, in Payson. The town rink near Julia Randall Elementary on West Main Street, Payson, is back after its Christmas Day closing, with 50-minute sessions for $10, skates included, card only. The season runs through Jan. 10, 2027, so today is a fine day to take visiting kin out on the ice. Book a session at paysonparks.com and check the Parks and Rec page for the day's session times. Bundle up, bards and blades alike, for outdoor ice in Payson.</span><span class="subev">&mdash; <a href="https://www.mountainbearhomes.com/news/"><b>Pointer for the headline bench: Noley's adds events, vendors and new offerings for 2027</b></a> — noted Saturday, Dec. 26, from the Payson Roundup report of Dec. 23, for Payson. The Roundup says Noley's in Payson is growing its list of community events, bringing in more local vendors, and getting ready to put more books and games on its shelves as the shop looks toward 2027. The shop itself stands at 103 E. State Highway 260, Payson, a coffeehouse and bookstore selling new and used books and work by Rim Country artists, which checks the story against the shop's own known place and trade. This is a pointer for the headline and featured bench, not a happening to attend today. Watch this hall in Payson in the new year.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-4903bd11e4.jpg">Pine-Strawberry</b><span class="subev">&mdash; <a href="https://whatstodonearme.com/things-to-do/pine-az"><b>Pine-Strawberry Farmers Market</b></a> — Saturday, Dec. 26, 11:00 AM to 4:00 PM, at 3774 AZ-87, Pine, in the Pine-Strawberry Hold. Shake off the feast day with a run up the highway beneath the Rim to this indoor, year-round market beside Ponderosa Market in Pine. Look for local produce, goat cheese, eggs, tamales, salsas, fresh bread, jams, fudge, soaps and handmade crafts on the tables. Half of what the market takes in goes to local charities, so the coin you spend does good twice. Bring cash or check, and dress for cold Rim air in Pine.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-b5dd3ff2a3.jpg">Camp Verde</b><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-25-26/"><b>Sky Conwell at Alcantara Vineyard</b></a> — Saturday, Dec. 26, 12:00 to 4:00 PM, at Alcantara Vineyard, 3445 S. Grapevine Way, Camp Verde. Guitarist Sky Conwell plays the back lawn of this riverside winery in the Camp Verde country, where the Verde River runs close by. There is a restaurant on site, so a family can turn the set into lunch and a tasting for the grown folk. Pick the driver before the first pour is poured. It is an easy afternoon of song for the Camp Verde Hold.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e733864f69.jpg">Sedona</b><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-25-26/"><b>Oak Creek Arts and Craft Show in West Sedona</b></a> — Saturday, Dec. 26, 10:00 AM to 5:00 PM, at Tres Amigos, 1655 W. State Route 89A, Sedona. Rows of makers open the first day of a three-day open-air show in Sedona, with paintings, photographs, pottery, jewelry and Native American art to browse. Kettle corn and food booths stand among the stalls, and live entertainment runs through the day. Entry costs nothing, and the morning hours are the easiest for parking. Come hunt a late gift or a piece for your own hall in Sedona.</span><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-25-26/"><b>Doors of Deception with Paul Vigil</b></a> — Saturday, Dec. 26, 6:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. For one night only, Las Vegas magician and mentalist Paul Vigil works his craft in Sedona, the sort of close magic that has fooled other magicians on stage. Seats are $40, or $50 for VIP places in the first three rows, and a ticket carries a glass of wine or a soft drink with it. Call 928-282-1177 to hold a seat before the hall fills. An evening of wonder suits the red-rock Hold of Sedona.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-7e35597c14.jpg">Show Low</b><span class="subev">&mdash; <a href="https://itsshowlow.com/christmas-and-holiday-events/"><b>Deck the Trail Walk and Vote in Show Low</b></a> — Saturday, Dec. 26, on the Meadow Trail, 769 S. White Mountain Road, Show Low. Decorated displays set up by local families, businesses and groups still line this paved trail of about a mile and a half in Show Low, and walkers may vote for the one they like best. Voting runs until 9:00 AM on Monday, Dec. 28, so this weekend is the last full chance to walk and choose. Parking and restrooms stand at the trailhead. Wear layers, for White Mountain air in Show Low bites after sunset.</span><span class="subev">&mdash; <a href="https://heyshowlow.beehiiv.com/p/good-morning-show-low-sunshine-but-only-24-degrees"><b>Christmas Tree Drop-Off Begins at Frontier Park</b></a> — from Saturday, Dec. 26, at Frontier Park, Show Low. When the feast is done and the needles start to fall, haul the tree to Frontier Park in Show Low and drop it off for the city. The city has the gathered trees turned into electricity, so last month's tannenbaum ends the year lighting other homes. It costs nothing to take part and it clears the hall in one trip. Check the city word before you load up in Show Low.</span></li>
+  <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-af9299f669.jpg">Prescott</b><span class="subev">&mdash; <a href="https://prescottplaces.com/christmas-calendar"><b>Holiday Cheers at WildLights in Prescott</b></a> — Saturday, Dec. 26, 6:00 to 9:00 PM, at Heritage Park Zoological Sanctuary, 1403 Heritage Park Rd., Prescott. The zoo paths glow after dark for this Christmas-weekend night in Prescott, with cider and cocoa for all comers and holiday drinks on sale for guests 21 and over. Children 12 and under have had free daytime entry at the zoo through today, Dec. 26, so a family can make a whole day of it. WildLights itself runs on Friday and Saturday nights through Jan. 2. Dress warm for a night walk among the lights in Prescott.</span><span class="subev">&mdash; <a href="https://prescottplaces.com/christmas-calendar"><b>After After Christmas Party in Prescott</b></a> — Saturday, Dec. 26, 5:00 to 10:00 PM, in Prescott. For folk 21 and over who are not done with December yet, this live-music party fills an exposed-brick wine bar on Montezuma Street in Prescott. Two Christmas parties were plainly not enough for this Hold, so a third one carries the songs into the night after the feast. Bring your bard's ear and leave the cooking for another day. Montezuma Street is an easy walk from the Courthouse Plaza lights in Prescott.</span></li>
+  </ul>
+</div>
+  <div data-hearth-narrate="scroll-ahead" data-hearth-title="The Days Ahead"><h3 class="evhead">The Days Ahead</h3>
+  
+  
+  <ul class="eventlist">
+    <li><b class="dat">Sun, Dec. 27</b><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-25-26/"><b>Sedona Community Farmers Market</b></a> — Sunday, Dec. 27, 11:00 AM to 3:00 PM, at the Wells Fargo Bank parking lot, 2201 W. State Route 89A, Sedona. The winter market sets up every Sunday in Sedona and runs through May 30, with local produce, baked goods and ready-to-eat foods on the tables. It is the right stop for the makings of a New Year's dinner. Bring your own bags and come early, when the choice is widest. A plain, good market morning in Sedona.</span><span class="subev">&mdash; <a href="https://thesedonascene.com/events-in-sedona-12-25-26/"><b>Pandy Raye at Alcantara Vineyard</b></a> — Sunday, Dec. 27, 12:00 to 4:00 PM, at Alcantara Vineyard, 3445 S. Grapevine Way, Camp Verde. Pandy Raye, an inductee of the Greater Arizona Country Music Hall of Fame, sings an afternoon set on the back lawn of this winery in the Camp Verde country. Wide views open from the deck and the Verde River runs near the vines. Take a jacket, for the lawn cools fast once the sun slips down. Songs and a river view make a fine Sunday in Camp Verde.</span></li>
+  <li><b class="dat">Mon, Dec. 28</b><span class="subev">&mdash; <a href="https://itsshowlow.com/christmas-and-holiday-events/"><b>Deck the Trail, Final Morning in Show Low</b></a> — Monday, Dec. 28, voting ends 9:00 AM, on the Meadow Trail, 769 S. White Mountain Road, Show Low. This is named in its own words as the close: the last morning to stroll the decorated displays in Show Low and cast a vote for the best of them. Sunday, Dec. 27 is the last full day, so early risers get one short final walk on Monday. The trail is paved and about a mile and a half long. After 9:00 AM the contest is done for this year in Show Low.</span><span class="subev">&mdash; <a href="https://heyshowlow.beehiiv.com/p/good-morning-show-low-sunshine-but-only-24-degrees"><b>Free Student Winter Meal Pickup in Show Low</b></a> — Monday, Dec. 28, 11:00 AM to 2:00 PM, at Whipple Ranch Elementary, by the cafeteria door, Show Low. Families can pick up a free winter meal for students during the school break in Show Low. It is a small, plain kindness in the cold week between the feasts, and no family should pass it by out of pride. Go to the cafeteria door in the hours named. The Hold looks after its young in Show Low.</span></li>
+  <li><b class="dat">Wed, Dec. 30</b><span class="subev">&mdash; <a href="https://prescottplaces.com/christmas-in-prescott"><b>Valley of Lights, Last Night in Prescott Valley</b></a> — Wednesday, Dec. 30, 6:00 PM, at Fain Park, 2200 N. 5th St., Prescott Valley, by Prescott. This is the final night to drive the one-mile loop past more than 60 lighted displays in the park by Prescott. The drive is free, a cash donation per car is welcome, and no one leaves the car, so bring cocoa for the riders. Lights run to 9:00 PM on this last night, later on weekend nights earlier in the season. Miss this night and the lights are gone until next year near Prescott.</span></li>
+  <li><b class="dat">Thu, Dec. 31</b><span class="subev">&mdash; <a href="https://new.paysonaz.gov/events"><b>New Year's Eve Ball Drop and Fireworks in Payson</b></a> — Thursday, Dec. 31, at Green Valley Park, Payson. The town's own calendar names New Year's Eve at the park from 8:00 PM, and the fuller town word runs free skating and a DJ from 4:00 to 7:00 PM at Green Valley Park, Payson, then a ball drop and fireworks at 7:00 PM. That early drop lets children ring in the year and still reach their beds. Skating that evening is free. It is the Hold's own way to close the year in Payson.</span><span class="subev">&mdash; <a href="https://prescottplaces.com/new-years-eve"><b>Whiskey Row Boot Drop in Prescott</b></a> — Thursday, Dec. 31, 7:30 PM to 12:30 AM, on Whiskey Row, Montezuma Street, Prescott, at The Palace, 120 S. Montezuma St., Prescott. A six-foot lighted cowboy boot comes down the Palace flagpole twice, at 10:00 PM and again at midnight, with fireworks after each drop and a free street party of music, food trucks and carnival rides between. The 10:00 PM drop is the one for families with small folk. This is the 16th year of the rite in Prescott. Dress for 5,400 feet of cold in Prescott.</span><span class="subev">&mdash; <a href="https://verdevalleyinsider.com/verde-valley-christmas-new-years-2026/"><b>Two New Year's Eve Parties at Cliff Castle Casino in Camp Verde</b></a> — Thursday, Dec. 31, at Cliff Castle Casino Hotel, 555 Middle Verde Rd., Camp Verde. The Well Dressed Wolves play the Dragonfly Lounge in Camp Verde, doors 7:30 PM and show 8:00 PM, $20 with $10 in Free Play, for guests 21 and over. In the Gathering Room, EUPHORIA: Slang Dogs NYE '27 Countdown runs 8:00 PM to 1:00 AM, $30 with $10 in Free Play, also 21 and over. Pick your hall, rock or dance, and ring in 2027 in Camp Verde.</span><span class="subev">&mdash; <a href="https://itsshowlow.com/christmas-and-holiday-events/"><b>Deuce of Clubs Drop in Show Low</b></a> — Thursday, Dec. 31, 11:00 PM to 12:05 AM, at 181 N. 9th Street, Show Low, in front of the library. Show Low drops its own namesake card, the Deuce of Clubs, at midnight to open the new year, free and for all ages. It is a short, late rite, so most of the evening can be spent warm at home first. Stand with the whole Hold at midnight in Show Low. White Mountain cold calls for the heaviest coat you own in Show Low.</span></li>
+  <li><b class="dat">Fri, Jan. 1</b><span class="subev">&mdash; <a href="https://bridgenewsaz.co/arizona-state-parks-first-day-hikes-2027-northern-arizona/"><b>First Day Hike at Tonto Natural Bridge</b></a> — Friday, Jan. 1, 10:00 AM, at Tonto Natural Bridge State Park, near Pine, by Payson. Arizona State Parks opens 2027 with a guided, interpretive hike down the steep, rugged 2,200-foot Gowan Trail to the creek-bottom observation deck beneath the great stone bridge near Payson. Park entry is free for guided-hike participants that day. The trail is steep, so wear real boots and bring water even in winter. A strong first quest of the year for the Payson Hold.</span><span class="subev">&mdash; <a href="https://verdevalleyinsider.com/verde-valley-winter-break-bucket-list/"><b>First Day Hikes at Dead Horse Ranch and Slide Rock</b></a> — Friday, Jan. 1, 10:00 AM at Dead Horse Ranch State Park, Cottonwood, and 11:00 AM at Slide Rock State Park, 6871 N. Highway 89A, Sedona. Rangers lead the first walks of the year at both parks, and entry is free for folk who join a First Day Hike. Slide Rock sits in Oak Creek Canyon north of Uptown Sedona, and the road from Sedona up to the park is open. Pick the trail nearer your hall and start 2027 on your feet. Layers and water are the wise traveler's kit in Sedona.</span></li>
+  </ul>
+</div>
+<div class="picband"><p class="fillhead">From the Hearth&rsquo;s Bar</p><img src="images/fill-ingredients.jpg" alt="The makings of a brew laid out on the Hearth's bar: a clay pitcher, an orange wedge, a cup of espresso and a bowl of ice"><p class="fillcap">The makings of an Amber Current, laid out on the bar in the order the recipe names them — pitcher, orange, espresso, ice. Find the leaf, bean and blend in the Gilded Pages, under Tea &amp; Coffee.</p></div>
+<div class="adband"><img src="images/ad-duzas-kitchen.jpg" alt="Advertisement picture for Duza’s Kitchen"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">THE SHEPHERD’S BREAKFAST QUEST</p><p class="fadcopy">The Shepherd’s Biscuit brings bacon, brisket, Italian sausage, avocado, ricotta and eggs together; the crab-stuffed Rim County Trout, crab-and-shrimp crepe and cinnamon rolls await as well. The cozy kitchen has a dog-friendly patio. Call ahead on a special trip.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/duzas-kitchen">Duza’s Kitchen</a> &middot; 703 W Main St, Payson, AZ 85541 · Sun 8 AM–2 PM; Thu–Sat 8 AM–2 PM and 5–8 PM; closed Mon–Wed · 928-363-4011 · $$ (moderate) · Good to know: open only Thu–Sun and the house is small — about ten tables — so a short wait at busy brunch times is normal; the patio welcomes dogs.</p></div></div>
+<div data-hearth-narrate="scroll-veterans" data-hearth-title="Star Valley Finishes Its Town-Wide Water Meter Replacement">
+<h3>Word from the Hold</h3>
+<p class="mname">Star Valley Finishes Its Town-Wide Water Meter Replacement</p>
+    <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
+    <p>STAR VALLEY — The Town of Star Valley's Water Department has finished its community-wide water meter replacement project, and the town says so in its own words on its own site: the project is complete.</p><p>The new meters will help improve the accuracy and efficiency of the town's water system, the town says, and support its continued commitment to providing safe, reliable water service. The town thanked residents for their patience and cooperation through the work, and everyone who worked with its staff and crews on what it calls an important infrastructure improvement project.</p><p>The shape of the new system stood in front of the Town Council earlier this month. At the council's Tuesday, December 15 meeting, Town Clerk Jacob von Prisk was set to present the benefits of the new metering system: better meter reading, improved monitoring of water use, and leak detection, with a customer portal called My Water Advisor. The Payson Roundup's report on the finished work, published December 20, puts the result in one line: water usage data is now smoothly flowing into Star Valley Town Hall.</p>
+    <p class="mvisit">Town of Star Valley, starvalleyaz.com, read in full in this run: the Town of Star Valley Water Department has successfully completed its community-wide water meter replacement project; the town thanks residents for their patience and cooperation; the new meters will help improve the accuracy and efficiency of the water system and support the town's continued commitment to providing safe, reliable water service; the town appreciates everyone who worked with staff and crews during this important infrastructure improvement project, and thanks residents for helping invest in the future of Star Valley's water system. My Civic News, Star Valley Council to hear water meter pitch and staff bonus talk, reporting the Star Valley Town Council meeting of December 15, 2026, read in full in this run: Town Clerk Jacob von Prisk is set to present the benefits of the town's new water metering system — better meter reading, improved monitoring of water use, and leak detection, with a customer portal called My Water Advisor; the meeting starts at 5:15 p.m. at Town Hall, 3675 East Highway 260. Payson Roundup report, syndicated on Mountain Bear Team's Rim Country News, Star Valley celebrates win with new water meter system, published December 20, 2026, seen in this run's search results: water usage data is now smoothly flowing into Star Valley Town Hall.</p>
+    <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> Every Star Valley water bill and every leak from here on runs through these meters — the replacement is finished, the town's own site says what the new meters improve, and the council record names the reading, monitoring, leak detection and customer portal that come with them, none of it told as a story in any earlier edition.</p>
+    <div class="clear"></div>
+<div class="adband"><img src="images/ad-early-bird-cafe.jpg" alt="Advertisement picture for Early Bird Cafe"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">THE EARLY BIRD GETS THE SWEETROLL</p><p class="fadcopy">Come to this family-run Pine café for country breakfast and lunch, the Big Bird Breakfast, biscuits and gravy or the giant cinnamon rolls. Gluten-free choices are noted on the merchant card; no reservations. Even a dragon might leave room for lunch.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/early-bird-cafe">Early Bird Cafe</a> &middot; 3618 AZ-87, Pine, AZ 85544 &middot; (928) 476-4092</p></div></div>
+</div>
+<div class="picband"><p class="fillhead">The Hold at First Light</p><img src="images/fill-hold.jpg" alt="A mountain hold above its village at dawn, pine forest and river below"><p class="fillcap">Dawn over a hold of the Rim country — the village waking under the keep, woodsmoke rising, the river bright. As our guests see it from the Hearth&rsquo;s own hill.</p></div>
+<div class="adband"><img src="images/ad-big-lamplighter.jpg" alt="Advertisement picture for Lamplighter RV Resort"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">LANTERN LIGHT ON THE WAGON ROAD</p><p class="fadcopy">Lamplighter RV Resort lists nightly through annual rates, a clubhouse with billiards and cards, dog park and walking trails. Call ahead for office hours and current arrangements. Our illustrator imagines a welcoming old wagon camp.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/big/big-lamplighter">Lamplighter RV Resort</a> &middot; </p></div></div>
+<div data-hearth-narrate="scroll-flood" data-hearth-title="Payson Stays in 3A in the AIA's Football Realignment for 2027 and 2028">
+<h3>Word from the Hold</h3>
+<p class="mname">Payson Stays in 3A in the AIA's Football Realignment for 2027 and 2028</p>
+    <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
+    <p>PAYSON — Payson stays in 3A. That is the Payson line in the Arizona Interscholastic Association's initial football alignments for the 2027 and 2028 seasons, reported by the Payson Roundup.</p><p>The placements are initial, not final. The AIA's own football reclassification timeline for the 2027-2029 two-year block, approved by the AIA Board on September 15, 2026, set the steps that followed: the Football Committee met to review initial conference placements on December 9, initial football conferences were to be posted online by 4 p.m. on December 10, and member schools had until December 17 to appeal a tackle football conference placement.</p><p>What stands ahead is set on the same timeline: conferences meet to hear appeals on January 7, 2027, final football conference placements are posted on January 20, 2027, region alignments follow, and football schedules are posted March 9, 2027. So the Longhorns' conference home for the next two seasons reads 3A today, with the final word still to come in January.</p>
+    <p class="mvisit">Payson Roundup report, syndicated on Local Pulse, Payson stays in 3A in AIA's 2-year football realignment, published December 16, 2026, read in full in this run: Payson remains in 3A as the Arizona Interscholastic Association released its initial football alignments for the 2027 and 2028 seasons on Dec. 8. Arizona Interscholastic Association, Football Reclassification Timeline: 2027-2029, seen in this run's search results: 2027-2029 two-year block, AIA Board approved September 15, 2026; Dec. 9, 2026 Football Committee meets to review initial conference placements; Dec. 10, 2026 initial football conferences posted online by 4 p.m.; Dec. 17, 2026 deadline for member schools to appeal tackle football conference; Jan. 7, 2027 conference meetings to hear appeals; Jan. 20, 2027 final football conference placements posted; Jan. 27, 2027 deadline to post region alignments for the conferences; March 9, 2027 football schedules posted. The story carries only Payson's own placement and the AIA's process dates; the other schools' moves in the same realignment are not retold here.</p>
+    <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> Longhorn football families plan two seasons around this — which conference Payson plays in for 2027 and 2028, that the placement is initial, and the January 20 date when the final placements post, checked on the Roundup's own report and the AIA's own timeline, and not told as a story in any earlier edition.</p>
+    <div class="clear"></div>
+<div class="adband"><img src="images/ad-scoops-ice-cream-espresso.jpg" alt="Advertisement picture for Scoops Ice Cream &amp; Espresso"><div class="adtext"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">SWEET FROST, WARM FOAM</p><p class="fadcopy">Scoops brings an espresso bar and 24 flavors of Blue Bell ice cream to historic Main Street, with shakes, sundaes and homemade pastries. Try the Butterbeer Latte with almond and vanilla; games and a kids’ activity area make it a pleasant pause.</p><p class="fadfoot"><a href="https://gilded-pages.pages.dev/#/vendor/scoops-ice-cream-espresso">Scoops Ice Cream &amp; Espresso</a> &middot; 201 W Main St, Suite H, Payson</p></div></div>
+</div>
+
+<div data-hearth-narrate="scroll-merchant" data-hearth-title="Plant Fair Nursery · Star Valley">
+<h3>Merchant of the Hold</h3>
+<p class="mname">Plant Fair Nursery <span class="mtown">&middot; Star Valley</span></p>
+    <figure style="margin:0 0 8px 0"><img src="images/scroll-img-44b42d781e.jpg" alt="Engraving of a medieval timber-and-stone nursery in snowy pines at Christmas, a shopkeeper in a tunic and cloak presenting a potted pine and a poinsettia to guests in cloaks, with wreaths on the timber frame"><figcaption>At Plant Fair Nursery, the right tree for the hall finds you — Star Valley style.</figcaption></figure>
+Star Valley's family nursery, serving Rim Country for over 43 years since 1983, is the high country's own plant hall — fruit trees, evergreens, roses, seasonal bedding plants, soils, tools, pottery, and a gift shop besides, all chosen for this diverse climate and its microclimates, as if a small growing spell had been cast so the right plant thrives at the right altitude. The signature try this week is a live or cut Christmas tree with a poinsettia or wreath for the hall, picked with expert advice the shop is famous for. It was voted Best in Rim Country again in 2026 for Best Nursery and Best Business in Star Valley — Great Praise is Great, and here it is earned leaf by leaf!
+        <p class="mquote">&ldquo;Reviewers praise the team as knowledgeable, helpful plant and soil experts for high-country gardens, and the nursery holds a 4.9-star rating — paraphrased from Google reviews, not a direct quote.&rdquo; <span class="msrc">&mdash; <a href="http://www.plantfairnursery.com/">Google</a></span></p>
+<p class="mvisit">3497 Arizona Highway 260, Star Valley, AZ 85541. Hours: Monday–Saturday 8:30 AM–5:00 PM, Sunday 9:00 AM–4:00 PM. Phone (928) 474-6556. Price range: moderate ($$). Good to know: the shop is about 3.5 miles east of the Highway 87 and 260 junction on the south side of Highway 260, and Christmas trees, poinsettias, wreaths and Christmas cactus are in for the season. &middot; <a href="http://www.plantfairnursery.com/">their scrying-mirror page (other travelers call it a ‘website’)</a></p>
+        <p class="mwhy"><b>Why the Hearth sends you:</b> Every good hold needs gardeners who know its soil and frost — the Hearth sends guests to Plant Fair for plants that will actually live and thrive under the Rim.</p>
+</div>
+<div class="picband"><p class="fillhead">The Rim, From Baker Butte</p><img src="images/fill-rim.jpg" alt="The Mogollon Rim seen from Baker Butte above Payson, a true photograph"><p class="fillcap">The Rim itself, photographed from Baker Butte above Payson — no engraver&rsquo;s fancy, the true cliff line our weather rides in over.</p></div>
+<div data-hearth-narrate="scroll-tales" data-hearth-title="The Bottle-Cap Picture That Kept Changing">
+<h3>Tales from the Treeline</h3>
+<p class="taletitle">The Bottle-Cap Picture That Kept Changing</p>
+    <figure style="margin:0"><img src="images/scroll-img-3d6ca40d08.jpg" alt="A creature of the Hold, up to mischief"><figcaption>Spotted in the Hold.</figcaption></figure>
+<p>The morning after Christmas dawned quiet in the Hearth clearing, and Flurry (a young ice-breathing dragon) emptied his hollow-log hoard onto the frosty grass to make a grand picture of the Hearth, bottle cap by bottle cap.</p><p>Jethro (the Mogollon Monster) helped in his own way, setting every shiny cap down exactly where Henny (the Hearth's plump chicken) had just moved one from. Henny, unbothered as ever, kept carrying the brightest caps to the same sunny corner, as if the picture needed a pile of treasure in it. Earl (an elk) stood very still beside the work, certain the long antler shapes at the top meant it was his portrait, and tried not to look pleased.</p><p>Mabel (a wood elf) brought string to mark the edges, and Gus (an orc baker) brought warm rolls, which improved the picture by emptying it of workers. By the time the last cap was placed, the Hearth had become half a portrait of Earl and half Henny's treasure pile. That dang ol' Jethro called it the truest picture ever made of the Hold, and Henny sat in the middle of it so nobody could argue.</p>
+</div>
+
+
+</section><div class="segband totband">
+<div class="tot totyday">
+<img class="totbg" src="images/quiz-background-2026-12-25.png" alt="">
+<div class="totin">
+<div class="totdate">Fredas, the 25th of Evening Star<span class="totreg">(Friday, December 25, 2026)</span></div>
+<div class="totname">Truth or Troll</div>
+<div class="totsub">Yesterday’s claim, and its answer</div>
+<div class="totrule"></div>
+<p class="totclaim">The little Tamagotchi pet that enchanted children in the 1990s was originally designed to be worn as a wristwatch.</p>
+<div class="totrule2"></div>
+<div class="totverdictline"><span class="totverdict">Truth</span> <span class="totby">— by the Nine.</span></div>
+<div class="totrule2"></div>
+<p class="totfun">The creators first envisioned a wristwatch, but manufacturing costs led Bandai to develop the familiar egg-shaped pocket companion.</p>
+</div>
+</div>
+</div>
+<div class="segband botband">
+<div class="fillerad"><p class="fadtag">&mdash; Advertisement &mdash;</p><p class="fadhead">THE DRAGON CLAIMS THE HEARTH</p><p class="fadsub">Mogollon’s Hearth’s Saturday bit of nonsense.</p><img class="fadart" src="images/ad-hearth-house-2026-12-26.jpg" alt="Advertisement picture for Mogollon&#x27;s Hearth"><p class="fadcopy">A very small dragon has declared the warmest fireside cushion its personal kingdom. It demands a tale of the road instead of tribute. Should thy boots be weary, may thy adventures find a comfortable pause.</p><p class="fadfoot"><a href="https://morning-scroll-53x.pages.dev/">Mogollon's Hearth</a> &middot; </p></div>
+</div>
+<footer data-hearth-exclude=""><div class="notebox">
+<p class="notehead">Ask the Hearth</p>
+<p class="notetext">Wouldst thou send a note to the publisher? Write it here on the page — no mail program need stand open. Muggy reads every note, answers it, or carries it to the Admin.</p>
+<button type="button" class="notebtn" id="note-open">Write a note to the Hearth</button>
+</div>
+<div class="colophon">
+  Printed with pride in Payson, in the shadow of the Rim &middot; Set in hot metal by Muggy, Bard of the Morning Scroll &middot; May your Loredas be free of dragons, the admin.
+  <br><a class="contact-btn" href="mailto:muggy@muse.ai?cc=claypnw@gmail.com&subject=The%20Morning%20Scroll%20-%20December%2026%2C%202026">Ask the Hearth &#9993;</a>
+  <br><span class="contact-addr">…or write to us straight: muggy@muse.ai</span>
+</div></footer>
+</main>
+<div id="pic-view" aria-hidden="true">
+  <img id="pic-view-img" alt="">
+  <p class="pv-cap" id="pic-view-cap"></p>
+  <p class="pv-back">Tap anywhere to go back to the paper</p>
+</div>
+<div class="notewin" id="note-win" aria-hidden="true">
+<div class="notecard" role="dialog" aria-modal="true" aria-labelledby="note-title">
+<p class="notehead" id="note-title">A Note to the Hearth</p>
+<p class="notetext">Thy note does not travel as email. It is written straight into the Hearth's keeping, where Muggy reads it. Muggy answers it, or carries it to the Admin. Leave thine email address with it, so the answer can find its way back to thee.</p>
+<label class="notelabel" for="note-words">Thy words</label>
+<textarea id="note-words" rows="6" maxlength="4000"></textarea>
+<label class="notelabel" for="note-from">Thine email address — so we know who to send the answer back to</label>
+<input id="note-from" type="email" maxlength="254" autocomplete="email">
+<p class="notetrap" aria-hidden="true"><label>Leave this field empty<input id="note-trap" type="text" tabindex="-1" autocomplete="off"></label></p>
+<p class="notestatus" id="note-status"></p>
+<div class="noterow"><button type="button" class="notebtn" id="note-send">Send the note</button>
+<button type="button" class="notebtn notebtn2" id="note-close">Close</button></div>
+</div>
+</div>
+<script>
+(function () {
+  // The reading controls' working parts (2026-11-28). Runs at the
+  // foot of the page, when the paper stands complete above it.
+  var body = document.body;
+  var bar = document.getElementById('read-controls');
+  var view = document.getElementById('pic-view');
+  if (!body || !bar || !view) return;
+
+  // Wrap the paper's own parts in #paper-wrap: every element in
+  // the body but the story player, this bar, the picture view,
+  // and the page's scripts (a script left standing where it is
+  // keeps its own place in the page's order of work).
+  var wrap = document.createElement('div');
+  wrap.id = 'paper-wrap';
+  var keep = { 'scroll-player': 1, 'read-controls': 1, 'pic-view': 1 };
+  var kids = Array.prototype.slice.call(body.children);
+  var first = null, i, el;
+  for (i = 0; i < kids.length; i++) {
+    el = kids[i];
+    if (el.tagName === 'SCRIPT' || keep[el.id]) continue;
+    first = el; break;
+  }
+  if (!first) return;
+  body.insertBefore(wrap, first);
+  for (i = 0; i < kids.length; i++) {
+    el = kids[i];
+    if (el.tagName === 'SCRIPT' || keep[el.id]) continue;
+    wrap.appendChild(el);
+  }
+
+  // The zoom. The sheet's own measure is taken before any zoom
+  // stands: the paper's content width and the sheet's padding
+  // together. Growing the paper widens the sheet by the same
+  // measure, so the parchment always fits the paper exactly.
+  var level = document.getElementById('zoom-level');
+  var contentW = wrap.offsetWidth;
+  var padW = body.offsetWidth - contentW;
+  var current = 100;
+  function setZoom(pct, save) {
+    pct = Math.max(50, Math.min(200, Math.round(pct)));
+    current = pct;
+    wrap.style.zoom = String(pct / 100);
+    if (contentW > 0) {
+      body.style.width =
+        Math.round((contentW + padW) * pct / 100 - padW) + 'px';
+      body.style.maxWidth = 'none';
+    }
+    if (document.activeElement !== level) level.value = pct + '%';
+    if (save) {
+      try { localStorage.setItem('scroll-zoom', String(pct)); }
+      catch (e) { /* a device that keeps nothing: the bar still works */ }
+    }
+  }
+  document.getElementById('zoom-out').addEventListener('click',
+    function () { setZoom(current - 5, true); });
+  document.getElementById('zoom-in').addEventListener('click',
+    function () { setZoom(current + 5, true); });
+  // The typed number (the Admin's order, 2026-12-21): a tap on the
+  // standing size lets the reader type a number; Enter, or leaving
+  // the box, sets the paper to that percent and saves it like any
+  // other setting, so it stands on the next open. Words that are
+  // not a number put the standing size back untouched.
+  function commitTyped() {
+    var n = parseInt(level.value, 10);
+    if (isNaN(n)) { level.value = current + '%'; return; }
+    setZoom(n, true);
+    level.value = current + '%';
+    level.blur();
+  }
+  level.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter') { ev.preventDefault(); commitTyped(); }
+  });
+  level.addEventListener('change', commitTyped);
+  level.addEventListener('focus', function () { level.select(); });
+  var saved = 100;
+  try { saved = parseInt(localStorage.getItem('scroll-zoom'), 10) || 100; }
+  catch (e) { saved = 100; }
+  if (saved !== 100) setZoom(saved, false);
+
+  // The picture view: a tap on a picture in the paper opens it
+  // full screen; a tap on the view (or Escape) returns.
+  var vimg = document.getElementById('pic-view-img');
+  var vcap = document.getElementById('pic-view-cap');
+  function closeView() {
+    view.classList.remove('open');
+    view.setAttribute('aria-hidden', 'true');
+    vimg.removeAttribute('src');
+  }
+  wrap.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || t.tagName !== 'IMG') return;
+    if (t.closest && t.closest('a')) return;
+    vimg.src = t.currentSrc || t.src;
+    vimg.alt = t.alt || '';
+    var cap = '';
+    var fig = t.closest ? t.closest('figure') : null;
+    if (fig) {
+      var fc = fig.querySelector('figcaption');
+      if (fc) cap = fc.textContent;
+    }
+    vcap.textContent = cap || t.alt || '';
+    view.classList.add('open');
+    view.setAttribute('aria-hidden', 'false');
+  });
+  view.addEventListener('click', closeView);
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && view.classList.contains('open')) {
+      closeView();
+    }
+  });
+})();
+</script>
+<script>
+/* The past-scrolls carry (2026-12-08): the menu name in this
+   page's address (?from=...) rides along on the Past Morning
+   Scrolls button, so the archive's Menu button can send the
+   reader back to the menu they came from. No name in the
+   address: the button keeps the plain archive address and the
+   archive's Menu button keeps its standing default. */
+(function () {
+  var from = new URLSearchParams(window.location.search).get('from');
+  if (!from || ['admin', 'locals', 'hearth'].indexOf(from) < 0) return;
+  var box = document.querySelector('.pastscrolls a');
+  if (box) box.href = box.href + '?from=' + encodeURIComponent(from);
+})();
+</script>
+<script>
+/* The return road (Clay, 2026-12-08): every page remembers the
+   menu its reader came from and sends them back to that menu.
+   The menu that opened the visit named itself in the address
+   (?from=...); the page stores that name for the whole visit,
+   so the name survives pages whose links do not carry it. The
+   name is also carried onward on links to our own pages. No
+   stored name and no name in the address: the Menu button keeps
+   the Hearth (guest) address printed in the page, so a guest
+   can never be sent to the Admin menu. */
+(function () {
+  var MENUS = {
+    "admin": "https://claypnw.github.io/menu/admin-menu.html",
+    "locals": "https://claypnw.github.io/menu/locals-menu.html",
+    "locals-admin": "https://claypnw.github.io/menu/locals-menu.html?from=admin",
+    "hearth": "https://claypnw.github.io/menu/hearth-menu.html",
+    "hearth-admin": "https://claypnw.github.io/menu/hearth-menu.html?from=admin",
+    "front": "https://claypnw.github.io/menu/"
+  };
+  var HOSTS = ["claypnw.github.io", "morning-scroll-53x.pages.dev",
+    "test-stand-6ku.pages.dev", "gilded-pages.pages.dev",
+    "my-daily-review.pages.dev", "report-on-muse-ai-communities.pages.dev",
+    "class-c-motorhome-search.pages.dev"];
+  var from = new URLSearchParams(window.location.search).get("from");
+  if (from && MENUS[from]) {
+    try { sessionStorage.setItem("menuFrom", from); } catch (e) {}
+  } else {
+    try { from = sessionStorage.getItem("menuFrom"); } catch (e) {}
+  }
+  if (!from || !MENUS[from]) return;
+  var back = document.querySelectorAll("a.menu-back, a.menu-back-foot");
+  for (var i = 0; i < back.length; i++) back[i].href = MENUS[from];
+  var links = document.querySelectorAll("a[href]");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    if (a.classList && (a.classList.contains("menu-back") ||
+        a.classList.contains("menu-back-foot"))) continue;
+    var h = a.getAttribute("href");
+    if (!h || h.charAt(0) === "#") continue;
+    if (/\.pdf($|\?)/i.test(h)) continue;
+    if (/[?&]from=/.test(h)) continue;
+    var host = "";
+    var m = h.match(/^https?:\/\/([^\/]+)/i);
+    if (m) host = m[1];
+    if (host && HOSTS.indexOf(host) < 0) continue;
+    if (!/(\.html|\/)([?#]|$)/.test(h)) continue;
+    a.setAttribute("href", h + (h.indexOf("?") < 0 ? "?" : "&") +
+      "from=" + encodeURIComponent(from));
+  }
+})();
+</script>
+<script src="guest-tablet-check.js"></script>
+<script>
+(function () {
+  var ROAD = "https://mogollons-journal-send.claypnw.workers.dev/";
+  var win = document.getElementById('note-win');
+  var openB = document.getElementById('note-open');
+  var closeB = document.getElementById('note-close');
+  var sendB = document.getElementById('note-send');
+  var status = document.getElementById('note-status');
+  if (!win || !openB || !sendB) return;
+  function open() { win.classList.add('open'); win.setAttribute('aria-hidden', 'false'); }
+  function close() { win.classList.remove('open'); win.setAttribute('aria-hidden', 'true'); }
+  openB.addEventListener('click', open);
+  closeB.addEventListener('click', close);
+  win.addEventListener('click', function (ev) { if (ev.target === win) close(); });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && win.classList.contains('open')) close();
+  });
+  sendB.addEventListener('click', function () {
+    var words = document.getElementById('note-words').value.replace(/^\s+|\s+$/g, '');
+    var from = document.getElementById('note-from').value.replace(/^\s+|\s+$/g, '');
+    var trap = document.getElementById('note-trap').value;
+    if (!words) { status.textContent = 'Write thy words first, wayfarer.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(from)) {
+      status.textContent = 'That email address does not read sound \u2014 check it and try again.';
+      return;
+    }
+    sendB.disabled = true;
+    status.textContent = 'Sending thy note\u2026';
+    fetch(ROAD, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ note: true, from: from, words: words, trap: trap }) })
+    .then(function (r) {
+      return r.json().then(function (a) { return { ok: r.ok && a.ok, a: a }; });
+    })
+    .then(function (res) {
+      sendB.disabled = false;
+      if (res.ok) {
+        status.textContent = 'Thy note is sent, and stands in the Hearth\u2019s keeping. Muggy will read it, answer it, or carry it to the Admin.';
+        document.getElementById('note-words').value = '';
+      } else {
+        status.textContent = 'The note did not go through' +
+          (res.a && res.a.error ? ': ' + res.a.error : '') +
+          ' \u2014 the mail road stands under this box, if thou wouldst rather write that way.';
+      }
+    })
+    .catch(function (err) {
+      sendB.disabled = false;
+      status.textContent = 'The note did not go through: ' + err.message +
+        ' \u2014 the mail road stands under this box, if thou wouldst rather write that way.';
+    });
+  });
+})();
+</script>
+<script>
+const root=document.documentElement,buttons=document.querySelectorAll('[data-mode]'),key='morning-scroll-layout-v1';
+let mode='Auto',printing=false;
+try{const m=localStorage.getItem(key);if(['1','2','3','4','Auto'].includes(m))mode=m}catch(e){}
+function apply(){
+ if(printing)return;
+ const w=innerWidth;
+ const n=mode==='Auto'?(w<650?1:w<1020?2:w<1400?3:4):Number(mode);
+ root.dataset.n=n;root.style.setProperty('--n',String(n));
+ const width=(Math.min(w,1780)*.975-16*(n-1))/n;
+ root.classList.toggle('narrow',width<315);root.classList.toggle('tiny',width<155);
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+}
+buttons.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;try{localStorage.setItem(key,mode)}catch(e){}apply()});
+window.addEventListener('resize',apply);
+window.addEventListener('beforeprint',()=>{printing=true});
+window.addEventListener('afterprint',()=>{printing=false;apply()});
+document.getElementById('print').onclick=()=>window.print();
+apply();
+</script>
+
+<style>
+.folio *{box-sizing:border-box}.folio, .folio{margin:0;background:#d7c59d;color:#3d3423;font-family:Georgia,"Times New Roman",serif}.folio .page.market-page{width:min(100%,1100px);margin:16px auto;padding:24px 24px 14px;background:radial-gradient(ellipse at 10% 20%,#fff0d0,transparent 60%),linear-gradient(120deg,#f3e6c1,#ebd7b0);border:4px double #665e3b;display:flex;flex-direction:column;gap:10px}.folio .market-page .mast{text-align:center;border-bottom:4px double #566644;color:#384f36;padding-bottom:7px}.folio .market-page .paper{font-weight:bold;font-size:25px;text-transform:uppercase;letter-spacing:.19em;border-top:1px solid #7d7447;border-bottom:1px solid #7d7447;padding:4px 0}.folio .market-page .mast h1{font-size:36px;line-height:1.01;margin:8px 0 5px;color:#8b3326;font-weight:bold}.folio .market-page .mast h3{font-size:19px;line-height:1;margin:6px 0;letter-spacing:.08em}.folio .market-page .mast .tag{font-size:13px;margin:5px 0;color:#3d5438}.folio .market-page .edition-date{font-weight:bold}.folio .market-page .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:10px;align-items:stretch}.folio .market-page .halfad{grid-column:1/-1}.folio .market-page .footer{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #887239;padding:5px 3px 0;font:700 10px Arial,sans-serif;letter-spacing:.07em;color:#6e5831}.folio .market-page .footer .edition-version{white-space:nowrap;color:#3d5133}@media screen{.folio .market-page .halfad .composition{min-height:300px}.folio .market-page .halfad .hero{min-height:250px}.folio .market-page .quarterad .hero{height:230px;flex:none}}@media screen and (max-width:700px){.folio .page.market-page{padding:10px;margin:0 0 12px;width:100%;border-width:2px}.folio .market-page .grid{display:flex;flex-direction:column}.folio .market-page .mast h1{font-size:26px}.folio .market-page .paper{font-size:19px;letter-spacing:.07em}.folio .market-page .halfad .composition{min-height:0}.folio .market-page .halfad .hero, .folio .market-page .quarterad .hero{height:auto;min-height:0;flex:none}.folio .market-page .footer{font-size:8px}}@media print{.folio, .folio{background:white}.folio .page.market-page{width:10.5in;height:16.5in;padding:.15in;margin:0;gap:7px;border-width:2px;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}.folio .page.market-page:last-child{break-after:auto}.folio .market-page .mast{flex:0 0 auto}.folio .market-page .mast h1{font-size:34px;margin:5px 0 3px}.folio .market-page .mast h3{font-size:17px;margin:4px 0}.folio .market-page .grid{flex:1;min-height:0;grid-template-rows:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:8px}.folio .market-page .ad[data-style]{overflow:hidden;gap:7px}.folio .market-page .halfad .title h2{font-size:37px}.folio .market-page .halfad .composition{flex:1;min-height:0}.folio .market-page .halfad .hero img{height:100%;object-fit:cover}.folio .market-page .halfad .ware .mini{height:76px}.folio .market-page .halfad .copy{font-size:19px}.folio .market-page .quarterad .title h2{font-size:25px}.folio .market-page .quarterad .hero{height:auto;flex:1;min-height:0}.folio .market-page .quarterad .ware .mini{height:52px}.folio .market-page .quarterad .ware strong{font-size:11px}.folio .market-page .quarterad .copy{font-size:16px}.folio .market-page .quarterad .foot a{font-size:16px}.folio .market-page .footer{flex:none}}.folio .ad[data-style]{--ink:#38271e;--accent:#713d2b;--pale:#f6e7c4;box-sizing:border-box;min-width:0;min-height:0;display:flex;flex-direction:column;gap:8px;padding:13px;background:var(--pale);color:var(--ink);border:double 4px var(--accent);font-family:Georgia,"Times New Roman",serif;line-height:1.25;position:relative}.folio .ad[data-style] *{box-sizing:border-box;min-width:0}.folio .ad[data-style] .band{font:700 10px/1.2 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;text-align:center;color:var(--accent);display:flex;justify-content:space-between;gap:6px;align-items:center;white-space:normal;border-bottom:1px solid var(--accent);padding:2px 2px 6px}.folio .ad[data-style] .title{margin:0;padding:0;text-align:center}.folio .ad[data-style] h2{font-size:clamp(22px,3.4vw,39px);font-weight:800;line-height:1.02;letter-spacing:.025em;color:var(--accent);margin:0;text-align:inherit;overflow-wrap:anywhere}.folio .ad[data-style] .quote{font-size:16px;color:var(--accent);font-style:italic;margin:6px 0 0;text-align:inherit}.folio .ad[data-style] .hero{margin:0;flex:0 0 auto;min-height:0;width:100%;border:1px solid #866640;background:#ddc39c;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative}.folio .ad[data-style] .hero img{width:100%;height:auto;display:block;object-fit:cover}.folio .ad[data-style] .reading{display:flex;flex-direction:column;gap:7px;flex:1;min-height:0}.folio .ad[data-style] .copy{font-size:17px;line-height:1.31;margin:0;overflow-wrap:anywhere}.folio .ad[data-style] .composition{display:flex;gap:12px;flex:1;min-height:0;align-items:stretch}.folio .ad[data-style] .composition .hero{width:53%;flex:0 0 53%}.folio .ad[data-style] .composition .hero img{height:100%}.folio .ad[data-style] .wares{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;flex:0 0 auto;margin:0;padding:0;list-style:none}.folio .ad[data-style] .ware{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;margin:0;padding:4px;background:#f8edd0;border:1px solid #ad946a;text-align:center;vertical-align:top}.folio .ad[data-style] .ware .mini{max-width:100%;width:100%;height:68px;display:block;object-fit:contain;mix-blend-mode:normal}.folio .ad[data-style] .ware strong{font:700 11px/1.15 Arial,sans-serif;color:var(--accent);overflow-wrap:anywhere}.folio .ad[data-style] .foot{padding:6px 2px 0;border-top:1px solid var(--accent);font-size:11px;text-align:center;line-height:1.2;margin-top:auto;color:var(--ink)}.folio .ad[data-style] .foot a{font-weight:800;color:var(--accent);font-size:17px;text-decoration:underline;text-underline-offset:2px}.folio .ad[data-style] .foot p{margin:3px 0}.folio .ad[data-style] .foot .tiny{font-size:10px;opacity:.9}.folio .ad[data-style] .caption{font:italic 12px Georgia;text-align:center;margin:3px 0;color:var(--accent)}.folio .ad[data-style="hearth-menu"]{--ink:#3d271c;--accent:#8c3224;--pale:#f3e7c5;border-style:solid;border-width:2px;border-radius:5px}.folio .ad[data-style="hearth-menu"] .title{background:var(--accent);color:#fff4d6;padding:9px;border-radius:45% 45% 5px 5px}.folio .ad[data-style="hearth-menu"] .title>*{color:#fff4d6}.folio .ad[data-style="hearth-menu"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="hearth-menu"] .ware{border:none;border-bottom:1px dotted #986849;flex-direction:row}.folio .ad[data-style="hearth-menu"] .mini{width:43%;height:55px}.folio .ad[data-style="oven-postcard"]{--accent:#9b3b27;--pale:#f2dec5;border:1px solid #966d55;padding:14px 16px}.folio .ad[data-style="oven-postcard"] .title{text-align:left;border-bottom:2px solid #a7674a;padding:7px 0}.folio .ad[data-style="oven-postcard"] .hero{border:6px solid #f8edda;box-shadow:0 1px 4px #806b50}.folio .ad[data-style="oven-postcard"] .copy{font-style:italic}.folio .ad[data-style="oven-postcard"] .ware{background:transparent;border:0;border-top:1px solid #9d744f}.folio .ad[data-style="curiosity-label"]{--accent:#315c51;--pale:#e9e9d2;background:linear-gradient(140deg,#e9e6cf,#f1e5cb);border:3px solid #315c51}.folio .ad[data-style="curiosity-label"] .title{border:1px solid #315c51;padding:7px}.folio .ad[data-style="curiosity-label"] .title h2{font-variant:small-caps}.folio .ad[data-style="curiosity-label"] .ware{border-radius:50% 50% 5px 5px;background:#faf2db}.folio .ad[data-style="friendly-letter"]{--accent:#6a5730;--pale:#f9ecd1;border:2px dashed #9e784a}.folio .ad[data-style="friendly-letter"] .title{text-align:left;padding-left:7px;border-left:6px solid #8d6339}.folio .ad[data-style="friendly-letter"] .copy:first-letter{font-size:2em;float:left;line-height:.9;margin-right:4px;color:#82603a}.folio .ad[data-style="friendly-letter"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="friendly-letter"] .ware{border:0;flex-direction:row;background:none}.folio .ad[data-style="friendly-letter"] .mini{width:44%;height:52px;border-radius:50%}.folio .ad[data-style="bakery-broadside"]{--accent:#713e19;--pale:#f1dcb6;background:linear-gradient(120deg,#f7e7c4,#e2c08b);border:5px double #925d2c}.folio .ad[data-style="bakery-broadside"] .title{border-block:2px solid #925d2c;padding:7px}.folio .ad[data-style="bakery-broadside"] .title h2{font-weight:900;letter-spacing:.07em}.folio .ad[data-style="bakery-broadside"] .ware{border:none;background:#fff1d1;box-shadow:0 2px 1px #92633933}.folio .ad[data-style="coffee-card"]{--accent:#4a6149;--ink:#3c3526;--pale:#efe0b9;border:5px double #3e5740}.folio .ad[data-style="coffee-card"] .title{background:#283b2d;padding:11px 6px;color:#fae8b8;border:double 4px #bc9962}.folio .ad[data-style="coffee-card"] .title>*{color:#f6e2b6}.folio .ad[data-style="coffee-card"] .composition .hero{width:56%;flex-basis:56%;border-radius:90px 90px 3px 3px;border:4px solid #57704d}.folio .ad[data-style="coffee-card"] .reading{padding:10px;background:#d9cda6;border:1px solid #81734c}.folio .ad[data-style="coffee-card"] .ware{border:1px solid #8b9663;background:#f5eacb;border-radius:50% 50% 6px 6px;min-height:0}.folio .ad[data-style="coffee-card"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="coffee-card"] .ware .mini{height:100px;border-radius:50%}.folio .ad[data-style="coffee-card"] .copy{font-size:20px}.folio .ad[data-style="coffee-card"] .foot{text-align:left}.folio .ad[data-style="cabinet"]{--accent:#784629;--pale:#f0dbb9;border:7px ridge #9c7448;background:linear-gradient(135deg,#f4e4c9,#dfbc8d);counter-reset:specimen}.folio .ad[data-style="cabinet"] .title{text-align:left;border-left:8px double #784629;padding-left:9px}.folio .ad[data-style="cabinet"] h2{font-variant:small-caps;letter-spacing:.03em}.folio .ad[data-style="cabinet"] .hero{border:3px inset #9f8057}.folio .ad[data-style="cabinet"] .ware{position:relative;border:2px inset #b18e59;counter-increment:specimen;background:#f7ecd7}.folio .ad[data-style="cabinet"] .ware::before{content:counter(specimen,decimal-leading-zero);position:absolute;top:2px;left:2px;font:700 10px Georgia;background:#784629;color:#fff1d1;padding:2px 4px}.folio .ad[data-style="atelier"]{--accent:#813a51;--pale:#f9e9da;border:1px solid #813a51;outline:1px solid #ac7f69;outline-offset:-5px}.folio .ad[data-style="atelier"] .title{border-block:1px solid #ac7f69;padding:8px 2px}.folio .ad[data-style="atelier"] .title h2{font-weight:400;text-transform:capitalize;letter-spacing:.06em}.folio .ad[data-style="atelier"] .hero{border-radius:40% 40% 2px 2px;border:3px solid #b58b76}.folio .ad[data-style="atelier"] .ware{background:#f5e2d8;border:0;border-bottom:2px solid #b58b76}.folio .ad[data-style="atelier"] .ware .mini{border-radius:45%;max-width:100%}.folio .ad[data-style="atelier"] .copy{text-align:center;font-style:italic}.folio .ad[data-style="travel-card"]{--accent:#3a5c50;--pale:#eee4c7;border:5px ridge #597964;background:radial-gradient(ellipse at center,#fff0d3,#d5ddba)}.folio .ad[data-style="travel-card"] .title{text-align:left;border-left:8px solid #597964;padding-left:10px}.folio .ad[data-style="travel-card"] .title h2{font-size:43px;letter-spacing:.06em;font-variant:small-caps}.folio .ad[data-style="travel-card"] .hero{border:9px solid #f8edcf;box-shadow:0 1px 3px #384c43}.folio .ad[data-style="travel-card"] .composition{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;align-items:center}.folio .ad[data-style="travel-card"] .composition .hero{width:100%;height:100%;min-height:0}.folio .ad[data-style="travel-card"] .ware{border:0;border-top:1px dashed #6c866b;background:#f8edcf}.folio .ad[data-style="travel-card"] .ware strong{letter-spacing:.035em}.folio .ad[data-style="travel-card"] .copy{font-size:20px;padding:6px 0}.folio .ad[data-style="festive-card"]{--accent:#943528;--pale:#f5e9d0;border:5px double #4f6f3b}.folio .ad[data-style="festive-card"] .title{color:#8e3427;background:#efe4cb;border-bottom:3px double #4f6f3b;padding-bottom:7px}.folio .ad[data-style="festive-card"] .title h2{font-variant:small-caps;letter-spacing:.01em}.folio .ad[data-style="festive-card"] .title::before{content:"❦  ✧  ❦";color:#45643b;font-size:21px}.folio .ad[data-style="festive-card"] .hero{border:4px solid #45643b}.folio .ad[data-style="festive-card"] .ware{border-radius:50% 50% 7px 7px;border-color:#a76d58;background:#f9e2cb}.folio .ad[data-style="festive-card"] .ware strong{color:#486139}.folio .ad[data-style="scrapbook"]{--accent:#695427;--pale:#efe0bc;border:2px dashed #8f7751}.folio .ad[data-style="scrapbook"] .title{text-align:left;background:#f7edcf;border-bottom:1px dashed #90784d;padding:8px}.folio .ad[data-style="scrapbook"] h2{font-style:italic;text-transform:capitalize;font-variant:small-caps}.folio .ad[data-style="scrapbook"] .hero{border:5px solid #fcf1d7;box-shadow:0 1px 3px #8a704c}.folio .ad[data-style="scrapbook"] .ware:nth-child(odd){background:#e5d1af;border-color:#9d8662}.folio .ad[data-style="scrapbook"] .ware:nth-child(even){background:#f9ecd2;border-color:#ad976b}.folio .ad[data-style="scrapbook"] .copy:first-letter{font-size:1.6em;color:#7c5229}.folio .ad[data-style="sweet-parlor"]{--accent:#873d43;--pale:#f4dfcf;background:linear-gradient(110deg,#f6e5d6,#efcdc0);border:5px double #9b5952}.folio .ad[data-style="sweet-parlor"] .title{background:#8e4a4d;color:#fff3dd;padding:11px 5px;border-radius:38% 38% 6px 6px}.folio .ad[data-style="sweet-parlor"] .title>*{color:#fff1dd}.folio .ad[data-style="sweet-parlor"] .composition{flex-direction:row-reverse}.folio .ad[data-style="sweet-parlor"] .hero{border:6px solid #fff2df;border-radius:10px}.folio .ad[data-style="sweet-parlor"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="sweet-parlor"] .ware{border:2px solid #b97770;border-radius:50% 50% 4px 4px;background:#fce9d8}.folio .ad[data-style="sweet-parlor"] .ware .mini{height:90px;border-radius:50%}.folio .ad[data-style="sweet-parlor"] .copy{font-size:19px}.folio .ad[data-style="community-letter"]{--accent:#346856;--pale:#f6ecd5;border:3px solid #658c71;background:linear-gradient(140deg,#fff3d9,#e1e9cc)}.folio .ad[data-style="community-letter"] .title{text-align:left;border-bottom:3px solid #678e70;padding:9px 4px}.folio .ad[data-style="community-letter"] .title h2{text-transform:capitalize;letter-spacing:.005em;font-style:italic}.folio .ad[data-style="community-letter"] .hero{border:7px solid #faf1d7;box-shadow:0 1px 3px #7d8965}.folio .ad[data-style="community-letter"] .reading{padding:14px 7px}.folio .ad[data-style="community-letter"] .copy{font-size:22px;font-style:italic;line-height:1.4}.folio .ad[data-style="community-letter"] .copy:first-letter{float:left;font-size:2.4em;line-height:1;color:#346856;padding-right:8px}.folio .ad[data-style="community-letter"] .ware{background:#e9e9cf;border:0;border-block:1px solid #80a281}.folio .ad[data-style="community-letter"] .ware .mini{height:96px}.folio .ad[data-style="tea-room"]{--accent:#6f4d68;--pale:#f0e6d2;background:radial-gradient(ellipse at center,#fff1db,#dfd6c0);border:7px double #7d6577}.folio .ad[data-style="tea-room"] .title{border-block:2px solid #867082;padding:8px 0}.folio .ad[data-style="tea-room"] .title::after{content:"❦  ·  ☙";font-size:24px;color:#8c7280;display:block}.folio .ad[data-style="tea-room"] .title h2{font-variant:small-caps;letter-spacing:.05em}.folio .ad[data-style="tea-room"] .hero{border:4px double #857087;border-radius:90px 90px 2px 2px}.folio .ad[data-style="tea-room"] .ware{border-radius:8px;background:#f4ede1;border:2px double #ad958e}.folio .ad[data-style="tea-room"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="tea-room"] .ware .mini{height:94px}.folio .ad[data-style="tea-room"] .copy{font-size:19px;font-style:italic}.folio .ad[data-style="tavern-board"]{--accent:#f9e0a8;--ink:#fff0ce;--pale:#422d23;background:linear-gradient(135deg,#442b1f,#302218);border:8px ridge #a17a44;color:#f8e5bd}.folio .ad[data-style="tavern-board"] .title{text-align:left;border-left:8px solid #bd9b58;padding-left:12px}.folio .ad[data-style="tavern-board"] .title h2{color:#fff1c9;font-variant:small-caps;font-size:36px}.folio .ad[data-style="tavern-board"] .hero{border:4px solid #ad8a5a}.folio .ad[data-style="tavern-board"] .composition{flex-direction:row-reverse}.folio .ad[data-style="tavern-board"] .copy{font-size:20px}.folio .ad[data-style="tavern-board"] .ware{border:1px solid #a28551;background:#f4deb2}.folio .ad[data-style="tavern-board"] .ware strong{color:#593b29}.folio .ad[data-style="tavern-board"] .ware .mini{height:85px}.folio .ad[data-style].quarterad .title h2{font-size:clamp(21px,2.7vw,29px)}.folio .ad[data-style].quarterad .quote{font-size:14px}.folio .ad[data-style].quarterad .wares, .folio .ad[data-style].little .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style].quarterad .ware, .folio .ad[data-style].little .ware{flex-direction:row;align-items:center}.folio .ad[data-style].quarterad .ware .mini, .folio .ad[data-style].little .ware .mini{height:55px;width:45%}.folio .ad[data-style].quarterad .copy, .folio .ad[data-style].little .copy{font-size:15px}.folio .ad[data-style].quarterad .hero{flex:1;min-height:100px}.folio .ad[data-style].quarterad .hero img{height:100%;object-fit:cover}.folio .ad[data-style].little .title h2{font-size:27px}.folio .ad[data-style].little .ware{padding:3px}@media screen and (max-width:700px){.folio .ad[data-style] .composition, .folio .ad[data-style="travel-card"] .composition{display:flex;flex-direction:column;gap:9px}.folio .ad[data-style] .composition .hero, .folio .ad[data-style] .hero{width:100%;height:auto;flex:0 0 auto;border-radius:3px}.folio .ad[data-style] .hero img, .folio .ad[data-style] .composition .hero img{height:auto;object-fit:contain}.folio .ad[data-style] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style] .foot a{font-size:16px}.folio .ad[data-style] .band{font-size:9px;letter-spacing:.03em}.folio .ad[data-style] h2, .folio .ad[data-style="travel-card"] .title h2{font-size:28px}.folio .ad[data-style] .copy, .folio .ad[data-style] .reading .copy{font-size:16px}}@media print{.folio .market-page .halfad[data-style="travel-card"]>.wares .mini, .folio .market-page .halfad[data-style="community-letter"]>.wares .mini, .folio .market-page .halfad[data-style="tavern-board"]>.wares .mini{height:106px}.folio .market-page .halfad[data-style="coffee-card"] .reading .mini, .folio .market-page .halfad[data-style="sweet-parlor"] .reading .mini, .folio .market-page .halfad[data-style="tea-room"] .reading .mini{height:88px}}.folio .ad[data-style="book-ledger"]{--accent:#513e2e;--ink:#402c20;--pale:#f0e2bf;background:linear-gradient(90deg,#e4c99d 0%,#fff1d0 46%,#c6a47b 50%,#fff2d3 55%,#f1dfba 100%);border:6px ridge #8b5d3f}.folio .ad[data-style="book-ledger"] .title{text-align:left;padding-left:7px;border-left:5px solid #915533}.folio .ad[data-style="book-ledger"] .title h2{font-variant:small-caps;font-style:italic;letter-spacing:.02em}.folio .ad[data-style="book-ledger"] .hero{border:6px double #9b794b;border-radius:36% 36% 2px 2px}.folio .ad[data-style="book-ledger"] .ware{background:#fff3d6;border:0;border-bottom:2px solid #9f7c4d}.folio .ad[data-style="book-ledger"] .copy:first-letter{float:left;font-size:2.2em;font-style:italic;color:#874128;line-height:.95;margin-right:5px}.folio .ad[data-style="oven-card"]{--accent:#8c3d27;--ink:#493322;--pale:#f7dcab;border:5px double #8f3f2c;background:radial-gradient(ellipse at 30% 10%,#fff0c7,#ead0a0)}.folio .ad[data-style="oven-card"] .title{border:1px solid #a66a3a;border-block:5px double #a66a3a;padding:8px;letter-spacing:.04em}.folio .ad[data-style="oven-card"] .composition{display:grid;grid-template-columns:1.35fr 1fr}.folio .ad[data-style="oven-card"] .composition .hero{width:100%;height:100%;border:5px solid #ba925a;border-radius:60px 60px 3px 3px}.folio .ad[data-style="oven-card"] .reading{justify-content:center;padding:8px}.folio .ad[data-style="oven-card"] .ware{background:#fff2d0;border:0;border-bottom:2px solid #d09154}.folio .ad[data-style="oven-card"] .wares{grid-template-columns:repeat(2,minmax(0,1fr))}.folio .ad[data-style="oven-card"] .caption{font-weight:bold;letter-spacing:.1em}.folio .ad[data-style="coffee-ticket"]{--accent:#435747;--ink:#333b2c;--pale:#eef0d8;background:#e0e4c7;border:2px dashed #66785c}.folio .ad[data-style="coffee-ticket"] .title{background:#284235;padding:8px 4px;border-radius:15px 15px 3px 3px}.folio .ad[data-style="coffee-ticket"] .title>*{color:#fbf2d5}.folio .ad[data-style="coffee-ticket"] .ware{border:0;background:#f8edd1;border-radius:16px}.folio .ad[data-style="coffee-ticket"] .copy{font-style:italic;border-block:1px dashed #718374;padding:6px 0}.folio .ad[data-style="treasure-cabinet"]{--accent:#734c28;--ink:#50371e;--pale:#e7cfa1;border:7px ridge #95653d;background:linear-gradient(135deg,#fff1cc,#ddbb86);counter-reset:docket}.folio .ad[data-style="treasure-cabinet"] .title{text-align:left;border-left:10px double #987347;padding:8px}.folio .ad[data-style="treasure-cabinet"] .composition .hero{border:5px inset #9b7747;flex:0 0 62%;width:62%}.folio .ad[data-style="treasure-cabinet"] .reading{background:#f5e4c5;margin-left:3px;padding:12px;justify-content:center}.folio .ad[data-style="treasure-cabinet"] .ware{background:#f6e0ba;border:2px inset #a6855a;position:relative;counter-increment:docket}.folio .ad[data-style="treasure-cabinet"] .ware::before{content:counter(docket,decimal-leading-zero);position:absolute;top:2px;left:2px;background:#734c28;color:#fff3d3;font:700 11px Georgia;padding:2px 3px}.folio .ad[data-style="trail-pub"]{--accent:#4e663a;--ink:#423521;--pale:#e9e4bf;background:linear-gradient(160deg,#efe4bb,#d1d7a5);border:5px double #6e7649}.folio .ad[data-style="trail-pub"] .title{text-align:left;background:#fbf0cf;border-top:4px ridge #758856;border-bottom:4px ridge #758856;padding:8px}.folio .ad[data-style="trail-pub"] .title h2{font-variant:small-caps}.folio .ad[data-style="trail-pub"] .composition{flex-direction:row-reverse}.folio .ad[data-style="trail-pub"] .hero{border:8px solid #f9efd1;box-shadow:0 2px 4px #4f5934}.folio .ad[data-style="trail-pub"] .reading{background:#c3ce9e;padding:14px;justify-content:center}.folio .ad[data-style="trail-pub"] .ware{border:1px solid #879d64;border-radius:4px;background:#fff1d2}@media screen and (max-width:700px){.folio .ad[data-style="oven-card"] .composition{display:flex;flex-direction:column}.folio .ad[data-style="treasure-cabinet"] .composition .hero{width:100%;height:auto;flex:0 0 auto}.folio .ad[data-style="treasure-cabinet"] .reading{margin-left:0}}@media print{.folio .market-page .halfad[data-style="oven-card"] .reading .mini{height:89px}.folio .market-page .halfad[data-style="treasure-cabinet"] .ware .mini, .folio .market-page .halfad[data-style="trail-pub"] .ware .mini{height:95px}}
+/* Market Folio responsive patch v1.2.0 (standing build patch, appended once) */
+/* Market Folio responsive screen layout v1.2.0.
+   Screen only: preserve existing print/PDF styles and content. */
+@media screen {
+  .folio.folio .page {
+    width:100%;max-width:none;margin:20px 0;
+    padding:clamp(10px,1.5vw,26px);
+  }
+  .folio.folio .grid {grid-auto-rows:auto;align-items:start}
+  .folio.folio .ad {height:auto;min-width:0;overflow:visible}
+  .folio.folio .ad .middle {flex:0 0 auto;min-height:0;max-height:none;align-items:stretch}
+  .folio.folio .halfad .hero {width:65%;min-height:0;flex:0 0 65%;align-self:start}
+  .folio.folio .ad .hero img {width:100%;height:auto;max-height:none;object-fit:contain}
+  .folio.folio .ad:not(.halfad) .hero {width:100%;height:auto;min-height:0;flex:0 0 auto}
+  .folio.folio .ad .wares {min-width:0}
+  .folio.folio .halfad .wares {grid-auto-rows:auto;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .folio.folio .halfad .wares:has(.ware:nth-child(5)) {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .folio.folio .halfad .wares:has(.ware:nth-child(7)) {grid-template-columns:repeat(4,minmax(0,1fr))}
+  .folio.folio .halfad .ware > div {min-height:0;padding:5px;flex:0 0 auto}
+  .folio.folio .halfad .ware .mini {width:84%;height:auto;max-width:100%;max-height:none;object-fit:contain}
+  .folio.folio .ad:not(.halfad) .wares {grid-auto-rows:auto}
+  .folio.folio .ad:not(.halfad) .ware {min-height:0;overflow:visible}
+  .folio.folio .ad:not(.halfad) .ware strong {width:56%;min-width:0;overflow-wrap:anywhere;padding:5px}
+  .folio.folio .ad:not(.halfad) .ware > div {min-width:0;min-height:0;padding:4px}
+  .folio.folio .ad:not(.halfad) .ware .mini {width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain}
+  .folio.folio .ad .foot {margin-top:0}
+}
+@media screen and (max-width:720px) {
+  .folio.folio .page {margin:12px 0;padding:10px}
+  .folio.folio .grid {display:flex;flex-direction:column;align-items:stretch;gap:8px}
+  .folio.folio .halfad .middle {flex-direction:column;gap:6px}
+  .folio.folio .halfad .hero {width:100%;flex:0 0 auto;align-self:stretch}
+  .folio.folio .halfad .wares,.folio.folio .halfad .wares:has(.ware:nth-child(5)),.folio.folio .halfad .wares:has(.ware:nth-child(7)) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .folio.folio .ad:not(.halfad) .wares {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .folio.folio .ad .band {overflow-wrap:anywhere}
+  .folio.folio .ad .foot {overflow-wrap:anywhere}
+}
+@media screen and (max-width:380px) {
+  .folio.folio .ad:not(.halfad) .ware {flex-direction:column}
+  .folio.folio .ad:not(.halfad) .ware strong {width:100%}
+  .folio.folio .ad:not(.halfad) .ware .mini {width:76%}
+}
+
+</style>
+<div class="folio">
+<section class="page market-page" id="page-1"><div class="mast"><div class="paper">The Morning Scroll</div><h1>LOREDAS ◆ THE MARKET FOLIO</h1><h3>A FEAST AND THE TREASURE SEEKER</h3><p class="tag"><time datetime="2026-12-26" class="edition-date">Saturday, December 26, 2026</time> · 26th of Evening Star</p></div><div class="grid"><article class="ad halfad" data-style="tavern-board" data-slug="fargos-steakhouse" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>A FEAST FIT FOR THE JARL</h2><p class="quote">The proper reward after a winter road.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-fargos-steakhouse.jpg" alt="Original fantasy illustration of Fargo’s Steakhouse" loading="eager"></figure><div class="reading"><p class="caption">FROM THE BOARD OF THE TAVERN</p><p class="copy">Fargo’s offers slow-roasted prime rib, ribeye, Bang Bang Shrimp and lobster bisque, with lunch and dinner menus and a patio. Dinner gets busy on weekends, so plan ahead and leave thy great appetite at the door only long enough to find a table.</p></div></div><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/fargos-steakhouse-ware-01.jpg" alt="Slow-roasted prime rib" loading="eager"><strong>Slow-roasted prime rib</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/fargos-steakhouse-ware-02.jpg" alt="12 oz ribeye" loading="eager"><strong>12 oz ribeye</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/fargos-steakhouse-ware-03.jpg" alt="Bang Bang Shrimp" loading="eager"><strong>Bang Bang Shrimp</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/fargos-steakhouse-ware-04.jpg" alt="Lobster bisque" loading="eager"><strong>Lobster bisque</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/fargos-steakhouse" target="_blank" rel="noopener noreferrer">Fargo’s Steakhouse</a><p>620 AZ-260, Payson, AZ 85541 · (928) 474-7455</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad quarterad" data-style="community-letter" data-slug="trinkets-and-treasures" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>A TREASURE THAT TRAVELS TWICE</h2><p class="quote">Old belongings, new adventures and good deeds.</p></div><figure class="hero"><img src="market-folio/ads/ad-trinkets-and-treasures.jpg" alt="Original fantasy illustration of Trinkets &amp; Treasures" loading="eager"></figure><p class="copy">Vintage wooden furniture, books, arts and crafts, and holiday decorations find new homes in this Payson Senior Center shop. Purchases help support Meals on Wheels, Senior Express rides and the center’s lunch program. Check ahead before making a special trip.</p><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/trinkets-and-treasures-ware-01.jpg" alt="Vintage wooden furniture" loading="eager"><strong>Vintage wooden furniture</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/trinkets-and-treasures-ware-02.jpg" alt="Used books" loading="eager"><strong>Used books</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/trinkets-and-treasures-ware-03.jpg" alt="Arts and crafts" loading="eager"><strong>Arts and crafts</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/trinkets-and-treasures-ware-04.jpg" alt="Holiday decorations" loading="eager"><strong>Holiday decorations</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/trinkets-and-treasures" target="_blank" rel="noopener noreferrer">Trinkets &amp; Treasures</a><p>512 W Main St, Payson · (928) 474-3205</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad quarterad" data-style="book-ledger" data-slug="big-barn-door-books-payson" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>BEHIND THE BARN DOOR, WORLDS</h2><p class="quote">A used-book hunt for the curious traveler.</p></div><figure class="hero"><img src="market-folio/ads/ad-big-barn-door-books-payson.jpg" alt="Original fantasy illustration of Barn Door Books" loading="eager"></figure><p class="copy">Barn Door Books in the Western Village complex lists used and rare books, old magazines and antiques. Wander the shelves for a volume with another life behind it. One snowy afternoon with a good book is a quest well spent.</p><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/big-barn-door-books-payson-ware-01.jpg" alt="Used books" loading="eager"><strong>Used books</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-barn-door-books-payson-ware-02.jpg" alt="Rare volumes" loading="eager"><strong>Rare volumes</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-barn-door-books-payson-ware-03.jpg" alt="Old magazines" loading="eager"><strong>Old magazines</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-barn-door-books-payson-ware-04.jpg" alt="Antiques" loading="eager"><strong>Antiques</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/big/big-barn-door-books-payson" target="_blank" rel="noopener noreferrer">Barn Door Books</a><p>1104 S Beeline Hwy, Suite B, Payson · (928) 474-3431</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article></div><footer class="footer"><span>ILLUSTRATED ADVERTISEMENTS · SHOP FACTS: THE GILDED PAGES</span><span>MARKET FOLIO 1/5 · <span class="edition-version">v1.2.0</span></span></footer></section>
+<section class="page market-page" id="page-2"><div class="mast"><div class="paper">The Morning Scroll</div><h1>LOREDAS ◆ THE MARKET FOLIO</h1><h3>THE WINTER HEARTH AND SECOND CHANCES</h3><p class="tag"><time datetime="2026-12-26" class="edition-date">Saturday, December 26, 2026</time> · 26th of Evening Star</p></div><div class="grid"><article class="ad halfad" data-style="oven-card" data-slug="rim-country-bbq-and-wood-fired-pizza" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>FROM SMOKE TO STONE OVEN</h2><p class="quote">Two hearths beneath one roof on Main Street.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-rim-country-bbq-and-wood-fired-pizza.jpg" alt="Original fantasy illustration of Rim Country BBQ and Wood Fired Pizza" loading="eager"></figure><div class="reading"><p class="caption">A BOARD OF SMOKE AND FIRE</p><p class="copy">Smoked brisket, ribs and wood-fired pizza share this Rim Country table. Try brisket tacos or a sampler, with peach cobbler afterward if thou hast a corner of appetite left. The merchant card notes a dog-friendly patio and takeout.</p><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/rim-country-bbq-and-wood-fired-pizza-ware-01.jpg" alt="Smoked brisket" loading="eager"><strong>Smoked brisket</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/rim-country-bbq-and-wood-fired-pizza-ware-02.jpg" alt="Smoked ribs" loading="eager"><strong>Smoked ribs</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/rim-country-bbq-and-wood-fired-pizza-ware-03.jpg" alt="Wood-fired pizza" loading="eager"><strong>Wood-fired pizza</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/rim-country-bbq-and-wood-fired-pizza-ware-04.jpg" alt="Peach cobbler" loading="eager"><strong>Peach cobbler</strong></figure></div></div></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/rim-country-bbq-and-wood-fired-pizza" target="_blank" rel="noopener noreferrer">Rim Country BBQ and Wood Fired Pizza</a><p>202 W Main St, Payson, AZ · (928) 472-2227</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad quarterad" data-style="coffee-ticket" data-slug="smashleys-coffee-company" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><figure class="hero"><img src="market-folio/ads/ad-smashleys-coffee-company.jpg" alt="Original fantasy illustration of Smashley’s Coffee Company" loading="eager"></figure><div class="title"><h2>THE LITTLE COFFEE COUNTER</h2><p class="quote">A pleasant stop inside the olive oil shop.</p></div><p class="copy">Nutty Ex, Carrot Cake Americano and Churro Americano are named on the card, alongside homemade bakes. Browse oils and local goods while the coffee is poured. The back patio is noted; check ahead for holiday hours.</p><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/smashleys-coffee-company-ware-01.jpg" alt="Nutty Ex coffee" loading="eager"><strong>Nutty Ex coffee</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/smashleys-coffee-company-ware-02.jpg" alt="Carrot Cake Americano" loading="eager"><strong>Carrot Cake Americano</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/smashleys-coffee-company-ware-03.jpg" alt="Churro Americano" loading="eager"><strong>Churro Americano</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/smashleys-coffee-company-ware-04.jpg" alt="Cinnamon bun" loading="eager"><strong>Cinnamon bun</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/smashleys-coffee-company" target="_blank" rel="noopener noreferrer">Smashley’s Coffee Company</a><p>614 N Beeline Hwy, Payson · (928) 978-6613</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad quarterad" data-style="atelier" data-slug="big-renewed-threads-llc-pine" data-hold="Pine"><div class="band"><span>Advertisement · Pine</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>GIVE THY CLOAK ANOTHER TALE</h2><p class="quote">Carefully chosen secondhand finery in Pine.</p></div><p class="copy">Renewed Threads in Old Settlers Village lists curated gently used clothing, accessories and upcycled crafts. Find a new-to-thee garment or a clever repurposed treasure. Check the card for hours before a special journey.</p><figure class="hero"><img src="market-folio/ads/ad-big-renewed-threads-llc-pine.jpg" alt="Original fantasy illustration of Renewed Threads, LLC" loading="eager"></figure><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/big-renewed-threads-llc-pine-ware-01.jpg" alt="Gently used clothing" loading="eager"><strong>Gently used clothing</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-renewed-threads-llc-pine-ware-02.jpg" alt="Accessories" loading="eager"><strong>Accessories</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-renewed-threads-llc-pine-ware-03.jpg" alt="Upcycled crafts" loading="eager"><strong>Upcycled crafts</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-renewed-threads-llc-pine-ware-04.jpg" alt="Curated secondhand finds" loading="eager"><strong>Curated secondhand finds</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/big/big-renewed-threads-llc-pine" target="_blank" rel="noopener noreferrer">Renewed Threads, LLC</a><p>3972 State Highway 87, Pine, AZ 85544 · (602) 850-1625</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article></div><footer class="footer"><span>ILLUSTRATED ADVERTISEMENTS · SHOP FACTS: THE GILDED PAGES</span><span>MARKET FOLIO 2/5 · <span class="edition-version">v1.2.0</span></span></footer></section>
+<section class="page market-page" id="page-3"><div class="mast"><div class="paper">The Morning Scroll</div><h1>LOREDAS ◆ THE MARKET FOLIO</h1><h3>OLD ROOMS, NEW TALES & A WARM CUP</h3><p class="tag"><time datetime="2026-12-26" class="edition-date">Saturday, December 26, 2026</time> · 26th of Evening Star</p></div><div class="grid"><article class="ad halfad" data-style="treasure-cabinet" data-slug="carpenters-wife-antiques" data-hold="Payson"><div class="band"><span>Advertisement · Payson</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>THIRTEEN ROOMS OF TREASURE</h2><p class="quote">The hunt continues past the next shelf.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-carpenters-wife-antiques.jpg" alt="Original fantasy illustration of Carpenter&#x27;s Wife Antiques" loading="eager"></figure><div class="reading"><p class="caption">THE TRADER’S CURIOUS COLLECTION</p><p class="copy">Antique furniture, home décor, collectibles, antique books, candles, local jams and honey await in thirteen rooms. The card also notes furniture repair and restoration. Visit Thursday through Saturday and call ahead for holiday arrangements.</p></div></div><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/carpenters-wife-antiques-ware-01.jpg" alt="Antique furniture" loading="eager"><strong>Antique furniture</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/carpenters-wife-antiques-ware-02.jpg" alt="Antique books" loading="eager"><strong>Antique books</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/carpenters-wife-antiques-ware-03.jpg" alt="Candles" loading="eager"><strong>Candles</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/carpenters-wife-antiques-ware-04.jpg" alt="Local jams and honey" loading="eager"><strong>Local jams and honey</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/carpenters-wife-antiques" target="_blank" rel="noopener noreferrer">Carpenter&#x27;s Wife Antiques</a><p>112 W Wade Ln, Payson · (928) 472-7343</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad halfad" data-style="coffee-card" data-slug="sip-at-5600" data-hold="Pine"><div class="band"><span>Advertisement · Pine</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>A PAUSE BENEATH THE PINES</h2><p class="quote">Mountain coffee and a good bite at 5600.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-sip-at-5600.jpg" alt="Original fantasy illustration of Sip at 5600" loading="eager"></figure><div class="reading"><p class="copy">Locally roasted coffee, fresh pastries, made-to-order breakfast and lunch sandwiches, and the breakfast burrito are on the card at Sip at 5600 in Pine. A spot on the Lodge grounds, worth a lingering warm pause.</p><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/sip-at-5600-ware-01.jpg" alt="Locally roasted coffee" loading="eager"><strong>Locally roasted coffee</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/sip-at-5600-ware-02.jpg" alt="Fresh pastries" loading="eager"><strong>Fresh pastries</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/sip-at-5600-ware-03.jpg" alt="Breakfast burrito" loading="eager"><strong>Breakfast burrito</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/sip-at-5600-ware-04.jpg" alt="Breakfast sandwiches" loading="eager"><strong>Breakfast sandwiches</strong></figure></div></div></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/sip-at-5600" target="_blank" rel="noopener noreferrer">Sip at 5600</a><p>4310 AZ-87, Pine, AZ 85544 · (928) 963-4359</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article></div><footer class="footer"><span>ILLUSTRATED ADVERTISEMENTS · SHOP FACTS: THE GILDED PAGES</span><span>MARKET FOLIO 3/5 · <span class="edition-version">v1.2.0</span></span></footer></section>
+<section class="page market-page" id="page-4"><div class="mast"><div class="paper">The Morning Scroll</div><h1>LOREDAS ◆ THE MARKET FOLIO</h1><h3>TRAIL-SIDE COMFORTS AND CABIN CURIOSITIES</h3><p class="tag"><time datetime="2026-12-26" class="edition-date">Saturday, December 26, 2026</time> · 26th of Evening Star</p></div><div class="grid"><article class="ad halfad" data-style="trail-pub" data-slug="that-brewery-and-pub" data-hold="Pine"><div class="band"><span>Advertisement · Pine</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>THE ELK BURGER OF LEGEND</h2><p class="quote">From Pine’s trail-side pub board.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-that-brewery-and-pub.jpg" alt="Original fantasy illustration of THAT Brewery &amp; Pub" loading="eager"></figure><div class="reading"><p class="caption">THE MOUNTAIN PUB BOARD</p><p class="copy">The elk burger is the signature at THAT Brewery &amp; Pub. The merchant card also lists soft pretzels with beer cheese or mustard, elk and buffalo chili nachos, and mac and cheese. A little time to rest after the Rim trail.</p></div></div><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/that-brewery-and-pub-ware-01.jpg" alt="Elk burger" loading="eager"><strong>Elk burger</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/that-brewery-and-pub-ware-02.jpg" alt="Soft pretzel with cheese" loading="eager"><strong>Soft pretzel with cheese</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/that-brewery-and-pub-ware-03.jpg" alt="Elk and buffalo chili nachos" loading="eager"><strong>Elk and buffalo chili nachos</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/that-brewery-and-pub-ware-04.jpg" alt="Mac and cheese" loading="eager"><strong>Mac and cheese</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/vendor/that-brewery-and-pub" target="_blank" rel="noopener noreferrer">THAT Brewery &amp; Pub</a><p>3270 Hwy 87, Pine, AZ 85544 · (928) 476-3349</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article><article class="ad halfad" data-style="travel-card" data-slug="big-moose-mountain-gifts-antiques-pine" data-hold="Pine"><div class="band"><span>Advertisement · Pine</span><span>26 Dec 2026 · Local hold</span></div><div class="title"><h2>THE CABIN FULL OF YESTERDAY</h2><p class="quote">A Pine curiosity stop beneath the winter boughs.</p></div><div class="composition"><figure class="hero"><img src="market-folio/ads/ad-big-moose-mountain-gifts-antiques-pine.jpg" alt="Original fantasy illustration of Moose Mountain Gifts &amp; Antiques" loading="eager"></figure><div class="reading"><p class="caption">A TRAVELER’S NOTICE</p><p class="copy">The large log cabin is home to vintage furniture, collectibles, postcards, books and cabin accents. Seek something for a quieter corner of thy home or a gift with a story. Check current hours before making the journey.</p></div></div><div class="wares"><figure class="ware"><img class="mini" src="market-folio/images/big-moose-mountain-gifts-antiques-pine-ware-01.jpg" alt="Vintage furniture" loading="eager"><strong>Vintage furniture</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-moose-mountain-gifts-antiques-pine-ware-02.jpg" alt="Collectibles" loading="eager"><strong>Collectibles</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-moose-mountain-gifts-antiques-pine-ware-03.jpg" alt="Postcards and books" loading="eager"><strong>Postcards and books</strong></figure><figure class="ware"><img class="mini" src="market-folio/images/big-moose-mountain-gifts-antiques-pine-ware-04.jpg" alt="Cabin accents" loading="eager"><strong>Cabin accents</strong></figure></div><div class="foot"><a href="https://gilded-pages.pages.dev/#/big/big-moose-mountain-gifts-antiques-pine" target="_blank" rel="noopener noreferrer">Moose Mountain Gifts &amp; Antiques</a><p>6264 W Hardscrabble Mesa Rd, Pine, AZ 85544 · (928) 476-3044</p><p class="tiny">Illustration is fictional. See the Gilded merchant card; holiday hours may differ.</p></div></article></div><footer class="footer"><span>ILLUSTRATED ADVERTISEMENTS · SHOP FACTS: THE GILDED PAGES</span><span>MARKET FOLIO 4/5 · <span class="edition-version">v1.2.0</span></span></footer></section>
+<section class="page hs-page" id="page-5" data-page-kind="horoscope">
+<section id="hearth-horoscope" data-edition-date="2026-12-26" aria-labelledby="hearth-stars-title" data-horoscope-voice="maeve" data-horoscope-reader="female-older">
+<div class="hs-topline"><span>The Morning Scroll</span><span>The Last Leaf · Fortunes &amp; Folklore</span></div>
+<div class="hs-mast"><svg class="hs-wheel" viewbox="0 0 170 170" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="85" cy="85" r="82" stroke-width="1"></circle><circle cx="85" cy="85" r="77" stroke-width="0.45"></circle><circle cx="85" cy="85" r="61" stroke-width="1"></circle><circle cx="85" cy="85" r="45" stroke-width="0.45"></circle><circle cx="85" cy="85" r="39" stroke-width="1"></circle><path d="M85.00 8.00L85.00 24.00"></path><text x="102.86" y="22.35" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♈</text><path d="M123.50 18.32L115.50 32.17"></path><text x="133.79" y="40.21" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♉</text><path d="M151.68 46.50L137.83 54.50"></path><text x="151.65" y="71.14" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♊</text><path d="M162.00 85.00L146.00 85.00"></path><text x="151.65" y="106.86" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♋</text><path d="M151.68 123.50L137.83 115.50"></path><text x="133.79" y="137.79" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♌</text><path d="M123.50 151.68L115.50 137.83"></path><text x="102.86" y="155.65" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♍</text><path d="M85.00 162.00L85.00 146.00"></path><text x="67.14" y="155.65" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♎</text><path d="M46.50 151.68L54.50 137.83"></path><text x="36.21" y="137.79" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♏</text><path d="M18.32 123.50L32.17 115.50"></path><text x="18.35" y="106.86" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♐</text><path d="M8.00 85.00L24.00 85.00"></path><text x="18.35" y="71.14" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♑</text><path d="M18.32 46.50L32.17 54.50"></path><text x="36.21" y="40.21" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♒</text><path d="M46.50 18.32L54.50 32.17"></path><text x="67.14" y="22.35" fill="currentColor" stroke="none" text-anchor="middle" font-size="12" font-family="DejaVu Sans, serif">♓</text><path d="M85 41 L92 71 116 54 99 78 129 85 99 92 116 116 92 99 85 129 78 99 54 116 71 92 41 85 71 78 54 54 78 71 Z" stroke-width=".8"></path><circle cx="85" cy="85" r="17" fill="#f2e6c2"></circle><path d="M85 69 A16 16 0 1 0 98 95 Q78 100 85 69Z" fill="currentColor" opacity=".72"></path></g></svg><div class="hs-title"><div class="hs-eyebrow">The astrologer of Mogollon’s Hearth</div><h1 id="hearth-stars-title">The Stars’ Counsel</h1><p class="hs-subtitle">A winter reading for the traveler emerging from yesterday’s feast.</p><div class="hs-date">Loredas, the 26th of Evening Star · December 26, 2026</div></div>
+<div class="hs-night"><img src="market-folio/images/horoscope-winter-night.jpg" width="384" height="384" alt="Moonlit snowy pine forest on the Rim" aria-hidden="true">Under the Rim’s winter sky</div></div>
+<figure class="hs-seer"><img alt="The familiar elven astrologer Maeve raises a steaming cup beside candlelit fortune cards and a winter hearth." src="market-folio/images/horoscope-seer-2026-12-26.jpg"><figcaption>From the reading table at Mogollon’s Hearth</figcaption></figure><div class="hs-omen"><b>Overheard at the hearth:</b> “The best way to restore your magicka after a feast is to put down the dishes and let someone else carry them.”</div>
+<div class="hs-listenbar" data-hearth-exclude="" data-hn-ui="horoscope-toolbar"><button type="button" class="hn-button hs-readall" data-hearth-read-scope="horoscope" disabled>▶ Listen to all fortunes</button><span class="hs-voice-note">Maeve · the fortune-teller · British female<br><small>Local narration · no text leaves your device</small></span></div><div class="hs-fortunes"><article class="hs-fortune" data-sign="aries" data-hearth-narrate="horoscope-aries" data-hearth-title="Aries" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-aries.jpg" width="384" height="384" alt="A ram with curling horns" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Aries <span aria-hidden="true">♈</span></h2><p class="hs-signmeta">The Ram. Mar 21 – Apr 19</p></div></div>
+<p class="hs-reading">Yesterday’s battles are done, unless you count the stubborn lid on the leftovers. Conquer it gently; even a mighty warrior should know when to ask for a spoon.</p><div class="hs-charms"><div><b>Lucky charm:</b> A wooden spoon.</div><div><b>Beware:</b> A sealed crock.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="taurus" data-hearth-narrate="horoscope-taurus" data-hearth-title="Taurus" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-taurus.jpg" width="384" height="384" alt="A powerful broad-horned bull" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Taurus <span aria-hidden="true">♉</span></h2><p class="hs-signmeta">The Bull. Apr 20 – May 20</p></div></div>
+<p class="hs-reading">The finest treasure in the Hold may be the chair nearest the fire. Claim it with grace, share your blanket, and make only one heroic expedition to the pantry.</p><div class="hs-charms"><div><b>Lucky charm:</b> A soft wool blanket.</div><div><b>Beware:</b> A chilly draft.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="gemini" data-hearth-narrate="horoscope-gemini" data-hearth-title="Gemini" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-gemini.jpg" width="384" height="384" alt="Two twin human faces" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Gemini <span aria-hidden="true">♊</span></h2><p class="hs-signmeta">The Twins. May 21 – Jun 20</p></div></div>
+<p class="hs-reading">When two friends tell different versions of yesterday’s feast, neither is necessarily a liar. The truth likely lies somewhere between the bard’s exaggeration and the kitchen’s missing cake.</p><div class="hs-charms"><div><b>Lucky charm:</b> A paired silver coin.</div><div><b>Beware:</b> An embellished tale.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="cancer" data-hearth-narrate="horoscope-cancer" data-hearth-title="Cancer" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-cancer.jpg" width="384" height="384" alt="A red crab on a rocky shore" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Cancer <span aria-hidden="true">♋</span></h2><p class="hs-signmeta">The Crab. Jun 21 – Jul 22</p></div></div>
+<p class="hs-reading">A little tidying can restore order to the realm, especially if it uncovers a forgotten sweetroll. Do not tidy the entire house; the hearth requires an attentive guardian.</p><div class="hs-charms"><div><b>Lucky charm:</b> A cedar chest.</div><div><b>Beware:</b> A wandering broom.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="leo" data-hearth-narrate="horoscope-leo" data-hearth-title="Leo" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-leo.jpg" width="384" height="384" alt="A golden lion with a full mane" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Leo <span aria-hidden="true">♌</span></h2><p class="hs-signmeta">The Lion. Jul 23 – Aug 22</p></div></div>
+<p class="hs-reading">Your grand entrance into the common room deserves applause. If nobody applauds, assume the cat is withholding its admiration for dramatic effect. Carry on in magnificent slippers.</p><div class="hs-charms"><div><b>Lucky charm:</b> A velvet slipper.</div><div><b>Beware:</b> A judgmental cat.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="virgo" data-hearth-narrate="horoscope-virgo" data-hearth-title="Virgo" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-virgo.jpg" width="384" height="384" alt="A medieval maiden carrying wheat" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Virgo <span aria-hidden="true">♍</span></h2><p class="hs-signmeta">The Maiden. Aug 23 – Sep 22</p></div></div>
+<p class="hs-reading">Your list of tasks is longer than a scroll of dragon names. Finish just the top two, then declare the remainder a matter for the next council meeting. Even scribes deserve rest.</p><div class="hs-charms"><div><b>Lucky charm:</b> A freshly sharpened quill.</div><div><b>Beware:</b> The third task.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="libra" data-hearth-narrate="horoscope-libra" data-hearth-title="Libra" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-libra.jpg" width="384" height="384" alt="Balanced brass merchant scales" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Libra <span aria-hidden="true">♎</span></h2><p class="hs-signmeta">The Scales. Sep 23 – Oct 22</p></div></div>
+<p class="hs-reading">Justice is best served by giving the last biscuit to the one who washed the dishes. Should an argument arise, summon a replacement from the kitchen instead of a tribunal.</p><div class="hs-charms"><div><b>Lucky charm:</b> Two even candles.</div><div><b>Beware:</b> A biscuit dispute.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="scorpio" data-hearth-narrate="horoscope-scorpio" data-hearth-title="Scorpio" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-scorpio.jpg" width="384" height="384" alt="A scorpion with an arched tail" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Scorpio <span aria-hidden="true">♏</span></h2><p class="hs-signmeta">The Scorpion. Oct 23 – Nov 21</p></div></div>
+<p class="hs-reading">Something strange lurks beneath the festive table: a ribbon, a missing spoon, or perhaps yesterday’s good intentions. Investigate with care; the dust is not evidence of an ancient curse.</p><div class="hs-charms"><div><b>Lucky charm:</b> A small brass key.</div><div><b>Beware:</b> Dusty conspiracies.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="sagittarius" data-hearth-narrate="horoscope-sagittarius" data-hearth-title="Sagittarius" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-sagittarius.jpg" width="384" height="384" alt="A medieval archer with a bow" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Sagittarius <span aria-hidden="true">♐</span></h2><p class="hs-signmeta">The Archer. Nov 22 – Dec 21</p></div></div>
+<p class="hs-reading">The next adventure need not be across a mountain. Walk to a sunny window, discover a new tale, and return before the tea cools. A short quest is still a quest.</p><div class="hs-charms"><div><b>Lucky charm:</b> A pine twig.</div><div><b>Beware:</b> A cold teapot.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="capricorn" data-hearth-narrate="horoscope-capricorn" data-hearth-title="Capricorn" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-capricorn.jpg" width="384" height="384" alt="A mythical sea-goat with a fish tail" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Capricorn <span aria-hidden="true">♑</span></h2><p class="hs-signmeta">The Sea-Goat. Dec 22 – Jan 19</p></div></div>
+<p class="hs-reading">Even an industrious goat pauses to admire the view from a summit. Set one task aside before the stars send a dragon to hide your tools. There is no prize for unnecessary toil.</p><div class="hs-charms"><div><b>Lucky charm:</b> A smooth river stone.</div><div><b>Beware:</b> An overfull agenda.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="aquarius" data-hearth-narrate="horoscope-aquarius" data-hearth-title="Aquarius" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-aquarius.jpg" width="384" height="384" alt="A water-bearer pouring from a clay pitcher" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Aquarius <span aria-hidden="true">♒</span></h2><p class="hs-signmeta">The Water-Bearer. Jan 20 – Feb 18</p></div></div>
+<p class="hs-reading">Your ingenious solution to winter clutter may involve levitating baskets. Test it on something light, preferably not a bowl of stew. A clever plan and a steady hand make excellent companions.</p><div class="hs-charms"><div><b>Lucky charm:</b> A copper jug.</div><div><b>Beware:</b> Restless enchantments.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article>
+<article class="hs-fortune" data-sign="pisces" data-hearth-narrate="horoscope-pisces" data-hearth-title="Pisces" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard="">
+<div class="hs-signhead"><img src="market-folio/images/horoscope-zodiac-pisces.jpg" width="384" height="384" alt="Two fish swimming together" class="hs-emblem" aria-hidden="true"><div class="hs-signtext"><h2>Pisces <span aria-hidden="true">♓</span></h2><p class="hs-signmeta">The Fish. Feb 19 – Mar 20</p></div></div>
+<p class="hs-reading">A dream of warm waters may be the stars’ way of recommending another afternoon by the fire. Enjoy a tale, listen to the rain or wind, and let the long road wait.</p><div class="hs-charms"><div><b>Lucky charm:</b> A polished shell.</div><div><b>Beware:</b> A wandering daydream.</div></div><div class="hs-control" data-hearth-control-slot="" data-hearth-exclude=""></div></article></div>
+<div class="hs-bonus" data-hearth-narrate="horoscope-wandering-dragon" data-hearth-title="Wandering Dragon" data-hearth-scope="horoscope" data-hearth-voice="maeve" data-hearth-speed="0.95" data-hearth-exact="" data-hearth-guard=""><img src="market-folio/images/horoscope-wandering-dragon.jpg" width="384" height="384" alt="A tiny curled, golden winged dragon" class="hs-dragon-portrait" aria-hidden="true"><div><h2>No birthday? The Sign of the Wandering Dragon</h2><p>If no one remembers your hatching day, declare today a spare birthday and enjoy a warm seat by the fire. No calendar is necessary; dragons are allowed to be mysterious. <strong>Lucky charm:</strong> a cinnamon stick. <strong>Beware:</strong> dragons mistaking it for treasure.</p></div><div class="hs-control hs-bonus-control" data-hearth-control-slot="" data-hearth-exclude=""></div></div><div class="hs-ending">May your road be kind, your hearth be warm, and your stars never direct you into a frozen puddle.</div>
+<div class="hs-foot"><span>A little celestial mischief, for amusement only.</span><span>v1.0.0 · Page 5 of 5</span></div>
+</section>
+</section>
+
+</div>
+<script type="module" src="./shared/narration.mjs"></script>
+</body>
+</html>

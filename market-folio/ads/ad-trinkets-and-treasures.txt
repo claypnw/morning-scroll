@@ -1,0 +1,9 @@
+Shop: Trinkets & Treasures
+Town: Payson
+Tag: - Advertisement -
+Headline: A TREASURE THAT TRAVELS TWICE
+Sub: Old belongings, new adventures and good deeds.
+Copy: Vintage wooden furniture, books, arts and crafts, and holiday decorations find new homes in this Payson Senior Center shop. Purchases help support Meals on Wheels, Senior Express rides and the center’s lunch program. Check ahead before making a special trip.
+Wares: Vintage wooden furniture | Used books | Arts and crafts | Holiday decorations
+Foot: Trinkets & Treasures · 512 W Main St, Payson · (928) 474-3205 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/trinkets-and-treasures

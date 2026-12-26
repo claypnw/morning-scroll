@@ -1,0 +1,9 @@
+Shop: THAT Brewery & Pub
+Town: Pine
+Tag: - Advertisement -
+Headline: THE ELK BURGER OF LEGEND
+Sub: From Pine’s trail-side pub board.
+Copy: The elk burger is the signature at THAT Brewery & Pub. The merchant card also lists soft pretzels with beer cheese or mustard, elk and buffalo chili nachos, and mac and cheese. A little time to rest after the Rim trail.
+Wares: Elk burger | Soft pretzel with cheese | Elk and buffalo chili nachos | Mac and cheese
+Foot: THAT Brewery & Pub · 3270 Hwy 87, Pine, AZ 85544 · (928) 476-3349 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/that-brewery-and-pub

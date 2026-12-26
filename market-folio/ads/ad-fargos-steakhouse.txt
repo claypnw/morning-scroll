@@ -1,0 +1,9 @@
+Shop: Fargo’s Steakhouse
+Town: Payson
+Tag: - Advertisement -
+Headline: A FEAST FIT FOR THE JARL
+Sub: The proper reward after a winter road.
+Copy: Fargo’s offers slow-roasted prime rib, ribeye, Bang Bang Shrimp and lobster bisque, with lunch and dinner menus and a patio. Dinner gets busy on weekends, so plan ahead and leave thy great appetite at the door only long enough to find a table.
+Wares: Slow-roasted prime rib | 12 oz ribeye | Bang Bang Shrimp | Lobster bisque
+Foot: Fargo’s Steakhouse · 620 AZ-260, Payson, AZ 85541 · (928) 474-7455 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/fargos-steakhouse

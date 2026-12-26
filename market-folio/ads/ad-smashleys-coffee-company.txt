@@ -1,0 +1,9 @@
+Shop: Smashley’s Coffee Company
+Town: Payson
+Tag: - Advertisement -
+Headline: THE LITTLE COFFEE COUNTER
+Sub: A pleasant stop inside the olive oil shop.
+Copy: Nutty Ex, Carrot Cake Americano and Churro Americano are named on the card, alongside homemade bakes. Browse oils and local goods while the coffee is poured. The back patio is noted; check ahead for holiday hours.
+Wares: Nutty Ex coffee | Carrot Cake Americano | Churro Americano | Cinnamon bun
+Foot: Smashley’s Coffee Company · 614 N Beeline Hwy, Payson · (928) 978-6613 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/smashleys-coffee-company

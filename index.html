@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="90" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-25" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="90" step="1" value="90" data-min-date="2026-09-24" data-max-date="2026-12-25" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="91" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-26" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="91" step="1" value="91" data-min-date="2026-09-24" data-max-date="2026-12-26" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,40 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-26" hidden aria-labelledby="edition-title-2026-12-26">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 26</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Saturday, December 26, 2026</p>
+              <h1 id="edition-title-2026-12-26">Star Valley’s New Water Meters Are In, and Payson Stays in 3A for 2027 and 2028</h1>
+              <p class="edition-greeting">“Warm welcome, guest of the Hearth — the morning after Christmas dawns quiet under the Rim, pine boughs still hold the holiday, and the road into Payson runs clear for a slow, merry Saturday. Inside: Star Valley has finished its town-wide water meter replacement, with new meters to improve accuracy and efficiency, better reading and monitoring, leak detection, and a customer portal called My Water Advisor. Payson stays in 3A in the Arizona Interscholastic Association’s initial football alignments for 2027 and 2028, with final placements still to come on Wednesday, Jan. 20, 2027. Today also brings the Payson Ice Rink open again after Christmas, the Pine-Strawberry Farmers Market, a Morning Café on Zoom with Unity of Payson, and a pointer to watch — Noley’s adds events, vendors and new offerings for 2027, told in full among today’s happenings.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-26-page-1-r1-68134879.png" alt="Page 1 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-2-r1-6f4735df.png" alt="Page 2 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-3-r1-c16f8b39.png" alt="Page 3 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-4-r1-5fdf91d0.png" alt="Page 4 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-5-r1-b5c81d74.png" alt="Page 5 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-6-r1-624e6b13.png" alt="Page 6 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-7-r1-621a836b.png" alt="Page 7 of the Saturday, December 26, 2026 edition">
+          <img src="scroll-2026-12-26-page-8-r1-a4e48fbb.png" alt="Page 8 of the Saturday, December 26, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-25" hidden aria-labelledby="edition-title-2026-12-25">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 25</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4015,6 +4044,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-26': {
+            element: document.getElementById('edition-2026-12-26'),
+            title: 'December 26, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-25': {
             element: document.getElementById('edition-2026-12-25'),
             title: 'December 25, 2026 — The Morning Scroll'

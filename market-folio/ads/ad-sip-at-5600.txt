@@ -1,0 +1,9 @@
+Shop: Sip at 5600
+Town: Pine
+Tag: - Advertisement -
+Headline: A PAUSE BENEATH THE PINES
+Sub: Mountain coffee and a good bite at 5600.
+Copy: Locally roasted coffee, fresh pastries, made-to-order breakfast and lunch sandwiches, and the breakfast burrito are on the card at Sip at 5600 in Pine. A spot on the Lodge grounds, worth a lingering warm pause.
+Wares: Locally roasted coffee | Fresh pastries | Breakfast burrito | Breakfast sandwiches
+Foot: Sip at 5600 · 4310 AZ-87, Pine, AZ 85544 · (928) 963-4359 · See the Gilded merchant card for current details. Holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/vendor/sip-at-5600
