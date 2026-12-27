@@ -41,10 +41,11 @@ export function splitNarration(text,limit=8000){
  }
  if(rest)out.push(rest);return out;
 }
-function getTracks(read=false,only=null){
+function getTracks(read=false,only=null,scopeOnly=null){
  const seen=new Set();const tracks=[];
  for(const el of document.querySelectorAll(MARK)){
   if(only&&el!==only)continue;
+  if(scopeOnly==='horoscope'&&(el.getAttribute('data-hearth-scope')!=='horoscope'||!el.closest('#hearth-horoscope')))continue;
   if(read&&!only&&el.hasAttribute('data-hearth-individual-only'))continue;
   const id=el.getAttribute('data-hearth-narrate')?.trim();
   if(!id||seen.has(id)||!visible(el))continue;
@@ -74,7 +75,12 @@ function getTracks(read=false,only=null){
   const verifiedLabel=read?(label&&text.toLowerCase().includes(label.toLowerCase())?label:''):(!heading?label:'');
   const title=cleanText(providedTitle||headingText||verifiedLabel||'Section '+(tracks.length+1));
   if(read&&!exact&&!text.toLowerCase().startsWith(title.toLowerCase()))text=title+'\n'+text;
-  tracks.push({id,title,el,text,parts:read?splitNarration(text):[]});
+  const scope=el.getAttribute('data-hearth-scope')==='horoscope'&&el.closest('#hearth-horoscope')?'horoscope':'';
+  const requestedVoice=scope?el.getAttribute('data-hearth-voice'):'';
+  const scopedVoice=requestedVoice&&Object.hasOwn(VOICES,requestedVoice)?requestedVoice:'';
+  const requestedSpeed=Number(el.getAttribute('data-hearth-speed'));
+  const scopedSpeed=scopedVoice&&Number.isFinite(requestedSpeed)&&requestedSpeed>=.85&&requestedSpeed<=1.1?requestedSpeed:1;
+  tracks.push({id,title,el,text,parts:read?splitNarration(text):[],scope,scopedVoice,scopedSpeed});
  }
  return tracks;
 }
@@ -129,10 +135,16 @@ function boot(){
  const state=make('p',{'class':'hn-status','role':'status','aria-live':'polite'},'Choose a narrator, then select a section or listen to the whole page.');
  const detail=make('p',{'class':'hn-detail'},'No audio generated yet.');
  const hint=make('span',{'class':'hn-hint'},STANDING_HINT);
- function displayVoice(){return VOICES[voice].name;}
+ function effectiveVoice(){return queue[ti]?.scopedVoice||voice;}
+ function effectiveSpeed(){return queue[ti]?.scopedVoice?queue[ti].scopedSpeed:speed;}
+ function displayVoice(){return VOICES[effectiveVoice()].name;}
  function elapsed(){return src?Math.min(duration,sourceBase+ctx.currentTime-srcAt):pos;}
  function refreshStatus(){
   allButton.disabled=!wholeCount;
+  panelVoices.value=effectiveVoice();
+  // The illustrated horoscope reader is fixed for this track. Other page
+  // narration and the user's normal narrator preference remain unchanged.
+  panelVoices.disabled=!!queue[ti]?.scopedVoice;
   // While no reading section stands on the page, the hint line carries the
   // reason instead of the standing hint (fix J, 2026-12-22): a page family
   // may supply its own wording through window.hearthEmptyHint (the hearth
@@ -194,7 +206,7 @@ function boot(){
    if(worker&&!complete)killWorker();clearAudio();
    ti=i;pi=p;complete=false;first=0;loadAt=performance.now();stalled=false;playing=true;begun=true;request++;
    state.textContent='Preparing '+displayVoice()+' on this device…';refreshStatus();
-   worker??=getWorker();worker.postMessage({type:'read',id:request,voice,speed,text:queue[ti].parts[pi]});armLoadTimer();
+   worker??=getWorker();worker.postMessage({type:'read',id:request,voice:effectiveVoice(),speed:effectiveSpeed(),text:queue[ti].parts[pi]});armLoadTimer();
   }catch(e){fail(e.message);}
  }
  async function start(tracks,readAll){
@@ -219,7 +231,7 @@ function boot(){
  const forwardButton=btn('Forward 10 seconds','forward',()=>seek(elapsed()+10));
  const nextButton=btn('Next section','next',()=>begun&&ti<queue.length-1&&startPart(ti+1,0));
  const stopButton=btn('Stop','stop',stop);
- function choose(v){if(!Object.hasOwn(VOICES,v))return;voice=v;speed=1;store.set('hearth-narrator',v);voices.value=v;panelVoices.value=v;if(begun){const wasPlaying=playing;startPart(ti,0);if(!wasPlaying)pause();}else{state.textContent=displayVoice()+' selected. The voice is generated on this device.';}}
+ function choose(v){if(!Object.hasOwn(VOICES,v))return;voice=v;speed=1;store.set('hearth-narrator',v);voices.value=v;panelVoices.value=v;if(begun&&!queue[ti]?.scopedVoice){const wasPlaying=playing;startPart(ti,0);if(!wasPlaying)pause();}else if(!begun){state.textContent=VOICES[voice].name+' selected. The voice is generated on this device.';}refreshStatus();}
  voices.onchange=()=>choose(voices.value);panelVoices.onchange=()=>choose(panelVoices.value);
  // A character's narrator, from the mapping in voices.mjs. Applying it
  // restarts a reading in progress, exactly as a hand pick does; the same
@@ -233,23 +245,43 @@ function boot(){
   characterVoice=pick.voice;voice=pick.voice;speed=pick.speed;
   store.set('hearth-character-narrator',JSON.stringify(pick));
   voices.value=pick.voice;panelVoices.value=pick.voice;
-  if(begun){const wasPlaying=playing;startPart(ti,0);if(!wasPlaying)pause();}
-  else state.textContent=displayVoice()+' — the voice that stands with this character — is selected. The voice is generated on this device.';
+  if(begun&&!queue[ti]?.scopedVoice){const wasPlaying=playing;startPart(ti,0);if(!wasPlaying)pause();}
+  else if(!begun) state.textContent=VOICES[voice].name+' — the voice that stands with this character — is selected. The voice is generated on this device.';refreshStatus();
  }
  document.addEventListener('hearth-narration-character',e=>setCharacter(e.detail));
  toolbar.append(title,voiceLabel,allButton,hint);mount.append(toolbar);player.append(mainControls,now,detail,panelLabel,state);document.body.append(player);
  const controls=new Map();
+ // Guarded horoscope tracks fail closed if this scoped enhancement is absent.
+ document.addEventListener('hearth-narration-guard',({detail})=>{
+   const el=detail?.element;
+   if(!el||typeof detail.approve!=='function'||!el.closest('#hearth-horoscope')||el.getAttribute('data-hearth-scope')!=='horoscope'||el.hasAttribute('data-hearth-provider'))return;
+   if(!/^horoscope-(aries|taurus|gemini|cancer|leo|virgo|libra|scorpio|sagittarius|capricorn|aquarius|pisces|wandering-dragon)$/.test(detail.id))return;
+   const voiceKey=el.getAttribute('data-hearth-voice');
+   if(!Object.hasOwn(VOICES,voiceKey))return;
+   detail.approve();
+ });
+ // The static scope control queues only the thirteen visible horoscope
+ // tracks, in DOM order, without starting any other newspaper story.
+ document.addEventListener('click',event=>{
+   const button=event.target?.closest?.('button[data-hearth-read-scope="horoscope"]');
+   if(!button||!button.closest('#hearth-horoscope')||button.disabled)return;
+   const scoped=getTracks(true,null,'horoscope');
+   if(scoped.length)start(scoped,true);
+ });
  function refresh(){
   const tracks=getTracks();const active=new Set(tracks.map(t=>t.el));trackCount=tracks.length;wholeCount=tracks.filter(t=>!t.el.hasAttribute('data-hearth-individual-only')).length;
+  for(const button of document.querySelectorAll('#hearth-horoscope button[data-hearth-read-scope="horoscope"]'))
+   button.disabled=!tracks.some(t=>t.scope==='horoscope');
   for(const [el,control] of controls)if(!active.has(el)||!control.isConnected){control.remove();controls.delete(el);}
   for(const t of tracks){
-   if(controls.has(t.el)){controls.get(t.el).querySelector('button')?.setAttribute('aria-label','Listen to '+t.title);continue;}
+   if(controls.has(t.el)){const button=controls.get(t.el).querySelector('button');button?.setAttribute('aria-label','Listen to '+t.title);if(t.scope==='horoscope'&&button)button.textContent='Read '+(t.el.getAttribute('data-hearth-title')||t.title);continue;}
    const inline=t.el.matches('span,p,h1,h2,h3,h4,h5,h6,dt,dd,a,em,strong,label');
    const wrap=make(inline?'span':'div',{'data-hn-ui':'section-control','class':'hn-section-control'+(inline?' hn-inline-control':'')});
-   const b=make('button',{type:'button','class':'hn-button hn-section-button','aria-label':'Listen to '+t.title},'Listen to this section');
+   const b=make('button',{type:'button','class':'hn-button hn-section-button','aria-label':'Listen to '+t.title},t.scope==='horoscope'?'Read '+(t.el.getAttribute('data-hearth-title')||t.title):'Listen to this section');
    b.onclick=()=>{const item=getTracks(true,t.el)[0];if(item)start([item],false);};
    wrap.append(b);
-   if(t.el.matches('tr,thead,tbody,tfoot')){const cell=t.el.querySelector('td,th');if(!cell)continue;cell.prepend(wrap);}
+   if(t.scope==='horoscope'&&t.el.querySelector(':scope > [data-hearth-control-slot], :scope > div > [data-hearth-control-slot]'))t.el.querySelector(':scope > [data-hearth-control-slot], :scope > div > [data-hearth-control-slot]').append(wrap);
+   else if(t.el.matches('tr,thead,tbody,tfoot')){const cell=t.el.querySelector('td,th');if(!cell)continue;cell.prepend(wrap);}
    else if(t.el.matches('table,ul,ol,dl,a,label')){t.el.before(wrap);}
    else if(t.el.matches('img,br,hr,area,base,col,embed,link,meta,param,source,track,wbr'))continue;
    else t.el.prepend(wrap);
@@ -281,7 +313,7 @@ function boot(){
   if(records.every(r=>r.target.nodeType===1&&r.target.closest('[data-hn-ui]')))return;
   if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;refresh();});}
  });
- observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-hearth-narrate','data-hearth-title','data-hearth-provider','data-hearth-guard','data-hearth-individual-only','data-hearth-exact','data-hearth-exclude','data-hearth-private','hidden','aria-hidden','inert','open','class','style']});
+ observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-hearth-narrate','data-hearth-title','data-hearth-provider','data-hearth-guard','data-hearth-individual-only','data-hearth-scope','data-hearth-voice','data-hearth-speed','data-hearth-exact','data-hearth-exclude','data-hearth-private','hidden','aria-hidden','inert','open','class','style']});
  document.addEventListener('hearth-narration-refresh',refresh);
  setInterval(()=>{if(begun)refreshStatus();},400);
  window.addEventListener('pagehide',()=>{stop();if(ctx){ctx.close().catch(()=>{});ctx=null;}});
