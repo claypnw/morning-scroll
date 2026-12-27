@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="91" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-26" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="91" step="1" value="91" data-min-date="2026-09-24" data-max-date="2026-12-26" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="92" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-27" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="92" step="1" value="92" data-min-date="2026-09-24" data-max-date="2026-12-27" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,40 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-27" hidden aria-labelledby="edition-title-2026-12-27">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 27</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Sunday, December 27, 2026</p>
+              <h1 id="edition-title-2026-12-27">New Law Eases Prescribed Burns in Rim Country, and Payson Schools Face a $363,000 Shortfall</h1>
+              <p class="edition-greeting">“Come in from the cold, traveler — Sunday light climbs over the Rim and spills through the pines, and the last Sunday of the old year finds the Hold’s hearth warm and its road open to every guest. Inside: a new federal law makes prescribed burns easier for states, clearing brush to lower the risk of a big wildfire while keeping air-quality protections in place, and Payson schools face a budget squeeze after losing 167 students — more than the 100 planned for — and about $363,000 in revenue, with enrollment under 1,900. Today also brings a Sunday turn at the Payson Ice Rink, Now We Begin Again with Unity of Payson, and the Pine-Strawberry Farmers Market in its Sunday hours. And there is a pointer to watch — hero kids shop with Gila County cops, told in full among today’s happenings.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img src="scroll-2026-12-27-page-1-r1-98968c8d.png" alt="Page 1 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-2-r1-a827647e.png" alt="Page 2 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-3-r1-86b13a36.png" alt="Page 3 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-4-r1-075272ac.png" alt="Page 4 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-5-r1-7a7938a7.png" alt="Page 5 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-6-r1-9243d854.png" alt="Page 6 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-7-r1-02ee0a27.png" alt="Page 7 of the Sunday, December 27, 2026 edition">
+          <img src="scroll-2026-12-27-page-8-r1-b9c1c805.png" alt="Page 8 of the Sunday, December 27, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-26" hidden aria-labelledby="edition-title-2026-12-26">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 26</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4044,6 +4073,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-27': {
+            element: document.getElementById('edition-2026-12-27'),
+            title: 'December 27, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-26': {
             element: document.getElementById('edition-2026-12-26'),
             title: 'December 26, 2026 — The Morning Scroll'

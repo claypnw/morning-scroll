@@ -1,0 +1,9 @@
+Shop: Ogg's Hogan
+Town: Prescott
+Tag: - Advertisement -
+Headline: PATTERNS WITH A HERITAGE
+Sub: The art of the woven and the fired.
+Copy: This historic trading post traces its lineage to 1949. Browse Navajo rugs, pottery and baskets; the genuine work of artisans is the reason for a special trip.
+Wares: Navajo rugs | Pottery | Baskets | Woven textiles
+Foot: Ogg's Hogan · 212 N Cortez St, Prescott · (928) 379-6846 · Gilded Pages; holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-oggs-hogan-prescott

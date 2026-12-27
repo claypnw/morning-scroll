@@ -1,0 +1,9 @@
+Shop: Time Out Inc. Thrift Shop
+Town: Payson
+Tag: - Advertisement -
+Headline: GOOD DEEDS IN EVERY BAG
+Sub: Let an old treasure find another hearth.
+Copy: Secondhand furniture, clothing and housewares support Time Out’s local domestic-violence shelter. Think of it as a quest with two rewards: a useful find and a helping hand.
+Wares: Furniture | Clothing | Housewares | Secondhand finds
+Foot: Time Out Inc. Thrift Shop · 244 AZ-260, Payson · (928) 474-3989 · Gilded Pages; holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-time-out-thrift-payson

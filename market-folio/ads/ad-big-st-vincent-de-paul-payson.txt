@@ -1,0 +1,9 @@
+Shop: St. Vincent de Paul Shopping Mall
+Town: Payson
+Tag: - Advertisement -
+Headline: THE CABINS OF SECOND CHANCES
+Sub: A village of useful old things.
+Copy: This volunteer-run thrift shopping mall is spread across converted log cabins, with donated clothing, furniture and housewares. Its card lists Friday and Saturday only; plan a future visit.
+Wares: Furniture | Clothing | Housewares | Kitchen finds
+Foot: St. Vincent de Paul Shopping Mall · 1006 S Beeline Hwy, Payson · (928) 474-4476 · Gilded Pages; holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-st-vincent-de-paul-payson

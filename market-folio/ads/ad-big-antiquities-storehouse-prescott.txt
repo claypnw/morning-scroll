@@ -1,0 +1,9 @@
+Shop: Antiquities Storehouse
+Town: Prescott
+Tag: - Advertisement -
+Headline: PORTALS WITH A PAST
+Sub: Every old doorway has a tale.
+Copy: Within Prescott’s Cortez Street Emporium is a specialist in old doors salvaged from the Midwest. Imagine the threshold of a new hall guarded by a century of stories.
+Wares: Salvaged door | Door hardware | Carved panels | Architectural salvage
+Foot: Antiquities Storehouse · 115 N Cortez St, Prescott · (505) 514-4705 · Gilded Pages; holiday hours may differ.
+Link: https://gilded-pages.pages.dev/#/big/big-antiquities-storehouse-prescott
