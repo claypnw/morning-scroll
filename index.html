@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="92" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-27" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="92" step="1" value="92" data-min-date="2026-09-24" data-max-date="2026-12-27" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="93" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-28" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="93" step="1" value="93" data-min-date="2026-09-24" data-max-date="2026-12-28" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,40 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-28" hidden aria-labelledby="edition-title-2026-12-28">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 28</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Monday, December 28, 2026</p>
+              <h1 id="edition-title-2026-12-28">No Closures Are Scheduled on the Beeline Through January 4, and Garden Club Shoppers Bring Christmas to 12 Seniors</h1>
+              <p class="edition-greeting">“Well met, wayfarer — Monday’s first light finds the pines quiet after the feasts and the road over the Rim standing open, with the Hold’s hearth warm for every guest who rides in. Inside: no construction closures are scheduled on the Beeline Highway through late Monday night, January 4, though ADOT expects heavy traffic and possible delays at times on State Route 87 between Fountain Hills and Payson, with Wednesday afternoon and Monday afternoon and evening named as busier times to allow extra for. Eight members of the High Country Garden Club picked the names of 12 struggling seniors from a local business’s Angel Tree and shopped for them, work that fits the club’s standing Christmas Angels service for seniors in need. Today also brings a Monday glide at the Payson Ice Rink and Sit &amp; Stitch at the Payson Public Library, and there is a pointer to watch — Payson names its Employee of the Year, told in full among today’s happenings.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img loading="lazy" src="scroll-2026-12-28-page-1-r1-5dc78e6d.png" alt="Page 1 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-2-r1-3e3a116d.png" alt="Page 2 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-3-r1-35abf4aa.png" alt="Page 3 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-4-r1-34954bd4.png" alt="Page 4 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-5-r1-c792fb96.png" alt="Page 5 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-6-r1-256f4337.png" alt="Page 6 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-7-r1-5e034e74.png" alt="Page 7 of the Monday, December 28, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-28-page-8-r1-aba6d1e4.png" alt="Page 8 of the Monday, December 28, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-27" hidden aria-labelledby="edition-title-2026-12-27">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 27</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4073,6 +4102,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-28': {
+            element: document.getElementById('edition-2026-12-28'),
+            title: 'December 28, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-27': {
             element: document.getElementById('edition-2026-12-27'),
             title: 'December 27, 2026 — The Morning Scroll'
