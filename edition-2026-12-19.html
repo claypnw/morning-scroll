@@ -277,6 +277,7 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   }
   @media print { .mh-help-tab { display: none; } }
 </style>
+<link rel="stylesheet" href="./shared/narration.css">
 </head>
 <body>
 <a class="mh-help-tab" href="help-scroll.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-end"></span><span class="mh-help-pad">help</span><span class="mh-help-end"></span></span></a>
@@ -301,6 +302,7 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   <p class="publisher">The Greybeards of High Hrothgar &mdash; Publisher &amp; Proprietor</p>
 </div>
 <div class="dateline"><span class="sec">Payson, Arizona</span> &middot; <span class="sec">Morning Edition &mdash; Vol. 2612, No. 19</span> &middot; <span class="sec">Price: One Septim</span></div>
+<div data-hearth-player=""></div><!-- Muse whole-edition MP3 player and TRACKS preserved, disabled
 <div class="listen whole-player" id="scroll-player">
     <div class="wp-bar">
     <button class="wp-btn" id="btn-begin" type="button"><span class="sym"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="11" width="5" height="26" fill="#fff"/><polygon points="25,11 10,24 25,37" fill="#fff"/><polygon points="41,11 26,24 41,37" fill="#fff"/></svg></span><span class="word">Start of story or story before</span></button>
@@ -457,6 +459,7 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
 })();
 </script>
   </div>
+ -->
 <div class="weather">
  <div class="wxrow1">
   <div class="wimg">
@@ -490,15 +493,17 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <h1 class="headline">Wreaths at Dawn, Old Stones at Ten, and Lights at Dusk</h1>
   </div>
 <section class="flow">
-<p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson, Ariz.</p>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-lead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+<div data-hearth-narrate="scroll-lead" data-hearth-title="Wreaths at Dawn, Old Stones at Ten, and Lights at Dusk"><p class="byline"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> By Muggy &middot; Payson, Ariz.</p>
   <figure class="frontpic">
     <img src="images/scroll-img-3cfaf6da4a.jpg" alt="Front page engraving">
     <figcaption>Neighbors gather under bright pines for wreaths, old stones, and a day full of doings.</figcaption>
   </figure>
   <p class="lead">Hail, guest, and a bright Loredas morning to you — the sun stands clear over the pines, the air runs cool to a high of 63, and no rain rides the road, by the Nine. Wreaths are laid for the fallen at 11 in Payson, old rock art gets its hearing at the library at 10, and at dusk luminarias glow in Sedona and at Fort Verde. Flu is climbing fast across Arizona too, so read that word inside before the holiday gatherings, traveler.</p>
-  <h3 class="evhead">Happening in the Holds Today</h3>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-today.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+</div>
+<!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-lead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
+  <div data-hearth-narrate="scroll-today" data-hearth-title="Happening in the Holds Today"><h3 class="evhead">Happening in the Holds Today</h3>
   <ul class="eventlist">
     <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e4a707d8b9.jpg">Payson</b><span class="subev">&mdash; <a href="https://rimcountryinsider.com/rim-country-christmas-events/"><b>Wreaths Across America</b></a> — Saturday, Dec. 19, 11:00 AM, at the Veterans Memorial in Green Valley Park, Payson. Neighbors gather to lay wreaths and name the fallen, a quiet and proud hour in the middle of the season’s cheer. Ceremonies stand the same morning in Pine, Gisela and Tonto Basin as well. Come a little early, stand with the Hold, and give the morning its due respect. Check the organizer before you go, as times can change.</span><span class="subev">&mdash; <a href="https://rimcountryinsider.com/christmas-eve-services-payson/"><b>Christmas Carol Service</b></a> — Saturday, Dec. 19, 2:00 PM, at Holy Nativity Catholic Church, 1414 N. Easy St., Payson. An afternoon of carols before Christmas week begins in earnest, in a warm church on the north side of town. Singers and listeners alike are welcome to fill the benches. It pairs well with a slow Loredas and an early supper after. Check with the church before you go, as times can change.</span><span class="subev">&mdash; <b>Holiday Crafts</b> — Saturday, Dec. 19, 11:00 AM, Payson Public Library, 328 N. McLane Rd., Payson (final day; full write-up ran Dec. 18).</span></li>
   <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-4903bd11e4.jpg">Pine-Strawberry</b><span class="subev">&mdash; <b>Christmas Parade</b> — Saturday, Dec. 19, 11:00 AM, from 5079 Hwy. 87, Strawberry. The twin villages turn out for a small-town Christmas parade under the Rim, the kind where every float knows half the crowd by name. Bundle the young ones, find a spot along the highway early, and cheer every rider past. Valley Dwellers up for the day will find parking tight, so arrive ahead of the hour. Check before you go, as times can change.</span></li>
@@ -506,18 +511,27 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
   <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-e733864f69.jpg">Sedona</b><span class="subev">&mdash; <a href="https://luxlistingaz.com/blog/sedonas-luminaria-night-returns-december-19-at-tlaquepaque"><b>Holiday Sweet Stroll</b></a> — Saturday, Dec. 19, 3:00 PM to 7:00 PM, at Tlaquepaque Arts & Shopping Village, 336 State Route 179, Sedona. Santa, Dickens-era carolers and the Grinch wander the courtyards while galleries and shops stay open late, and admission is free. At 5:00 PM the guests themselves help light the luminarias lining the walkways. Go for the lighting hour if you go for one thing — the village glows all at once. Check before you go, as times can change.</span></li>
   <li class="towngroup"><b class="dat"><img class="holdbanner" src="images/scroll-img-af9299f669.jpg">Prescott</b><span class="subev">&mdash; <b>Frost Fest</b> — Saturday, Dec. 19, 3:00 PM to 9:00 PM, Ken Lindley Field, 702 E. Gurley St., Prescott (full write-up ran Dec. 18; nothing has changed).</span></li>
   </ul>
-  <h3 class="evhead">The Days Ahead</h3>
-  <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-ahead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+</div>
+<!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-today.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
+  <div data-hearth-narrate="scroll-ahead" data-hearth-title="The Days Ahead"><h3 class="evhead">The Days Ahead</h3>
   
   <ul class="eventlist">
     <li><b class="dat">Sun, Dec. 20</b><span class="subev">&mdash; <a href="https://northernarizonaproperties.com/blog/sedonas-longest-nights-from-luminarias-to-an-orchard-walk"><b>The Longest Night: Music at the Turning Year</b></a> — Sunday, Dec. 20, 4:00 PM, at the Mary D. Fisher Theatre, 2030 W. State Route 89A, Sedona. Fiddler Arvel Bird joins Kate Rose and guitarist Armand Ramirez of the Wild West Fiddle Project, playing historic music of Arizona and the Colorado Plateau on the eve of the solstice. Tickets are $20 ahead and $25 at the door, with a meet-and-greet in the lobby after. A fine, warm way to mark the year’s longest night. Check the theatre before you go.</span><span class="subev">&mdash; <a href="https://rimcountryinsider.com/christmas-eve-services-payson/"><b>CCV Payson Christmas Services</b></a> — Sunday, Dec. 20, 8:30 AM and 10:00 AM, at the Sawmill Theatres, 201 W. Main St., Payson. Christ’s Church of the Valley’s Payson watch site holds its Christmas service at both Sunday hours, with Christmas songs and a kids program at 10. Each service runs about 45 minutes in family form. Guests in town for the weekend can walk in and find a seat. Check with the church before you go.</span></li>
   <li><b class="dat">Mon, Dec. 21</b><span class="subev">&mdash; <b>Christmas Star Carolers</b> — Monday, Dec. 21, 5:00 PM, at the Payson Public Library, 328 N. McLane Rd., Payson. The library’s Christmas concerts close with carolers singing the season in, a gentle Monday evening in Rumsey Park. Families on winter break, which starts today for Payson schools, can make an outing of it. Arrive early for a good seat near the singers. Check with the library before you go, as times can change.</span><span class="subev">&mdash; <b>Holiday Giveback</b> — Monday, Dec. 21, 1:00 PM, Main Street, Payson (full write-up ran in brief Dec. 18; nothing has changed).</span></li>
   <li><b class="dat">Thu, Dec. 24</b><span class="subev">&mdash; <b>Tonto Natural Bridge on Christmas Eve</b> — Thursday, Dec. 24, 9:00 AM to 2:00 PM, Tonto Natural Bridge State Park, near Pine (full write-up ran Dec. 18; nothing has changed).</span><span class="subev">&mdash; <a href="https://rimcountryinsider.com/christmas-eve-services-payson/"><b>Christmas Eve Family Service</b></a> — Thursday, Dec. 24, 5:30 PM, at the Sawmill Theatres, 201 W. Main St., Payson. CCV Payson holds a 45-minute family service with Christmas songs, hot cocoa and photos by the Christmas tree. It is built for families with young ones who cannot stay out late. Other Payson churches hold evening services the same night, Holy Nativity among them at 6:00 PM. Check with the church before you go, as times can change.</span></li>
   </ul>
+</div>
+<!-- Muse per-story MP3 link preserved, disabled
+<p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-ahead.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-veterans" data-hearth-title="Rock Art Conservation Talk Today at the Payson Library, 10 AM">
 <h3>Word from the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-featured.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">Rock Art Conservation Talk Today at the Payson Library, 10 AM</p>
     <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
     <p>PAYSON — Chris Loendorf speaks today, Saturday, December 19, at 10 AM on Rock Art Conservation Efforts in the Gila River Indian Community.</p><p>The talk stands at the Rim Country Chapter meeting of the Arizona Archaeological Society, at the Payson Public Library in the Rumsey Park complex, 328 North McLane Road, Payson. The chapter page says the library door opens at 9 AM, and to turn right in the foyer and go to the last door on the left at the end of the hall.</p><p>The chapter holds its meetings at 10 AM on the third Saturday of each month, except in summer, and its meetings include a guest speaker on an archaeology subject, with refreshments served. Times can change, so check before you go.</p>
@@ -525,9 +539,11 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> A talk a reader can still reach this morning in Payson.</p>
     <div class="clear"></div>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-flood" data-hearth-title="Flu Cases in Arizona Jump 44 Percent in One Week, Near 3,000 New Cases a Week">
 <h3>Word from the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-featured2.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">Flu Cases in Arizona Jump 44 Percent in One Week, Near 3,000 New Cases a Week</p>
     <figure class="ffig"><img src="images/scroll-img-b3a367dcd8.jpg" alt="A grand doings in the Hold"><figcaption>Not to be missed.</figcaption></figure>
     <p>PAYSON — Flu is climbing fast in Arizona. The state health department’s figures, released Tuesday, December 15, show laboratory-confirmed flu cases jumped 44 percent in a single week, with new confirmed cases now approaching 3,000 a week.</p><p>Joel Terriquez, medical director of the department’s Bureau of Infectious Disease Services, says this year’s flu season started earlier and hit harder, with cases showing no letup since Thanksgiving and growth running above the five-year average. The count has not yet reached the 2024-25 season, when weekly new cases hit 8,000 in late December.</p><p>With holiday travel and gatherings increasing, health officials remind residents to watch for symptoms such as fever and cough, and note that antiviral drugs work best when taken within 48 hours of onset.</p>
@@ -535,9 +551,11 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
     <p class="mwhy"><img class="writermark" src="images/scroll-img-68db0594a5.png" alt="Muggy"> <b>Why go:</b> Word a Rim Country reader can use before holiday gatherings — the 48-hour window in which antiviral drugs work best.</p>
     <div class="clear"></div>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-merchant" data-hearth-title="Barn Door Books · Payson">
 <h3>Merchant of the Hold</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-merchant.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="mname">Barn Door Books <span class="mtown">&middot; Payson</span></p>
     <figure style="margin:0 0 8px 0"><img src="images/scroll-img-b6dcda86da.jpg" alt="Engraving of a timber-and-stone antique and book shop with guests in medieval dress browsing shelves of books, lamps and treasures"><figcaption>Barn Door Books in Payson, as our court engraver imagines its crowded shelves.</figcaption></figure>
 A Payson antique and book hall on the Beeline Highway where used books, collectibles and old treasures share the shelves — a little shelf-magic keeps every corner stocked with something you did not know you were hunting. Browse the book rows first, then the collectibles, and let the keeper point you to the good shelves. A slow hour here is an hour well spent.
@@ -545,9 +563,11 @@ A Payson antique and book hall on the Beeline Highway where used books, collecti
 <p class="mvisit">1104 S. Beeline Hwy., Suite B, Payson, AZ. Open daily 10:00 AM–5:00 PM. Phone (928) 474-3431. Prices run from a few dollars for a used book to collectible prices for rare finds. Good to know: the same hours stand every day, so any day is a browsing day.</p>
         <p class="mwhy"><b>Why the Hearth sends you:</b> Books and old treasures under one roof, minutes from the Hearth — a fine rainy-day or bright-day hunt for guests who love a shelf.</p>
 </section>
-<section class="flow">
+<section class="flow" data-hearth-narrate="scroll-tales" data-hearth-title="The Wreath That Would Not Stay on the Door">
 <h3>Tales from the Treeline</h3>
+<!-- Muse per-story MP3 link preserved, disabled
 <p class="listen top"><a href="https://morning-scroll-53x.pages.dev/audio/morning-scroll-2026-12-19-tale.mp3" target="_blank" rel="noopener">Listen to this story</a></p>
+ -->
     <p class="taletitle">The Wreath That Would Not Stay on the Door</p>
     <figure style="margin:0"><img src="images/scroll-img-21209651c2.jpg" alt="Engraving of Jethro hanging a pine wreath by the lodge door, with Earl the elk, Henny the chicken, Flurry the dragon and Mabel the elf"><figcaption>Mabel hangs the wreath in a minute, and Earl keeps his door medal.</figcaption></figure>
 <p>Jethro (the Mogollon Monster) made a pine-bough wreath big enough for the Hearth’s front door, and meant to hang it before the first guests came down the lane. Henny (the Hearth’s plump chicken) took charge of the road, marching callers to one side with great seriousness.</p><p>Earl (an elk) was not asked to help, which is exactly how he got involved. He stood close to watch, Jethro stepped back to admire the wreath, and the two of them backed into each other until wreath, ribbon and one very surprised monster sat down together in the pine needles. Flurry (a young ice-breathing dragon) frosted the ribbon stiff trying to help, and only made it stand up like a flag.</p><p>Mabel (a wood elf) hung the wreath herself in under a minute, the way she does. Earl kept the one stray ribbon that landed on his antler tip, worn at a proud angle. He calls it his door medal. Nobody has the heart to tell him doors do not give medals.</p>
@@ -838,5 +858,6 @@ window.addEventListener('afterprint',()=>{printing=false;apply()});
 document.getElementById('print').onclick=()=>window.print();
 apply();
 </script>
+<script type="module" src="./shared/narration.mjs"></script>
 </body>
 </html>
