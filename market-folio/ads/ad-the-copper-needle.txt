@@ -1,0 +1,9 @@
+Shop: The Copper Needle
+Town: Payson
+Tag: - Advertisement -
+Headline: THREAD A WINTER TALE
+Sub: Make a quilt worthy of the mountain nights.
+Copy: Imagine the snowy world beyond the workshop windows and warm fabric passing through an artisan’s hands. At Gina Perkes’s Copper Needle, a BERNINA sewing and embroidery machine dealership and service bench sit alongside quality fabrics, threads, patterns and notions. If an unfinished quilt waits at home, browse materials or ask about technique and project classes for every level. Gina Perkes Designs ruler templates are another practical way to explore the craft. The enchanting workshop pictured here is fictional; real tools and lessons await at the shop.
+Wares: Quality fabrics | Threads | Patterns and rulers | Quilting classes
+Foot: The Copper Needle · 201 Suite B West Main Street, Payson · 928-363-4036 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/the-copper-needle

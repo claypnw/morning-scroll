@@ -1,0 +1,9 @@
+Shop: Midtown Yard
+Town: Star Valley
+Tag: - Advertisement -
+Headline: BARD SONGS AND BURGERS
+Sub: A hearty pause on the road.
+Copy: Star Valley’s Midtown Yard serves double smash burgers, wings, smoked tri-tip sandwiches and house-made chips, with music, karaoke and trivia listed in its card. Check current events.
+Wares: Smash burger | Chicken wings | Tri-tip sandwich | House-made chips
+Foot: Midtown Yard · 3870 E. AZ Hwy 260, Star Valley, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/midtown-yard

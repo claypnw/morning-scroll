@@ -1,0 +1,9 @@
+Shop: Kendra's Country Bakery
+Town: Payson
+Tag: - Advertisement -
+Headline: THE CAKE AT THE END OF THE QUEST
+Sub: From butter and vanilla to a celebration.
+Copy: Kendra’s Country Bakery creates made-from-scratch cakes, cupcakes, cookies and bubble waffles. Ask about custom wedding cakes or a sweet treat for the journey.
+Wares: Wedding cakes | Cupcakes | Cookies | Bubble waffles
+Foot: Kendra's Country Bakery · 614 N Beeline Hwy, Payson · (928) 478-4696 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/kendras-country-bakery

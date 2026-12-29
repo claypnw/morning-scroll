@@ -1,0 +1,9 @@
+Shop: Old County Inn
+Town: Pine
+Tag: - Advertisement -
+Headline: THE OVEN NEVER FEARS WINTER
+Sub: Wood-fired comfort under the Rim.
+Copy: Imagine travelers shaking snow from their cloaks as the glow of a stone oven calls them inside. In Pine, Old County Inn serves scratch-made wood-fired pizzas with house-made sausage, bacon and pickles. Try the creamy Burrata pizza, or start with Green Chile Beer Cheese and breadsticks. The listing describes outdoor seating and live music most weekends; check before visiting. The shop’s real wood-fired pizza makes a hearty end to a Rim Country excursion.
+Wares: Burrata pizza | Meat pizza | Beer cheese and breadsticks | House-made sausage
+Foot: Old County Inn · Pine · (928) 476-6560 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/old-county-inn

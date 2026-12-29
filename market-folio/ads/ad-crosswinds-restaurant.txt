@@ -1,0 +1,9 @@
+Shop: Crosswinds Restaurant
+Town: Payson
+Tag: - Advertisement -
+Headline: BREAKFAST WITH WINGS
+Sub: Watch the real runway from thy table.
+Copy: Payson’s Crosswinds offers all-day breakfast, chicken fried steak and eggs, biscuits and gravy, burgers, fish and chips and pie. Seating overlooks airport activity; the dragon pictured is fictional.
+Wares: Biscuits and gravy | Chicken fried steak | Fish and chips | Pie
+Foot: Crosswinds Restaurant · 800 W Airport Rd, Payson, AZ 85541 · (928) 474-1613 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/crosswinds-restaurant

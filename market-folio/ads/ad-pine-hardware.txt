@@ -1,0 +1,9 @@
+Shop: Pine Hardware
+Town: Pine
+Tag: - Advertisement -
+Headline: THE MISSING LITTLE FITTING
+Sub: A practical arts shop for thy next repair.
+Copy: The family-run Pine Hardware carries the small fasteners, paint, plumbing, electrical, garden and automotive supplies that help a weekend project along. Bring thy list.
+Wares: Fasteners | Paint | Plumbing fittings | Garden supplies
+Foot: Pine Hardware · 3594 N Highway 87, Pine, AZ 85544 · (928) 363-1306 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/pine-hardware

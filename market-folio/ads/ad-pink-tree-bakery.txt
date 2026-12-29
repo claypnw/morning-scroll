@@ -1,0 +1,9 @@
+Shop: Pink Tree Bakery
+Town: Payson
+Tag: - Advertisement -
+Headline: A LITTLE HEARTH FOR EVERY FEAST
+Sub: Order sweets made for thy gathering.
+Copy: Pink Tree Bakery is a licensed home bakery. Custom cakes, cupcakes, sweet trays and carrot cake are made to order. Arrange ahead; this is not a walk-in bakery.
+Wares: Carrot cake | Custom cakes | Cupcakes | Sweet trays
+Foot: Pink Tree Bakery · Payson home bakery; order ahead · (928) 363-1633 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/pink-tree-bakery

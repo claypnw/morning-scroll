@@ -1,0 +1,9 @@
+Shop: Explore the Attic
+Town: Payson
+Tag: - Advertisement -
+Headline: THY NEXT RELIC IS HIDING
+Sub: A treasure-hunter’s cabinet of curiosities.
+Copy: Picture a trader lifting the lid of a forgotten chest: every object has another tale. Explore the Attic offers room after room of antique and vintage goods, dealer booths, jewelry, glassware, vintage sewing machines and vinyl records. The outdoor yard of rusty garden art makes another little expedition. Come to browse rather than hurry; the curiosity is in discovering something you never expected. The shop is listed as open Mondays, but confirm the current hours before setting out.
+Wares: Vintage sewing machine | Vinyl records | Glassware | Jewelry
+Foot: Explore the Attic · 800 E State Highway 260, Payson · (928) 474-2897 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/explore-the-attic

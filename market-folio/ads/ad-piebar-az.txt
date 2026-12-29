@@ -1,0 +1,9 @@
+Shop: PIEbar AZ
+Town: Strawberry
+Tag: - Advertisement -
+Headline: A POCKET PIE FOR THE ROAD
+Sub: Golden pastry beneath the pines.
+Copy: Visit Strawberry’s PIEbar AZ carryout shop for savory hand pies and sweet flavors from the rotating weekly menu, plus drinks. Outdoor tables only; popular choices may sell out.
+Wares: Savory hand pie | Strawberries and cream | Molten chocolate | Coffee
+Foot: PIEbar AZ · 5096 AZ-87, Strawberry, AZ 85544 · (602) 882-1442 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/piebar-az
