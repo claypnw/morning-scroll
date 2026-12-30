@@ -124,10 +124,13 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
 /* SEGMENTED FORM (the Admin's pick, 2026-12-21; live 2026-12-22): every
    tall or wide piece stands between the column sections, never inside
    the flow — the sheet of the proven test copy, carried whole */
-/* the rim band: the settled size; the picture zoomed out about two
-   times — sky, the Rim, and the valley in one wide thin strip */
+/* the rim band: the picture zoomed out about two times — sky, the
+   Rim, and the valley in one wide thin strip. The band's height
+   follows the picture's own shape (Clay's order, 2026-12-30): no
+   fixed height and no object-fit:fill — the strip is never pressed
+   into a box of another shape. */
 .rimband{margin:3px 0 1px}
-.rimband img{width:100%;height:.42in;object-fit:fill;display:block;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+.rimband img{width:100%;height:auto;max-width:100%;display:block;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
 /* a band between column sections: full width, its own height, its
    content filling it — nothing stands inside a column run */
 .segband{margin:3px 0;break-inside:avoid}
@@ -317,6 +320,8 @@ footer{text-align:center;font-size:13px}footer br{display:none}footer a{margin:0
 /* Clay: preserve every supplied picture ratio; no cropping or stretching. */
 #hearth-guest-features img{height:auto!important;object-fit:contain!important;aspect-ratio:auto!important;}
 
+/* build-side ratio guard (2026-12-30): the guest cards stand in the paper without their #hearth-guest-features wrapper, so the scoped rules above never reach them; the card pictures keep their own shape under this rule */
+.gf-card img{height:auto;max-width:100%}
 </style>
 
 <style>
@@ -885,9 +890,14 @@ apply();
 /* Market Folio responsive patch v1.2.0 (standing build patch, appended once) */
 /* Market Folio responsive screen layout v1.2.0.
    Screen only: preserve existing print/PDF styles and content. */
+/* 2026-12-30 (Clay's order): the max-width:none override on the
+   folio page came out — the folio is held to the agreed 1,056px
+   limit, the max-width the package's own stylesheet sets on
+   .market-page. The width:100% below now runs up to that limit
+   and no further. */
 @media screen {
   .folio.folio .page {
-    width:100%;max-width:none;margin:20px 0;
+    width:100%;margin:20px 0;
     padding:clamp(10px,1.5vw,26px);
   }
   .folio.folio .grid {grid-auto-rows:auto;align-items:start}
