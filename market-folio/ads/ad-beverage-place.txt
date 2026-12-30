@@ -1,0 +1,9 @@
+Shop: Beverage Place
+Town: Payson
+Tag: - Advertisement -
+Headline: THE CELLAR OF MANY BOTTLES
+Sub: Wine, beer and spirits
+Copy: Payson’s boutique liquor store stocks a range of domestic, imported and microbrew beers, wine and spirits. For grown-up travelers seeking the makings of a toast. Adult visitors 21+ only.
+Wares: Wine; Beer
+Foot: Beverage Place · 111 E State Highway 260, Payson, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/beverage-place

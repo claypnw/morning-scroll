@@ -1,0 +1,9 @@
+Shop: Herb Stop
+Town: Pine
+Tag: - Advertisement -
+Headline: THE TEA MAKER’S SHELF
+Sub: Herbs, spices and tisanes
+Copy: Browse loose teas and blends such as plain rooibos and Ginger Apple Rooibos along with herbs and spices. Take a moment to choose a fragrant brew. The kettle has a tale to tell.
+Wares: Dried herbs; Brewed tea
+Foot: Herb Stop · 4004 N Hwy 87, Pine, AZ 85544 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/herb-stop

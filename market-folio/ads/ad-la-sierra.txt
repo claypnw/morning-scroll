@@ -1,0 +1,9 @@
+Shop: La Sierra Mexican Restaurant
+Town: Payson
+Tag: - Advertisement -
+Headline: THE WARM GREEN SAUCE
+Sub: A colorful lunch or evening meal
+Copy: Find chimichangas, fajitas, tacos al gobernador and pollo a la crema. The Gilded card recommends the chimichanga with green sauce. Choose thy feast.
+Wares: Chimichanga; Tacos
+Foot: La Sierra Mexican Restaurant · 800 N Beeline Hwy, Payson · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/la-sierra

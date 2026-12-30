@@ -1,0 +1,9 @@
+Shop: Creekside Tavern
+Town: Payson
+Tag: - Advertisement -
+Headline: THE CREEK CALLS AT SUPPER
+Sub: A timber-and-stone tavern feast
+Copy: Imagine the sound of creek water beyond a firelit hall after a day among the pines. Creekside Tavern serves steaks, ribs, prime rib, fish and chips, burgers and pizza beside Christopher Creek. Seek a hearty supper here: try the sampler platter or the King Ribeye if your appetite is truly heroic. Wednesday service begins at 4 PM according to the current Gilded card; check before setting out. A beefy riddle: what has ribs but never breathes? Answer: supper on thy plate.
+Wares: Steak; Burger; Ribs
+Foot: Creekside Tavern · 1520 East Christopher Creek Loop, Payson, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/creekside-tavern

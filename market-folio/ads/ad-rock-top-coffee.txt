@@ -1,0 +1,9 @@
+Shop: Rock Top Coffee
+Town: Payson
+Tag: - Advertisement -
+Headline: ROASTED IN RIM COUNTRY
+Sub: The roaster’s cup
+Copy: Seek single-origin coffee including Colombian and Sumatra beans, and the Longhorn blend. Call ahead for fresh roast availability and bags to carry home. A little warmth in every mug.
+Wares: Roasted coffee beans; Coffee cups
+Foot: Rock Top Coffee · 1503 W Red Baron Rd., Payson, AZ · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/rock-top-coffee

@@ -1,0 +1,9 @@
+Shop: El Rancho Restaurant
+Town: Payson
+Tag: - Advertisement -
+Headline: THE TORTILLA ROAD
+Sub: Generations of family cooking
+Copy: Take a break from the trail and imagine a warm tortilla lifted from the fire. This longtime family-owned Payson restaurant serves authentic Mexican fare alongside American choices. Explore the homemade green chili, Rio Grande Enchiladas and Queso Loco Burrito. Its green chili and substantial burrito make a welcome stop after a chilly wander through the Hold. A miniature menu quest: choose something green, something wrapped, and something saucy.
+Wares: Enchiladas; Burrito; Green chili
+Foot: El Rancho Restaurant · 200 S Beeline Hwy, Payson, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/el-rancho-restaurant

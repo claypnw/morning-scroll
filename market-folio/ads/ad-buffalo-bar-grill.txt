@@ -1,0 +1,9 @@
+Shop: Buffalo Bar & Grill
+Town: Payson
+Tag: - Advertisement -
+Headline: THE BUFFALO BURGER TABLE
+Sub: Rustic pub food on the Beeline
+Copy: Try the fresh-ground Buffalo Burger with green chiles or hearty American pub fare. The Gilded card notes a Friday fish fry and Saturday sirloin dinner. Set thy boots by the fire.
+Wares: Buffalo Burger; Steak
+Foot: Buffalo Bar & Grill · Payson · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/buffalo-bar-grill

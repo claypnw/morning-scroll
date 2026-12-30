@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="94" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-29" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="94" step="1" value="94" data-min-date="2026-09-24" data-max-date="2026-12-29" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="95" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-30" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="95" step="1" value="95" data-min-date="2026-09-24" data-max-date="2026-12-30" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,41 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-30" hidden aria-labelledby="edition-title-2026-12-30">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 30</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Wednesday, December 30, 2026</p>
+              <h1 id="edition-title-2026-12-30">Two Men Face Court Today in the Killing of Buddy, Payson’s Beloved Elk, and Gila County Approves Faster Fossil Creek Rescues</h1>
+              <p class="edition-greeting">“Rise and shine, guest — Wednesday’s cold morning light catches the Rim above the pines, and the mead hall is warm for all who come in off the road on this last Wednesday of the year. Inside: two men are due in Payson Justice Court today at 9 a.m. on charges in the killing of Buddy, the bull elk who wandered Payson’s streets for nearly a decade, and Gila County has approved Bob Bear Trail work meant to cut Fossil Creek evacuations from five to seven hours to about 90 minutes. Today also brings Storytime Babies and Spanish Practice at the Payson Public Library, the final showing of Magic Hour in Sedona, and the Valley of Lights’ final night by Prescott, and there is a good-news pointer to watch — Rim Stop Cafe, at Main Street and Beeline Highway in Payson, is making a name in the town’s brunch scene after its grand opening, as told in today’s happenings.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img loading="lazy" src="scroll-2026-12-30-page-1-r1-15255604.png" alt="Page 1 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-2-r1-7dbd7b32.png" alt="Page 2 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-3-r1-60c262fa.png" alt="Page 3 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-4-r1-d65d7a90.png" alt="Page 4 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-5-r1-f71060d1.png" alt="Page 5 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-6-r1-5c91f26f.png" alt="Page 6 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-7-r1-0ba97db7.png" alt="Page 7 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-8-r1-9b52aa0f.png" alt="Page 8 of the Wednesday, December 30, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-30-page-9-r1-13281b4b.png" alt="Page 9 of the Wednesday, December 30, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-29" hidden aria-labelledby="edition-title-2026-12-29">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 29</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4131,6 +4161,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-30': {
+            element: document.getElementById('edition-2026-12-30'),
+            title: 'December 30, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-29': {
             element: document.getElementById('edition-2026-12-29'),
             title: 'December 29, 2026 — The Morning Scroll'

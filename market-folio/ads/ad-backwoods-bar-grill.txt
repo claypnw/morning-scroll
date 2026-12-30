@@ -1,0 +1,9 @@
+Shop: Backwoods Bar & Grill
+Town: Payson
+Tag: - Advertisement -
+Headline: A HOUND AT THE HEARTH
+Sub: Pizza and pub comfort food
+Copy: Try meat pizza with jalapeño ranch, burgers or wings. A dog-friendly patio is a practical reason to keep your four-legged companion in mind. The painted hound awaits table scraps; do not promise them!
+Wares: Pizza; Wings
+Foot: Backwoods Bar & Grill · 210 AZ-260, Payson, AZ · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/backwoods-bar-grill
