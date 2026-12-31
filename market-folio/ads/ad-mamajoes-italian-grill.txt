@@ -1,0 +1,9 @@
+Shop: Mamajoe’s Italian Grill
+Town: Strawberry
+Tag: - Advertisement -
+Headline: A SAUCE WORTH THE JOURNEY
+Sub: An Italian table in Strawberry
+Copy: From spaghetti with homemade meatballs to chicken parmesan and wood-fired pizzas, this small grill invites an unhurried evening. Check opening times before traveling.
+Wares: Spaghetti and meatballs, Chicken parmesan, Wood-fired pizza
+Foot: Mamajoe’s Italian Grill · 5076 AZ-87, Strawberry, AZ 85544 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/mamajoes-italian-grill

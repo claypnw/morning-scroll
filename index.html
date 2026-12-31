@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="95" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-30" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="95" step="1" value="95" data-min-date="2026-09-24" data-max-date="2026-12-30" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="96" step="1" value="0" data-min-date="2026-09-24" data-max-date="2026-12-31" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="96" step="1" value="96" data-min-date="2026-09-24" data-max-date="2026-12-31" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,39 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2026-12-31" hidden aria-labelledby="edition-title-2026-12-31">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2612 · No. 31</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Thursday, December 31, 2026</p>
+              <h1 id="edition-title-2026-12-31">Flood Watch Covers Northern Gila County Through Saturday Afternoon, and Six Business Leaders Join the Rim Country Chamber Board</h1>
+              <p class="edition-greeting">“Good morrow, traveler — Thursday’s dawn breaks clear over the pines and the Rim, and the Hearth’s fire is lit early for the last day of the year, with a wet road ahead for the weekend. Inside: a Flood Watch covers northern Gila County through Saturday afternoon, with 1 to 2 inches of rain expected late Friday night into Saturday and low-water crossings at risk, and six Rim Country business leaders have been elected to the Rim Country Regional Chamber of Commerce Board of Directors after a closely contested vote among Chamber members. Tonight also brings New Year’s Eve at Green Valley Park in Payson, with free skating and a DJ from 4:00 PM and a ball drop and fireworks at 7:00 PM, the Deuce of Clubs Drop in Show Low, and the Whiskey Row Boot Drop in Prescott.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img loading="lazy" src="scroll-2026-12-31-page-1-r1-ec42d0c7.png" alt="Page 1 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-2-r1-b29784ad.png" alt="Page 2 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-3-r1-63322c67.png" alt="Page 3 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-4-r1-5afb78db.png" alt="Page 4 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-5-r1-187719e0.png" alt="Page 5 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-6-r1-a04de24f.png" alt="Page 6 of the Thursday, December 31, 2026 edition">
+          <img loading="lazy" src="scroll-2026-12-31-page-7-r1-406d8e37.png" alt="Page 7 of the Thursday, December 31, 2026 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2026-12-30" hidden aria-labelledby="edition-title-2026-12-30">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2612 · No. 30</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4161,6 +4189,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2026-12-31': {
+            element: document.getElementById('edition-2026-12-31'),
+            title: 'December 31, 2026 — The Morning Scroll'
+          },
                                 '#edition-2026-12-30': {
             element: document.getElementById('edition-2026-12-30'),
             title: 'December 30, 2026 — The Morning Scroll'

@@ -1,0 +1,9 @@
+Shop: Beeline Cafe
+Town: Payson
+Tag: - Advertisement -
+Headline: APPLE PIE AT THE CROSSROADS
+Sub: A comforting roadside breakfast
+Copy: The Beeline Cafe serves breakfast and lunch, with biscuits and gravy, cinnamon-roll French toast and its much-loved apple pie. Bring cash.
+Wares: Apple pie, Biscuits and gravy, Cinnamon French toast
+Foot: Beeline Cafe · 815 S Beeline Hwy, Payson, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/beeline-cafe

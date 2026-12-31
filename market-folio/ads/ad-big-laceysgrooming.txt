@@ -1,0 +1,9 @@
+Shop: Lacey's Dog Gone Grooming Salon
+Town: Star Valley
+Tag: - Advertisement -
+Headline: A FRESH COAT FOR THE HOUND
+Sub: A cheerful Star Valley grooming salon
+Copy: Lacey’s full-service dog grooming welcomes all breeds. Plan a grooming appointment and check the current booking details before bringing your companion.
+Wares: Grooming brush, Bath, Groomed dog
+Foot: Lacey's Dog Gone Grooming Salon · 3700 E AZ Highway 260, Star Valley · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/big/big-laceysgrooming

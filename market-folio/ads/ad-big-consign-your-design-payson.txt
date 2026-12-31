@@ -1,9 +1,9 @@
 Shop: Consign Your Design
 Town: Payson
 Tag: - Advertisement -
-Headline: GARB WITH A SECOND STORY
-Sub: A little finery for the feast.
-Copy: A family-owned consignment boutique of designer women’s clothing, handbags and shoes, with locally crafted jewelry and handmade soaps noted on its card. Look for a new-to-thee treasure.
-Wares: Designer clothing | Handbags | Shoes | Locally crafted jewelry
-Foot: Consign Your Design · 706 N Beeline Hwy, Payson · (928) 363-1655 · See the Gilded merchant card for current details. Holiday hours may differ.
+Headline: A NEW CHAPTER FOR FINE ATTIRE
+Sub: A family-owned consignment boutique
+Copy: Discover women’s designer clothing, handbags and shoes, alongside locally crafted jewelry and handmade soaps. Find a fresh treasure without forgetting the old.
+Wares: Designer clothing, Handbags, Shoes
+Foot: Consign Your Design · 706 N Beeline Hwy, Payson · Gilded Pages; verify hours before traveling.
 Link: https://gilded-pages.pages.dev/#/big/big-consign-your-design-payson

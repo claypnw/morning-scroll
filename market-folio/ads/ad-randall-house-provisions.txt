@@ -1,0 +1,9 @@
+Shop: Randall House Provisions
+Town: Pine
+Tag: - Advertisement -
+Headline: THE OLD CABIN'S NEW BAKES
+Sub: Fresh provisions on the Pine road
+Copy: Inside Pine's historic 1882 Randall log cabin, the bakery prepares bagels, English muffins, scones, cookies and sandwiches from scratch. Try a warm bagel with lox or the Italiano sandwich. The cabinet fills with fresh baked fare; arrive early because the bakery case has sold out on busy days. The Trail Bowl offers a gluten-free salad over quinoa for a lighter stop.
+Wares: Bagel, Scone, Sandwich
+Foot: Randall House Provisions · 3821 AZ-87, Pine, AZ 85544 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/randall-house-provisions

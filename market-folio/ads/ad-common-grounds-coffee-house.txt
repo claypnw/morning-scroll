@@ -1,9 +1,9 @@
 Shop: Common Grounds Coffee House
 Town: Payson
 Tag: - Advertisement -
-Headline: A CUP BESIDE THE PINES
-Sub: A warm pause from winter's road.
-Copy: The signature Lavender Bee Latte combines lavender sugar from Pine with local Boyd’s honey. The coffee house also offers homemade cranberry bread, chocolate-chip muffins and freshly baked treats. A cozy place to linger in the Hold.
-Wares: Lavender Bee Latte | Cranberry bread | Chocolate-chip muffins | Lavender lemonade
-Foot: Common Grounds Coffee House · 219 S Colcord Rd, Payson · (928) 970-2540 · See the Gilded merchant card for current details. Holiday hours may differ.
+Headline: THE LAVENDER BEE CALLS
+Sub: A cup under the pines
+Copy: Sip a Lavender Bee Latte made with lavender sugar and local honey, with cranberry bread or a chocolate chip muffin. The patio sits beneath the pines.
+Wares: Lavender Bee Latte, Cranberry bread, Chocolate chip muffin
+Foot: Common Grounds Coffee House · 219 S Colcord Rd, Payson · Gilded Pages; verify hours before traveling.
 Link: https://gilded-pages.pages.dev/#/vendor/common-grounds-coffee-house
