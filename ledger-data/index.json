@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "edition": 75,
+   "label": "Edition 75 — Turdas, the 31st of Evening Star (Thursday, December 31, 2026)"
+  },
+  {
    "date": "2026-12-30",
    "edition": 74,
    "label": "Edition 74 — Middas, the 30th of Evening Star (Wednesday, December 30, 2026)"
