@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "edition": 76,
+   "label": "Edition 76 — Fredas, the 1st of Morning Star (Friday, January 1, 2027)"
+  },
+  {
    "date": "2026-12-31",
    "edition": 75,
    "label": "Edition 75 — Turdas, the 31st of Evening Star (Thursday, December 31, 2026)"
