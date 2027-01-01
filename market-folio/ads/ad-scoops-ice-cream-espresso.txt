@@ -1,0 +1,9 @@
+Shop: Scoops Ice Cream & Espresso
+Town: Payson
+Tag: - Advertisement -
+Headline: SCOOPS AND STEAMING CUPS
+Sub: A Main Street treat
+Copy: Enjoy organic coffee, lattes, ice cream, sundaes and homemade pastries. Try a Butterbeer Latte or linger over a board game.
+Wares: Latte, Sundae, Homemade pastry
+Foot: Scoops Ice Cream & Espresso · 201 W Main St, Suite H, Payson · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/scoops-ice-cream-espresso

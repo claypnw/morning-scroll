@@ -1,0 +1,9 @@
+Shop: Lamplighter RV Resort
+Town: Star Valley
+Tag: - Advertisement -
+Headline: FOLLOW THE LAMPLIGHT
+Sub: Star Valley RV resort
+Copy: A 55+ resort with a clubhouse, dog park and walking trails. Ask about nightly, weekly or longer stays and availability.
+Wares: Clubhouse, Walking trails, Dog park
+Foot: Lamplighter RV Resort · 3933 E AZ Hwy 260, Star Valley · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/big/big-lamplighter

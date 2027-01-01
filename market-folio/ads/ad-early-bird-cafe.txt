@@ -1,0 +1,9 @@
+Shop: Early Bird Cafe
+Town: Pine
+Tag: - Advertisement -
+Headline: BREAKFAST FOR THE ROAD
+Sub: Country cooking beneath the pines
+Copy: The family-run Pine cafe serves hearty breakfast and lunch, including the Big Bird Breakfast, biscuits and gravy and giant cinnamon rolls.
+Wares: Biscuits and gravy, Giant cinnamon roll, Big Bird Breakfast
+Foot: Early Bird Cafe · 3618 AZ-87, Pine, AZ 85544 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/early-bird-cafe

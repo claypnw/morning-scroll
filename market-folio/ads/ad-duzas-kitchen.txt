@@ -1,0 +1,9 @@
+Shop: Duza’s Kitchen
+Town: Payson
+Tag: - Advertisement -
+Headline: THE BISCUIT THAT BECKONS
+Sub: Farm-to-table at the hearth
+Copy: Duza's Kitchen turns a converted Main Street house into a farm-to-table American kitchen. Try the Shepherd's Biscuit, piled with bacon, brisket, Italian sausage, avocado, ricotta and eggs. The crab-and-shrimp crepe and cinnamon rolls offer further temptations. Gather your companions and allow time for a cozy brunch; the patio welcomes dogs.
+Wares: Biscuit, Crab-shrimp crepe, Cinnamon roll
+Foot: Duza’s Kitchen · 703 W Main St, Payson, AZ 85541 · Gilded Pages; verify hours before traveling.
+Link: https://gilded-pages.pages.dev/#/vendor/duzas-kitchen

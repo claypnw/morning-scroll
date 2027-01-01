@@ -2,8 +2,8 @@ Shop: Carpenter's Wife Antiques
 Town: Payson
 Tag: - Advertisement -
 Headline: THIRTEEN ROOMS OF TREASURE
-Sub: The hunt continues past the next shelf.
-Copy: Antique furniture, home décor, collectibles, antique books, candles, local jams and honey await in thirteen rooms. The card also notes furniture repair and restoration. Visit Thursday through Saturday and call ahead for holiday arrangements.
-Wares: Antique furniture | Antique books | Candles | Local jams and honey
-Foot: Carpenter's Wife Antiques · 112 W Wade Ln, Payson · (928) 472-7343 · See the Gilded merchant card for current details. Holiday hours may differ.
+Sub: A trader's trove in Payson
+Copy: Wander thirteen rooms packed with antique furniture, home decor, collectibles, books, candles and boutique finds. There are Western and Native pieces and local jams and honey too. Outside, more relics await. Take a companion to hunt for treasures, but agree on a meeting place first! Opening days are limited; check before you set off.
+Wares: Antique furniture, Antique books, Candles
+Foot: Carpenter's Wife Antiques · 112 W Wade Ln, Payson · Gilded Pages; verify hours before traveling.
 Link: https://gilded-pages.pages.dev/#/vendor/carpenters-wife-antiques
