@@ -872,8 +872,8 @@ body { font-family: Arial, sans-serif; }
               <span class="date-range-track" aria-hidden="true"></span>
               <span class="date-range-fill" id="date-range-fill" aria-hidden="true"></span>
               <!-- Bounds emitted from the ordered distinct dates in scroll-search-index.json during this build. -->
-              <input id="date-range-start" type="range" min="0" max="97" step="1" value="0" data-min-date="2026-09-24" data-max-date="2027-01-01" aria-label="Start edition date" />
-              <input id="date-range-end" type="range" min="0" max="97" step="1" value="97" data-min-date="2026-09-24" data-max-date="2027-01-01" aria-label="End edition date" />
+              <input id="date-range-start" type="range" min="0" max="98" step="1" value="0" data-min-date="2026-09-24" data-max-date="2027-01-02" aria-label="Start edition date" />
+              <input id="date-range-end" type="range" min="0" max="98" step="1" value="98" data-min-date="2026-09-24" data-max-date="2027-01-02" aria-label="End edition date" />
             </div>
           </div>
           <p class="search-status" id="search-status" aria-live="polite" hidden></p>
@@ -901,11 +901,39 @@ body { font-family: Arial, sans-serif; }
 
                                 
 
+                                <section class="edition-view" id="edition-2027-01-02" hidden aria-labelledby="edition-title-2027-01-02">
+        <nav class="back-row" aria-label="Archive navigation">
+          <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
+          <span class="issue-number">Vol. 2701 · No. 02</span>
+          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
+        </nav>
+        <article class="edition-sheet">
+          <header class="edition-heading">
+            <div>
+              <p class="date">Saturday, January 2, 2027</p>
+              <h1 id="edition-title-2027-01-02">Supervisors Move Ahead on Land Next to Gila Community College, and Pine-Strawberry Seeks Tank Repair Contractors</h1>
+              <p class="edition-greeting">“Well met at first light, friend of the road — Saturday’s pale winter sun climbs over the Rim, frost still sits in the pine shade, and the Hearth’s hall is warm for the first Saturday of the year. Inside: Gila County supervisors have told staff to move ahead on county land next to Gila Community College in Payson, where a possible sale was talked over on Dec. 15 and an appraisal stands done, with no buyer, price, or final sale date given. The Pine-Strawberry Water Improvement District is seeking skilled contractors for tank repair and rebuilding work, with a meeting by Teams on Wednesday, Jan. 13, and sealed proposals due on Friday, Jan. 29. Today also brings Make a Zine at Payson Public Library, Rowdy Johnson &amp; MVP at Jake’s Corner, Glitter &amp; Glow Skate Night at the Payson Ice Rink, farmers markets in Pine-Strawberry and Prescott, and a visit to Ogg’s Hogan in Prescott.”</p>
+            </div>
+          </header>
+          <div class="reader-label">
+            <p>Tap a page to read it full-size.</p>
+          </div>
+          <div class="page-reader">
+          <img loading="lazy" src="scroll-2027-01-02-page-1-r1-57916805.png" alt="Page 1 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-2-r1-13348837.png" alt="Page 2 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-3-r1-04b5fdf4.png" alt="Page 3 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-4-r1-c7fd0d45.png" alt="Page 4 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-5-r1-344c7b63.png" alt="Page 5 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-6-r1-e3c8b9aa.png" alt="Page 6 of the Saturday, January 2, 2027 edition">
+          <img loading="lazy" src="scroll-2027-01-02-page-7-r1-ca0f2e7c.png" alt="Page 7 of the Saturday, January 2, 2027 edition">
+          </div>
+        </article>
+      </section>
+
                                 <section class="edition-view" id="edition-2027-01-01" hidden aria-labelledby="edition-title-2027-01-01">
         <nav class="back-row" aria-label="Archive navigation">
           <a class="back-link" href="#archive"><span aria-hidden="true">←</span> All editions</a>
           <span class="issue-number">Vol. 2701 · No. 01</span>
-          <button class="scroll-read-btn" id="scroll-read-btn" type="button">Read this edition aloud</button>
         </nav>
         <article class="edition-sheet">
           <header class="edition-heading">
@@ -4218,6 +4246,10 @@ body { font-family: Arial, sans-serif; }
     (function () {
       var archive = document.getElementById('archive');
       var editions = {
+                                '#edition-2027-01-02': {
+            element: document.getElementById('edition-2027-01-02'),
+            title: 'January 2, 2027 — The Morning Scroll'
+          },
                                 '#edition-2027-01-01': {
             element: document.getElementById('edition-2027-01-01'),
             title: 'January 1, 2027 — The Morning Scroll'
