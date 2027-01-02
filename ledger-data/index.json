@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "edition": 77,
+   "label": "Edition 77 — Loredas, the 2nd of Morning Star (Saturday, January 2, 2027)"
+  },
+  {
    "date": "2027-01-01",
    "edition": 76,
    "label": "Edition 76 — Fredas, the 1st of Morning Star (Friday, January 1, 2027)"
